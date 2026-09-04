@@ -189,7 +189,7 @@ latex_documents = [
     ("index",
      "teflu.tex",
      "Thermal and Fluids Engineering: Theoretical Pills",
-     "TEFLU Arloa, Mondragon Goi Eskola Politeknikoa (MGEP)",
+     "TEFLU, Mondragon Goi Eskola Politeknikoa (MGEP)",
      "manual",
      False),
 ]
