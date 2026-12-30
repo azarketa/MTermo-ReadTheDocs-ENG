@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- comb_sulphur: sulphur content of the fractions of an Arabian light crude (original deck table) -->
+<svg
+   width="176mm"
+   height="100mm"
+   viewBox="0 0 176 100"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs id="defs1">
+    <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+            transform="rotate(180,0.125,0)" />
+    </marker>
+    <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+    </marker>
+    <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+    </marker>
+  </defs>
+    <path style="fill:#738ce8;stroke:#212121;stroke-width:0.4" d="M 39.984,69.377 H 55.216 V 76 H 39.984 Z" />
+    <text x="47.6" y="66.377" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">0.02</text>
+    <text x="47.6" y="60.777" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:middle">1 in 1800</text>
+    <text x="47.6" y="81.6" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Light</text>
+    <text x="47.6" y="86.6" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">gasoline</text>
+    <text x="47.6" y="91.8" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">20–70 °C</text>
+    <path style="fill:#afc8fb;stroke:#212121;stroke-width:0.4" d="M 67.184,65.503 H 82.416 V 76 H 67.184 Z" />
+    <text x="74.8" y="62.503" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">0.03</text>
+    <text x="74.8" y="56.903" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:middle">1 in 855</text>
+    <text x="74.8" y="81.6" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Heavy</text>
+    <text x="74.8" y="86.6" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">gasoline</text>
+    <text x="74.8" y="91.8" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">70–180 °C</text>
+    <path style="fill:#d6d6d6;stroke:#212121;stroke-width:0.4" d="M 94.384,47.377 H 109.616 V 76 H 94.384 Z" />
+    <text x="102" y="44.377" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">0.20</text>
+    <text x="102" y="38.777" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:middle">1 in 90</text>
+    <text x="102" y="81.6" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Kerosene</text>
+    <text x="102" y="86.6" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">180–260 °C</text>
+    <path style="fill:#f5b198;stroke:#212121;stroke-width:0.4" d="M 121.584,28.516 H 136.816 V 76 H 121.584 Z" />
+    <text x="129.2" y="25.516" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">1.44</text>
+    <text x="129.2" y="19.916" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:middle">1 in 9</text>
+    <text x="129.2" y="81.6" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Diesel</text>
+    <text x="129.2" y="86.6" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">oil</text>
+    <text x="129.2" y="91.8" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">260–370 °C</text>
+    <path style="fill:#cd4f51;stroke:#212121;stroke-width:0.4" d="M 148.784,20.977 H 164.016 V 76 H 148.784 Z" />
+    <text x="156.4" y="17.977" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">3.17</text>
+    <text x="156.4" y="12.377" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:middle">1 in 2.5</text>
+    <text x="156.4" y="81.6" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Residue</text>
+    <text x="156.4" y="86.6" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">&gt; 370 °C</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4;stroke-dasharray:1,0.5" d="M 34,26.384 H 170" />
+    <text x="36.176" y="24.184" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">whole crude: 1.80</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 34,10 V 76 H 170" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 34,76 32.6,76" />
+    <text x="31.6" y="77.838" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.01</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 34,54 32.6,54" />
+    <text x="31.6" y="55.838" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.1</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 34,32 32.6,32" />
+    <text x="31.6" y="33.837" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">1</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 34,10 32.6,10" />
+    <text x="31.6" y="11.838" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">10</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,69.377 33.2,69.377" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,65.503 33.2,65.503" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,62.755 33.2,62.755" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,60.623 33.2,60.623" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,58.881 33.2,58.881" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,57.408 33.2,57.408" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,56.132 33.2,56.132" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,55.007 33.2,55.007" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,47.377 33.2,47.377" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,43.503 33.2,43.503" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,40.755 33.2,40.755" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,38.623 33.2,38.623" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,36.881 33.2,36.881" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,35.408 33.2,35.408" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,34.132 33.2,34.132" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,33.007 33.2,33.007" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,25.377 33.2,25.377" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,21.503 33.2,21.503" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,18.755 33.2,18.755" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,16.623 33.2,16.623" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,14.881 33.2,14.881" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,13.408 33.2,13.408" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,12.132 33.2,12.132" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 34,11.007 33.2,11.007" />
+    <text transform="translate(14,43) rotate(-90)" x="0" y="2.334" style="font-size:6.35px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Sulphur (% mass)</text>
+    <text x="170" y="4" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:end">grey: sulphur-bearing molecules per total</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3Yzk4MTY1My1jNTI3LTRlMGQtOTdiMC0yNmY3NjdiMDlkOWMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCR/+xY1JL7whe4s1yYSaxsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkNWEzYjM1ZS1jYWU1LTRiYTEtYTZjYi02Y2FiZmI2MTljYmNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoIXMdjGS5Tm4t+JG9x35dowAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggKp7neVz9K1rV+ZKt6Ng0Z5yT4RDLUMOKbSPHnnGOQFOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOIZvDHLffAyxFluzQDzu6kAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIO3Ad86gj9qrOZ0YVO/TW9fFxt/vsUpJUBomadgrtEJmZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSH8Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjdjOTgxNjUzLWM1MjctNGUwZC05N2IwLTI2Zjc2N2IwOWQ5Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjU3NWI4MTgyLTUxZWEtNDA1MC05ZTlmLTE5YjE2NzQzOTE5NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAqnud5XP0rWtX5kq3o2DRnnJPhEMtQw4ptI8eecY5AU6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg8m4kVZREU6wLT3wQjENlWN1e+ElCttzxWET6W1LTdNiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggrx8JaN8+EzQy6RXuld5XCZ0iWzCe/Qefrs84Xys/hz90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJJA5F0HrVazf8VZyY1aixXhqw+Bt4zI8Qvt6fdTpmg00hVXszLGmUMYKpmmm2YaujZAmpRNtE9cPFdBgXJ4VLw=</c2pa:manifest></metadata></svg>

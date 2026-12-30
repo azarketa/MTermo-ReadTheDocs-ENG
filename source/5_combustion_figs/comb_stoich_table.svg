@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- comb_stoich_table: stoichiometric relations of various fuels (computed) -->
+<svg
+   width="214mm"
+   height="110.6mm"
+   viewBox="0 0 214 110.6"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs id="defs1">
+    <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+            transform="rotate(180,0.125,0)" />
+    </marker>
+    <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+    </marker>
+    <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+    </marker>
+  </defs>
+    <text x="2" y="6" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:start">Fuel</text>
+    <text x="40" y="6" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:start">Formula</text>
+    <text x="78" y="6" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:end"><tspan style="font-family:Gulliver Italic">M</tspan></text>
+    <text x="78" y="10.6" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:end">kg/kmol</text>
+    <text x="100" y="6" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:end"><tspan style="font-family:Gulliver Italic">A</tspan><tspan style="font-size:65%;baseline-shift:sub">s</tspan></text>
+    <text x="100" y="10.6" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:end">kg/kg</text>
+    <text x="120" y="6" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:end"><tspan style="font-family:Gulliver Italic">F</tspan><tspan style="font-size:65%;baseline-shift:sub">s</tspan></text>
+    <text x="120" y="10.6" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:end">kg/kg</text>
+    <text x="142" y="6" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:end"><tspan style="font-family:Gulliver Italic">a</tspan><tspan style="font-size:65%;baseline-shift:sub">s</tspan></text>
+    <text x="142" y="10.6" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:end">kmol/kmol</text>
+    <text x="164" y="6" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:end"><tspan style="font-family:Gulliver Italic">y</tspan><tspan style="font-size:65%;baseline-shift:sub">CO<tspan style="font-size:65%;baseline-shift:sub">2</tspan></tspan></text>
+    <text x="186" y="6" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:end"><tspan style="font-family:Gulliver Italic">y</tspan><tspan style="font-size:65%;baseline-shift:sub">H<tspan style="font-size:65%;baseline-shift:sub">2</tspan>O</tspan></text>
+    <text x="208" y="6" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:end"><tspan style="font-family:Gulliver Italic">y</tspan><tspan style="font-size:65%;baseline-shift:sub">N<tspan style="font-size:65%;baseline-shift:sub">2</tspan></tspan></text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.45" d="M 0,13.2 212,13.2" />
+    <text x="2" y="20.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Methane</text>
+    <text x="40" y="20.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">CH<tspan style="font-size:65%;baseline-shift:sub">4</tspan></text>
+    <text x="78" y="20.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">16.04</text>
+    <text x="100" y="20.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">17.12</text>
+    <text x="120" y="20.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.0584</text>
+    <text x="142" y="20.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">2.00</text>
+    <text x="164" y="20.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.095</text>
+    <text x="186" y="20.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.190</text>
+    <text x="208" y="20.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.715</text>
+    <path style="fill:#f2f2f2;stroke:none" d="M 0,22.2 H 212 V 28.4 H 0 Z" />
+    <text x="2" y="27.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Propane</text>
+    <text x="40" y="27.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">C<tspan style="font-size:65%;baseline-shift:sub">3</tspan>H<tspan style="font-size:65%;baseline-shift:sub">8</tspan></text>
+    <text x="78" y="27.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">44.10</text>
+    <text x="100" y="27.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">15.57</text>
+    <text x="120" y="27.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.0642</text>
+    <text x="142" y="27.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">5.00</text>
+    <text x="164" y="27.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.116</text>
+    <text x="186" y="27.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.155</text>
+    <text x="208" y="27.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.729</text>
+    <text x="2" y="33.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Gasoline</text>
+    <text x="40" y="33.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">C<tspan style="font-size:65%;baseline-shift:sub">7</tspan>H<tspan style="font-size:65%;baseline-shift:sub">17</tspan></text>
+    <text x="78" y="33.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">101.21</text>
+    <text x="100" y="33.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">15.26</text>
+    <text x="120" y="33.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.0655</text>
+    <text x="142" y="33.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">11.25</text>
+    <text x="164" y="33.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.121</text>
+    <text x="186" y="33.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.147</text>
+    <text x="208" y="33.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.732</text>
+    <path style="fill:#f2f2f2;stroke:none" d="M 0,34.6 H 212 V 40.8 H 0 Z" />
+    <text x="2" y="39.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Octane</text>
+    <text x="40" y="39.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">C<tspan style="font-size:65%;baseline-shift:sub">8</tspan>H<tspan style="font-size:65%;baseline-shift:sub">18</tspan></text>
+    <text x="78" y="39.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">114.23</text>
+    <text x="100" y="39.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">15.03</text>
+    <text x="120" y="39.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.0665</text>
+    <text x="142" y="39.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">12.50</text>
+    <text x="164" y="39.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.125</text>
+    <text x="186" y="39.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.141</text>
+    <text x="208" y="39.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.734</text>
+    <text x="2" y="45.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Diesel</text>
+    <text x="40" y="45.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">C<tspan style="font-size:65%;baseline-shift:sub">14.4</tspan>H<tspan style="font-size:65%;baseline-shift:sub">24.9</tspan></text>
+    <text x="78" y="45.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">198.06</text>
+    <text x="100" y="45.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">14.30</text>
+    <text x="120" y="45.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.0699</text>
+    <text x="142" y="45.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">20.62</text>
+    <text x="164" y="45.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.138</text>
+    <text x="186" y="45.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.119</text>
+    <text x="208" y="45.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.743</text>
+    <path style="fill:#f2f2f2;stroke:none" d="M 0,47 H 212 V 53.2 H 0 Z" />
+    <text x="2" y="51.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Eicosane</text>
+    <text x="40" y="51.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">C<tspan style="font-size:65%;baseline-shift:sub">20</tspan>H<tspan style="font-size:65%;baseline-shift:sub">42</tspan></text>
+    <text x="78" y="51.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">282.56</text>
+    <text x="100" y="51.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">14.82</text>
+    <text x="120" y="51.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.0675</text>
+    <text x="142" y="51.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">30.50</text>
+    <text x="164" y="51.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.128</text>
+    <text x="186" y="51.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.135</text>
+    <text x="208" y="51.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.737</text>
+    <text x="2" y="58.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Methanol</text>
+    <text x="40" y="58.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">CH<tspan style="font-size:65%;baseline-shift:sub">4</tspan>O</text>
+    <text x="78" y="58.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">32.04</text>
+    <text x="100" y="58.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">6.43</text>
+    <text x="120" y="58.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.1555</text>
+    <text x="142" y="58.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">1.50</text>
+    <text x="164" y="58.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.116</text>
+    <text x="186" y="58.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.231</text>
+    <text x="208" y="58.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.653</text>
+    <path style="fill:#f2f2f2;stroke:none" d="M 0,59.4 H 212 V 65.6 H 0 Z" />
+    <text x="2" y="64.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Ethanol</text>
+    <text x="40" y="64.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">C<tspan style="font-size:65%;baseline-shift:sub">2</tspan>H<tspan style="font-size:65%;baseline-shift:sub">6</tspan>O</text>
+    <text x="78" y="64.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">46.07</text>
+    <text x="100" y="64.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">8.94</text>
+    <text x="120" y="64.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.1118</text>
+    <text x="142" y="64.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">3.00</text>
+    <text x="164" y="64.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.123</text>
+    <text x="186" y="64.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.184</text>
+    <text x="208" y="64.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.693</text>
+    <text x="2" y="70.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Nitromethane</text>
+    <text x="40" y="70.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">CH<tspan style="font-size:65%;baseline-shift:sub">3</tspan>NO<tspan style="font-size:65%;baseline-shift:sub">2</tspan></text>
+    <text x="78" y="70.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">61.04</text>
+    <text x="100" y="70.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">1.69</text>
+    <text x="120" y="70.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.5926</text>
+    <text x="142" y="70.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.75</text>
+    <text x="164" y="70.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.172</text>
+    <text x="186" y="70.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.258</text>
+    <text x="208" y="70.417" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.570</text>
+    <path style="fill:#f2f2f2;stroke:none" d="M 0,71.8 H 212 V 78 H 0 Z" />
+    <text x="2" y="76.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Hydrogen</text>
+    <text x="40" y="76.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">H<tspan style="font-size:65%;baseline-shift:sub">2</tspan></text>
+    <text x="78" y="76.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">2.02</text>
+    <text x="100" y="76.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">34.06</text>
+    <text x="120" y="76.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.0294</text>
+    <text x="142" y="76.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.50</text>
+    <text x="164" y="76.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.000</text>
+    <text x="186" y="76.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.347</text>
+    <text x="208" y="76.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.653</text>
+    <text x="2" y="82.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Acetylene</text>
+    <text x="40" y="82.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">C<tspan style="font-size:65%;baseline-shift:sub">2</tspan>H<tspan style="font-size:65%;baseline-shift:sub">2</tspan></text>
+    <text x="78" y="82.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">26.04</text>
+    <text x="100" y="82.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">13.19</text>
+    <text x="120" y="82.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.0758</text>
+    <text x="142" y="82.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">2.50</text>
+    <text x="164" y="82.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.161</text>
+    <text x="186" y="82.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.081</text>
+    <text x="208" y="82.817" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.758</text>
+    <path style="fill:#f2f2f2;stroke:none" d="M 0,84.2 H 212 V 90.4 H 0 Z" />
+    <text x="2" y="89.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Ammonia</text>
+    <text x="40" y="89.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">NH<tspan style="font-size:65%;baseline-shift:sub">3</tspan></text>
+    <text x="78" y="89.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">17.03</text>
+    <text x="100" y="89.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">6.05</text>
+    <text x="120" y="89.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.1654</text>
+    <text x="142" y="89.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.75</text>
+    <text x="164" y="89.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.000</text>
+    <text x="186" y="89.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.311</text>
+    <text x="208" y="89.017" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.689</text>
+    <text x="2" y="95.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Cyanogen</text>
+    <text x="40" y="95.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">C<tspan style="font-size:65%;baseline-shift:sub">2</tspan>N<tspan style="font-size:65%;baseline-shift:sub">2</tspan></text>
+    <text x="78" y="95.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">52.04</text>
+    <text x="100" y="95.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">5.28</text>
+    <text x="120" y="95.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.1895</text>
+    <text x="142" y="95.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">2.00</text>
+    <text x="164" y="95.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.190</text>
+    <text x="186" y="95.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.000</text>
+    <text x="208" y="95.217" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.810</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.45" d="M 0,97.3 212,97.3" />
+    <text x="0" y="102.3" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:start">Complete combustion with theoretical air (79 % N<tspan style="font-size:65%;baseline-shift:sub">2</tspan>, 21 % O<tspan style="font-size:65%;baseline-shift:sub">2</tspan>); <tspan style="font-family:Gulliver Italic">y</tspan>: mole fractions of the products, water as vapour.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxYzc5MWUwMi1mNmIwLTRmOTEtODVhOC1mMmQxODhlMzkzNTEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaM+TxtHmMETDGiz3UOQJfw4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3OWJlNDVjZS01NTVhLTQxZjItYmYyZi04ZDFlYTQ5OGE5NzJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNordk9bpRuYatF2ZECFlBUWgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggGVXdMxNv3LNHC8I9OSk2IK5Xd04w3/cCXB1pXzk6VS6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAEijK3BXxdFlYlMCw+usZAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDC+i/WVM1I9/f8trn+Bv8zCGMavV6kMtbCjKJOcmMH+ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVKSZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjFjNzkxZTAyLWY2YjAtNGY5MS04NWE4LWYyZDE4OGUzOTM1MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZkZGRjNTI5LTg1N2UtNDY4Ni04Y2ZjLTBkNjlkODYyZWFkZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAZVd0zE2/cs0cLwj05KTYgrld3TjDf9wJcHWlfOTpVLqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg/hAS7wgWOqwN98Oon6qoonf1L2PT+NujBV+jXQkyINWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgghOGi7YHJ/55TmnTQjGAKOeuJcraGkCYYnjqJafrin2V0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQP2LWdVlSwPKUxf0lx3BZG1Hn1iPGE7/3d9ITnhptgwc2zGKFKEilOC89o2yxv26h5YeSBDDi0R+npG0hfXfftM=</c2pa:manifest></metadata></svg>

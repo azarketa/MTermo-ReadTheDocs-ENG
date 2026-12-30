@@ -117,7 +117,7 @@ However, to return to its initial state, the system must release any internal en
 
 Hence, it is **impossible** for a cyclic device to restore its initial state while converting the entirety of the absorbed heat into work. To close the cycle, a portion of the input heat must be **rejected** to another body at a **lower temperature**, ensuring that heat flows in the natural direction (from hot to cold). This expelled fraction $Q_L$ constitutes the part of energy that has become **degraded** — still present, but no longer available for producing work.
 
-:::{note}
+::::{note}
 
 **A TOY EXAMPLE WITH A PISTON-CYLINDER SYSTEM**
 
@@ -145,7 +145,7 @@ The toy cycle: the gas, heated from 30 °C to 90 °C by the reservoir at 100 °C
 
 This example illustrates in concrete form the **general limitation** just discussed: no cyclic process — no matter how ideal — can transform all the absorbed heat into mechanical work.
 
-:::
+::::
 
 :::{important}
 

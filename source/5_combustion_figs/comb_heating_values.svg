@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- comb_heating_values: HHV and LHV of pure fuels at 25 C (fuel as a gas), NASA Glenn data via Cantera -->
+<svg
+   width="204mm"
+   height="124mm"
+   viewBox="0 0 204 124"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs id="defs1">
+    <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+            transform="rotate(180,0.125,0)" />
+    </marker>
+    <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+    </marker>
+    <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+    </marker>
+  </defs>
+    <path style="fill:#b8d8e9;stroke:#0072B2;stroke-width:0.4" d="M 58,13.234 H 174.968 V 17.623 H 58 Z" />
+    <path style="fill:#0072B2;stroke:#212121;stroke-width:0.4" d="M 58,13.234 H 156.961 V 17.623 H 58 Z" />
+    <text x="176.568" y="16.825" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">120.0 / 141.8</text>
+    <text x="55.6" y="17.046" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Hydrogen  H<tspan style="font-size:65%;baseline-shift:sub">2</tspan></text>
+    <path style="fill:#f8e4b8;stroke:#E69F00;stroke-width:0.4" d="M 58,20.091 H 103.797 V 24.48 H 58 Z" />
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 58,20.091 H 99.271 V 24.48 H 58 Z" />
+    <text x="105.397" y="23.682" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">50.0 / 55.5</text>
+    <text x="55.6" y="23.903" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Methane  CH<tspan style="font-size:65%;baseline-shift:sub">4</tspan></text>
+    <path style="fill:#f8e4b8;stroke:#E69F00;stroke-width:0.4" d="M 58,26.949 H 100.818 V 31.337 H 58 Z" />
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 58,26.949 H 97.196 V 31.337 H 58 Z" />
+    <text x="102.418" y="30.539" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">47.5 / 51.9</text>
+    <text x="55.6" y="30.76" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Ethane  C<tspan style="font-size:65%;baseline-shift:sub">2</tspan>H<tspan style="font-size:65%;baseline-shift:sub">6</tspan></text>
+    <path style="fill:#f8e4b8;stroke:#E69F00;stroke-width:0.4" d="M 58,33.806 H 99.518 V 38.194 H 58 Z" />
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 58,33.806 H 96.225 V 38.194 H 58 Z" />
+    <text x="101.118" y="37.397" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">46.3 / 50.3</text>
+    <text x="55.6" y="37.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Propane  C<tspan style="font-size:65%;baseline-shift:sub">3</tspan>H<tspan style="font-size:65%;baseline-shift:sub">8</tspan></text>
+    <path style="fill:#f8e4b8;stroke:#E69F00;stroke-width:0.4" d="M 58,40.663 H 98.841 V 45.051 H 58 Z" />
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 58,40.663 H 95.718 V 45.051 H 58 Z" />
+    <text x="100.441" y="44.254" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">45.7 / 49.5</text>
+    <text x="55.6" y="44.474" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">n-Butane  C<tspan style="font-size:65%;baseline-shift:sub">4</tspan>H<tspan style="font-size:65%;baseline-shift:sub">10</tspan></text>
+    <path style="fill:#f8e4b8;stroke:#E69F00;stroke-width:0.4" d="M 58,47.52 H 97.958 V 51.909 H 58 Z" />
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 58,47.52 H 95.06 V 51.909 H 58 Z" />
+    <text x="99.558" y="51.111" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">44.9 / 48.4</text>
+    <text x="55.6" y="51.331" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">n-Heptane  C<tspan style="font-size:65%;baseline-shift:sub">7</tspan>H<tspan style="font-size:65%;baseline-shift:sub">16</tspan></text>
+    <path style="fill:#f8e4b8;stroke:#E69F00;stroke-width:0.4" d="M 58,54.377 H 97.697 V 58.766 H 58 Z" />
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 58,54.377 H 94.836 V 58.766 H 58 Z" />
+    <text x="99.297" y="57.968" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">44.7 / 48.1</text>
+    <text x="55.6" y="58.188" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Isooctane  C<tspan style="font-size:65%;baseline-shift:sub">8</tspan>H<tspan style="font-size:65%;baseline-shift:sub">18</tspan></text>
+    <path style="fill:#f8e4b8;stroke:#E69F00;stroke-width:0.4" d="M 58,61.234 H 97.454 V 65.623 H 58 Z" />
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 58,61.234 H 94.684 V 65.623 H 58 Z" />
+    <text x="99.054" y="64.825" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">44.5 / 47.8</text>
+    <text x="55.6" y="65.046" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">n-Dodecane  C<tspan style="font-size:65%;baseline-shift:sub">12</tspan>H<tspan style="font-size:65%;baseline-shift:sub">26</tspan></text>
+    <path style="fill:#f1d9e6;stroke:#CC79A7;stroke-width:0.4" d="M 58,68.091 H 92.868 V 72.48 H 58 Z" />
+    <path style="fill:#CC79A7;stroke:#212121;stroke-width:0.4" d="M 58,68.091 H 91.474 V 72.48 H 58 Z" />
+    <text x="94.468" y="71.682" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">40.6 / 42.3</text>
+    <text x="55.6" y="71.903" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Benzene  C<tspan style="font-size:65%;baseline-shift:sub">6</tspan>H<tspan style="font-size:65%;baseline-shift:sub">6</tspan></text>
+    <path style="fill:#f1d9e6;stroke:#CC79A7;stroke-width:0.4" d="M 58,74.949 H 99.223 V 79.337 H 58 Z" />
+    <path style="fill:#CC79A7;stroke:#212121;stroke-width:0.4" d="M 58,74.949 H 97.829 V 79.337 H 58 Z" />
+    <text x="100.823" y="78.539" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">48.3 / 50.0</text>
+    <text x="55.6" y="78.76" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Acetylene  C<tspan style="font-size:65%;baseline-shift:sub">2</tspan>H<tspan style="font-size:65%;baseline-shift:sub">2</tspan></text>
+    <path style="fill:#b8e4d8;stroke:#009E73;stroke-width:0.4" d="M 58,81.806 H 77.677 V 86.194 H 58 Z" />
+    <path style="fill:#009E73;stroke:#212121;stroke-width:0.4" d="M 58,81.806 H 75.411 V 86.194 H 58 Z" />
+    <text x="79.277" y="85.397" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">21.1 / 23.9</text>
+    <text x="55.6" y="85.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Methanol  CH<tspan style="font-size:65%;baseline-shift:sub">3</tspan>OH</text>
+    <path style="fill:#b8e4d8;stroke:#009E73;stroke-width:0.4" d="M 58,88.663 H 83.242 V 93.051 H 58 Z" />
+    <path style="fill:#009E73;stroke:#212121;stroke-width:0.4" d="M 58,88.663 H 80.878 V 93.051 H 58 Z" />
+    <text x="84.842" y="92.254" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">27.7 / 30.6</text>
+    <text x="55.6" y="92.474" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Ethanol  C<tspan style="font-size:65%;baseline-shift:sub">2</tspan>H<tspan style="font-size:65%;baseline-shift:sub">5</tspan>OH</text>
+    <path style="fill:#f3d2b8;stroke:#D55E00;stroke-width:0.4" d="M 58,95.52 H 76.543 V 99.909 H 58 Z" />
+    <path style="fill:#D55E00;stroke:#212121;stroke-width:0.4" d="M 58,95.52 H 73.346 V 99.909 H 58 Z" />
+    <text x="78.143" y="99.111" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">18.6 / 22.5</text>
+    <text x="55.6" y="99.331" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Ammonia  NH<tspan style="font-size:65%;baseline-shift:sub">3</tspan></text>
+    <path style="fill:#f3d2b8;stroke:#D55E00;stroke-width:0.4" d="M 58,102.377 H 68.019 V 106.766 H 58 Z" />
+    <path style="fill:#D55E00;stroke:#212121;stroke-width:0.4" d="M 58,102.377 H 67.126 V 106.766 H 58 Z" />
+    <text x="69.619" y="105.968" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">11.1 / 12.1</text>
+    <text x="55.6" y="106.188" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Nitromethane  CH<tspan style="font-size:65%;baseline-shift:sub">3</tspan>NO<tspan style="font-size:65%;baseline-shift:sub">2</tspan></text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 58,12 V 108 H 190" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 58,108 58,109.4" />
+    <text x="58" y="114" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">0</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 78.625,108 78.625,109.4" />
+    <text x="78.625" y="114" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">25</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 99.25,108 99.25,109.4" />
+    <text x="99.25" y="114" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">50</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 119.875,108 119.875,109.4" />
+    <text x="119.875" y="114" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">75</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 140.5,108 140.5,109.4" />
+    <text x="140.5" y="114" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">100</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 161.125,108 161.125,109.4" />
+    <text x="161.125" y="114" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">125</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 181.75,108 181.75,109.4" />
+    <text x="181.75" y="114" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">150</text>
+    <text x="124" y="121.5" style="font-size:6.35px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Heating value (MJ/kg of fuel)</text>
+    <text transform="translate(58,60) rotate(-90)" x="0" y="2.334" style="font-size:6.35px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle"></text>
+    <path style="fill:#888888;stroke:#212121;stroke-width:0.4" d="M 124,52.514 H 132 V 56.514 H 124 Z" />
+    <text x="134" y="56.131" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">LHV (H<tspan style="font-size:65%;baseline-shift:sub">2</tspan>O as vapour)</text>
+    <path style="fill:#dedede;stroke:#888888;stroke-width:0.4" d="M 124,58.514 H 132 V 62.514 H 124 Z" />
+    <text x="134" y="62.131" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">HHV (H<tspan style="font-size:65%;baseline-shift:sub">2</tspan>O as liquid)</text>
+    <path style="fill:#0072B2;stroke:#212121;stroke-width:0.4" d="M 124,68.514 H 132 V 72.514 H 124 Z" />
+    <text x="134" y="72.131" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Hydrogen</text>
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 124,74.114 H 132 V 78.114 H 124 Z" />
+    <text x="134" y="77.731" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Alkanes (paraffins)</text>
+    <path style="fill:#CC79A7;stroke:#212121;stroke-width:0.4" d="M 124,79.714 H 132 V 83.714 H 124 Z" />
+    <text x="134" y="83.331" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Aromatics, alkynes</text>
+    <path style="fill:#009E73;stroke:#212121;stroke-width:0.4" d="M 124,85.314 H 132 V 89.314 H 124 Z" />
+    <text x="134" y="88.931" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Alcohols</text>
+    <path style="fill:#D55E00;stroke:#212121;stroke-width:0.4" d="M 124,90.914 H 132 V 94.914 H 124 Z" />
+    <text x="134" y="94.531" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Nitrogen compounds</text>
+    <text x="124" y="101.911" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">labels: LHV / HHV (MJ/kg)</text>
+    <text x="58" y="5" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Pure fuels at 25 °C and 1 atm, fuel as a gas; products CO<tspan style="font-size:65%;baseline-shift:sub">2</tspan>, H<tspan style="font-size:65%;baseline-shift:sub">2</tspan>O, N<tspan style="font-size:65%;baseline-shift:sub">2</tspan></text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1YjU4NWMxNy0xZDMzLTQyNzEtOGVmNi02MzI2YTQzZGEwNTMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKRXj6mCGtgd0p8mre66msAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2NGQ3MTYwOS1iMzVlLTRiYjktYWEyMy02ZTY0YzFiNTVmMDFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoico/3EmVrPSSa4FCZq1pewAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggo5fk5ytX0QDOHcLWF2IznK18kZo84uT6RVjJ0fvk6A6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAOW4MxgDLIiFupbRp9sr3MAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEk5XmyyspN09Q1JOIIznlSQElsTi0M6cY0wI5blEUhTZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTZAZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjViNTg1YzE3LTFkMzMtNDI3MS04ZWY2LTYzMjZhNDNkYTA1My9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY3OTMxNWFhLTE1ZjItNDEyNS1hNmMzLWEzNDQ0MTYzNmQ1YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCjl+TnK1fRAM4dwtYXYjOcrXyRmjzi5PpFWMnR++ToDqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggk3nLwtuBTLRlfDYSNAPGTqIU6M6GbrA1wTXaCCdgDV6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggtqcvzyRCR17KAdpyDaXPW7rHs4hbIK5LkNeVh3SJpyd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPygfVcqsRbZpHFAcIGwU9UQUgbCCXrjVyFwX3WsFC7oQCZxAY6lJC0fe2fZ75Zn1wq+yT9oIjbn1qhyPI/pY5Q=</c2pa:manifest></metadata></svg>

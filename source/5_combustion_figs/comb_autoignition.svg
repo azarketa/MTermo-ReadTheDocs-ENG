@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- comb_autoignition: minimum auto-ignition temperatures in air at 1 atm (Van Tiggelen 1968) -->
+<svg
+   width="236mm"
+   height="118mm"
+   viewBox="0 0 236 118"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs id="defs1">
+    <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+            transform="rotate(180,0.125,0)" />
+    </marker>
+    <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+    </marker>
+    <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+    </marker>
+  </defs>
+    <path style="fill:#0072B2;stroke:#212121;stroke-width:0.4" d="M 54,17.33 H 102.857 V 21.67 H 54 Z" />
+    <text x="104.457" y="20.896" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">570</text>
+    <text x="51.6" y="21.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Hydrogen</text>
+    <path style="fill:#D55E00;stroke:#212121;stroke-width:0.4" d="M 54,24.33 H 108 V 28.67 H 54 Z" />
+    <text x="109.6" y="27.896" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">630</text>
+    <text x="51.6" y="28.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Carbon monoxide</text>
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 54,31.33 H 103.714 V 35.67 H 54 Z" />
+    <text x="105.314" y="34.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">580</text>
+    <text x="51.6" y="35.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Methane</text>
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 54,38.33 H 96 V 42.67 H 54 Z" />
+    <text x="97.6" y="41.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">490</text>
+    <text x="51.6" y="42.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Ethane</text>
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 54,45.33 H 95.143 V 49.67 H 54 Z" />
+    <text x="96.743" y="48.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">480</text>
+    <text x="51.6" y="49.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Propane</text>
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 54,52.33 H 90 V 56.67 H 54 Z" />
+    <text x="91.6" y="55.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">420</text>
+    <text x="51.6" y="56.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">n-Butane</text>
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 54,59.33 H 95.143 V 63.67 H 54 Z" />
+    <text x="96.743" y="62.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">480</text>
+    <text x="51.6" y="63.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Isobutane</text>
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 54,66.33 H 76.286 V 70.67 H 54 Z" />
+    <text x="77.886" y="69.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">260</text>
+    <text x="51.6" y="70.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">n-Hexane</text>
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.9" d="M 54,73.33 H 78.429 V 77.67 H 54 Z" />
+    <text x="80.029" y="76.897" style="font-size:3.8px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:start">285 (ON = 0)</text>
+    <text x="51.6" y="77.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">n-Heptane</text>
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 54,80.33 H 72.857 V 84.67 H 54 Z" />
+    <text x="74.457" y="83.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">220</text>
+    <text x="51.6" y="84.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">n-Octane</text>
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 54,87.33 H 74.571 V 91.67 H 54 Z" />
+    <text x="76.171" y="90.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">240</text>
+    <text x="51.6" y="91.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">n-Decane</text>
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.9" d="M 54,94.33 H 111.429 V 98.67 H 54 Z" />
+    <text x="113.029" y="97.897" style="font-size:3.8px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:start">670 (ON = 100)</text>
+    <text x="51.6" y="98.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Isooctane</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 54,16 V 100 H 114" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 54,100 54,101.4" />
+    <text x="54" y="106" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">0</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 71.143,100 71.143,101.4" />
+    <text x="71.143" y="106" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">200</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 88.286,100 88.286,101.4" />
+    <text x="88.286" y="106" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">400</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 105.429,100 105.429,101.4" />
+    <text x="105.429" y="106" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">600</text>
+    <text x="84" y="113.5" style="font-size:6.35px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle"></text>
+    <text transform="translate(54,58) rotate(-90)" x="0" y="2.334" style="font-size:6.35px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle"></text>
+    <path style="fill:#CC79A7;stroke:#212121;stroke-width:0.4" d="M 170,17.33 H 214.571 V 21.67 H 170 Z" />
+    <text x="216.171" y="20.896" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">520</text>
+    <text x="167.6" y="21.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Ethylene</text>
+    <path style="fill:#CC79A7;stroke:#212121;stroke-width:0.4" d="M 170,24.33 H 197.429 V 28.67 H 170 Z" />
+    <text x="199.029" y="27.896" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">320</text>
+    <text x="167.6" y="28.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Acetylene</text>
+    <path style="fill:#CC79A7;stroke:#212121;stroke-width:0.4" d="M 170,31.33 H 223.143 V 35.67 H 170 Z" />
+    <text x="224.743" y="34.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">620</text>
+    <text x="167.6" y="35.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Benzene</text>
+    <path style="fill:#CC79A7;stroke:#212121;stroke-width:0.4" d="M 170,38.33 H 220.143 V 42.67 H 170 Z" />
+    <text x="221.743" y="41.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">585</text>
+    <text x="167.6" y="42.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Toluene</text>
+    <path style="fill:#CC79A7;stroke:#212121;stroke-width:0.4" d="M 170,45.33 H 214.571 V 49.67 H 170 Z" />
+    <text x="216.171" y="48.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">520</text>
+    <text x="167.6" y="49.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">o-Xylene</text>
+    <path style="fill:#009E73;stroke:#212121;stroke-width:0.4" d="M 170,52.33 H 213.714 V 56.67 H 170 Z" />
+    <text x="215.314" y="55.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">510</text>
+    <text x="167.6" y="56.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Methanol</text>
+    <path style="fill:#009E73;stroke:#212121;stroke-width:0.4" d="M 170,59.33 H 212 V 63.67 H 170 Z" />
+    <text x="213.6" y="62.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">490</text>
+    <text x="167.6" y="63.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Ethanol</text>
+    <path style="fill:#009E73;stroke:#212121;stroke-width:0.4" d="M 170,66.33 H 186.286 V 70.67 H 170 Z" />
+    <text x="187.886" y="69.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">190</text>
+    <text x="167.6" y="70.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Diethyl ether</text>
+    <path style="fill:#D55E00;stroke:#212121;stroke-width:0.4" d="M 170,73.33 H 225.714 V 77.67 H 170 Z" />
+    <text x="227.314" y="76.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">650</text>
+    <text x="167.6" y="77.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Ammonia</text>
+    <path style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" d="M 170,80.33 H 208.571 V 84.67 H 170 Z" />
+    <text x="210.171" y="83.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">450</text>
+    <text x="167.6" y="84.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Eurosuper<tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">∗</tspan></text>
+    <path style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" d="M 170,87.33 H 192.286 V 91.67 H 170 Z" />
+    <text x="193.886" y="90.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">260</text>
+    <text x="167.6" y="91.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Diesel<tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">∗</tspan></text>
+    <path style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" d="M 170,94.33 H 190.571 V 98.67 H 170 Z" />
+    <text x="192.171" y="97.897" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">240</text>
+    <text x="167.6" y="98.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Kerosene<tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">∗</tspan></text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 170,16 V 100 H 230" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 170,100 170,101.4" />
+    <text x="170" y="106" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">0</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 187.143,100 187.143,101.4" />
+    <text x="187.143" y="106" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">200</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 204.286,100 204.286,101.4" />
+    <text x="204.286" y="106" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">400</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 221.429,100 221.429,101.4" />
+    <text x="221.429" y="106" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">600</text>
+    <text x="200" y="113.5" style="font-size:6.35px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle"></text>
+    <text transform="translate(170,58) rotate(-90)" x="0" y="2.334" style="font-size:6.35px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle"></text>
+    <text x="142" y="114" style="font-size:6.35px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Minimum auto-ignition temperature (°C)</text>
+    <path style="fill:#0072B2;stroke:#212121;stroke-width:0.4" d="M 2,2 H 8 V 6 H 2 Z" />
+    <text x="9.6" y="5.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Hydrogen</text>
+    <path style="fill:#E69F00;stroke:#212121;stroke-width:0.4" d="M 32,2 H 38 V 6 H 32 Z" />
+    <text x="39.6" y="5.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Alkanes</text>
+    <path style="fill:#CC79A7;stroke:#212121;stroke-width:0.4" d="M 59.7,2 H 65.7 V 6 H 59.7 Z" />
+    <text x="67.3" y="5.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Alkenes, alkynes, aromatics</text>
+    <path style="fill:#009E73;stroke:#212121;stroke-width:0.4" d="M 133.4,2 H 139.4 V 6 H 133.4 Z" />
+    <text x="141" y="5.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Alcohols, ethers</text>
+    <path style="fill:#D55E00;stroke:#212121;stroke-width:0.4" d="M 2,8 H 8 V 12 H 2 Z" />
+    <text x="9.6" y="11.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Others (CO, NH<tspan style="font-size:65%;baseline-shift:sub">3</tspan>)</text>
+    <path style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" d="M 50.4,8 H 56.4 V 12 H 50.4 Z" />
+    <text x="58" y="11.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Commercial fuels (<tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">∗</tspan> orders of magnitude)</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxODJhMDA5ZS00MWRkLTQ4ZDYtOTUwZi05M2Q5Y2IzODFmNzAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaADxKZiTU/2cjBnapA+DZ6wAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0NDY1MzdlZC1jYWRkLTRkOGItYTI3ZS1jYmRlMjU5OTM5YTlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNooK7I09ZIg2yF7ZjXyBNjkwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggl5lpQuXtY+a+N9Yab1TB6I7yAskxm/f87qbkO3HIOf2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHURP7pehoPiiOm/UKQZhBwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYID37SwGVfKaOwsA1IJEF2wH5BqRtDAyqWfsong7FdR/MZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTm+Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE4MmEwMDllLTQxZGQtNDhkNi05NTBmLTkzZDljYjM4MWY3MC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY1ZDdiMTlhLWFkYzMtNDdkNy04NjE0LTFiNzFiY2ZjZjhjM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCXmWlC5e1j5r431hpvVMHojvICyTGb9/zupuQ7ccg5/aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgguqhEB8yrTWohHsuaRVGzPmau4yyuXZDLmUnZyGeJjm6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgge1dpKees84Ml+xTjMxsVo5m7EfoBbusj0n7EYItZl2R0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHO4R4P6fqFCHFDrSFk9f+U2NqL+rLNcNmrdbbtwYHvGujt+yJlGxN/GnMDwGAQa0afS6W+yxp6ljrO+0nYZ7OE=</c2pa:manifest></metadata></svg>

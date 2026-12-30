@@ -142,8 +142,6 @@ That is precisely why the Rankine cycle—rather than Carnot—becomes the canon
 
 ---
 
----
-
 ### Towards the ideal Rankine cycle
 
 The fundamental shortcomings of the steam Carnot cycle suggest a clear design strategy:  

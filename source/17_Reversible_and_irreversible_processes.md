@@ -38,7 +38,7 @@ Reversibility may be considered from two complementary standpoints:
 
 In practice, most real processes may be **internally reversible** (if the system is idealized as free of internal friction, turbulence, or viscosity) but **externally irreversible**, since the exchanges of heat or work with the environment occur across **finite temperature or pressure gradients** that leave a detectable change in the surroundings.
 
-:::{note}
+::::{note}
 
 **EXAMPLE OF AN IRREVERSIBLE PROCESS**
 
@@ -61,7 +61,7 @@ A can at 5 °C in air at 20 °C: warming up to 20 °C is an irreversible heat tr
 However, the **heat transfer within the can** — that is, inside the system’s boundaries — can be approximated as **internally reversible** if it proceeds quasi-statically and without dissipative effects.
 The **irreversibility** of the process arises from the **finite temperature difference** between the can and the room, i.e. from the **external interaction** between the system and its surroundings.
 
-:::
+::::
 
 ---
 

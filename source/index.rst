@@ -10,7 +10,8 @@ Thermal and Fluids Engineering: Theoretical Pills
    fundamentals_index
    gas_cycles_index
    icres_index
-   steam_cycles_index   
+   steam_cycles_index
+   combustion_index
 
 .. only:: html
 	  

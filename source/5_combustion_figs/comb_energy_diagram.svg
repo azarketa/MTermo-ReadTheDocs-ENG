@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- comb_energy_diagram: energy along the reaction path; exothermic CH4 combustion and endothermic NO formation -->
+<svg
+   width="236mm"
+   height="96mm"
+   viewBox="0 0 236 96"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs id="defs1">
+    <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+            transform="rotate(180,0.125,0)" />
+    </marker>
+    <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+    </marker>
+    <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+    </marker>
+  </defs>
+    <radialGradient id="sph_5a5a5a" cx="0.5" cy="0.5" r="0.5" fx="0.33" fy="0.3"><stop offset="0" style="stop-color:#d6d6d6" /><stop offset="0.45" style="stop-color:#5a5a5a" /><stop offset="1" style="stop-color:#3b3b3b" /></radialGradient>
+    <radialGradient id="sph_e53935" cx="0.5" cy="0.5" r="0.5" fx="0.33" fy="0.3"><stop offset="0" style="stop-color:#f8cecc" /><stop offset="0.45" style="stop-color:#e53935" /><stop offset="1" style="stop-color:#952522" /></radialGradient>
+    <radialGradient id="sph_f4f4f4" cx="0.5" cy="0.5" r="0.5" fx="0.33" fy="0.3"><stop offset="0" style="stop-color:#fcfcfc" /><stop offset="0.45" style="stop-color:#f4f4f4" /><stop offset="1" style="stop-color:#9f9f9f" /></radialGradient>
+    <radialGradient id="sph_3f6fd8" cx="0.5" cy="0.5" r="0.5" fx="0.33" fy="0.3"><stop offset="0" style="stop-color:#cfdbf5" /><stop offset="0.45" style="stop-color:#3f6fd8" /><stop offset="1" style="stop-color:#29488c" /></radialGradient>
+    <g transform="translate(0,10)">
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 8,68 L 8,4" />
+    <path style="fill:#212121;stroke:none" d="M 8,2 L 8.95,4.4 L 7.05,4.4 Z" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 8,68 L 112,68" />
+    <path style="fill:#212121;stroke:none" d="M 114,68 L 111.6,68.95 L 111.6,67.05 Z" />
+    <text transform="translate(5.5,34) rotate(-90)" x="0" y="0" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Energy (enthalpy)</text>
+    <text x="114" y="73" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">reaction progress <tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">→</tspan></text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.9" d="M 12,26 H 34 C 42,26 53,6 61,6 C 69,6 72.08,56 80.08,56 H 84" />
+    <path style="fill:none;stroke:#555555;stroke-width:0.35;stroke-dasharray:1,0.5" d="M 34,26 H 93" />
+    <path style="fill:none;stroke:#555555;stroke-width:0.35;stroke-dasharray:1,0.5" d="M 16,6 H 69" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.45" d="M 17,25.7 V 8.4" />
+    <path style="fill:#212121;stroke:none" d="M 17,6 L 17.85,8.2 L 16.15,8.2 Z" />
+    <path style="fill:none;stroke:none" d="M 17,6.3 V 23.6" />
+    <path style="fill:#212121;stroke:none" d="M 17,26 L 16.15,23.8 L 17.85,23.8 Z" />
+    <text x="18.5" y="14.197" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">activation</text>
+    <text x="18.5" y="18.396" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">energy</text>
+    <text x="61" y="3" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:middle">transition state</text>
+    <path style="fill:none;stroke:#0072B2;stroke-width:0.7" d="M 90,26 V 53.6" />
+    <path style="fill:#0072B2;stroke:none" d="M 90,56 L 89.05,53.6 L 90.95,53.6 Z" />
+    <text x="92" y="40.617" style="font-size:4.4px;font-family:Gulliver;fill:#0072B2;stroke:none;text-anchor:start"><tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">Δ</tspan><tspan style="font-family:Gulliver Italic">H</tspan> &lt; 0</text>
+    <text x="92" y="45.197" style="font-size:3.8px;font-family:Gulliver;fill:#0072B2;stroke:none;text-anchor:start">exothermic</text>
+    <circle cx="18.032" cy="37.657" r="0.95" style="fill:url(#sph_f4f4f4);stroke:#212121;stroke-width:0.15" />
+    <circle cx="14.968" cy="37.657" r="0.95" style="fill:url(#sph_f4f4f4);stroke:#212121;stroke-width:0.15" />
+    <circle cx="16.5" cy="36.5" r="1.55" style="fill:url(#sph_5a5a5a);stroke:#212121;stroke-width:0.15" />
+    <circle cx="14.968" cy="35.343" r="0.95" style="fill:url(#sph_f4f4f4);stroke:#212121;stroke-width:0.15" />
+    <circle cx="18.032" cy="35.343" r="0.95" style="fill:url(#sph_f4f4f4);stroke:#212121;stroke-width:0.15" />
+    <circle cx="21.85" cy="36.5" r="1.45" style="fill:url(#sph_e53935);stroke:#212121;stroke-width:0.15" />
+    <circle cx="24.15" cy="36.5" r="1.45" style="fill:url(#sph_e53935);stroke:#212121;stroke-width:0.15" />
+    <circle cx="28.35" cy="36.5" r="1.45" style="fill:url(#sph_e53935);stroke:#212121;stroke-width:0.15" />
+    <circle cx="30.65" cy="36.5" r="1.45" style="fill:url(#sph_e53935);stroke:#212121;stroke-width:0.15" />
+    <text x="13" y="31" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">CH<tspan style="font-size:65%;baseline-shift:sub">4</tspan> + 2 O<tspan style="font-size:65%;baseline-shift:sub">2</tspan></text>
+    <circle cx="80.78" cy="51" r="1.45" style="fill:url(#sph_e53935);stroke:#212121;stroke-width:0.15" />
+    <circle cx="85.38" cy="51" r="1.45" style="fill:url(#sph_e53935);stroke:#212121;stroke-width:0.15" />
+    <circle cx="83.08" cy="51" r="1.55" style="fill:url(#sph_5a5a5a);stroke:#212121;stroke-width:0.15" />
+    <circle cx="88.13" cy="52.2" r="0.95" style="fill:url(#sph_f4f4f4);stroke:#212121;stroke-width:0.15" />
+    <circle cx="91.03" cy="52.2" r="0.95" style="fill:url(#sph_f4f4f4);stroke:#212121;stroke-width:0.15" />
+    <circle cx="89.58" cy="51" r="1.45" style="fill:url(#sph_e53935);stroke:#212121;stroke-width:0.15" />
+    <circle cx="94.63" cy="52.2" r="0.95" style="fill:url(#sph_f4f4f4);stroke:#212121;stroke-width:0.15" />
+    <circle cx="97.53" cy="52.2" r="0.95" style="fill:url(#sph_f4f4f4);stroke:#212121;stroke-width:0.15" />
+    <circle cx="96.08" cy="51" r="1.45" style="fill:url(#sph_e53935);stroke:#212121;stroke-width:0.15" />
+    <text x="80.08" y="61" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">CO<tspan style="font-size:65%;baseline-shift:sub">2</tspan> + 2 H<tspan style="font-size:65%;baseline-shift:sub">2</tspan>O(<tspan style="font-family:Gulliver Italic">g</tspan>)</text>
+    <text x="61" y="-6.5" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">(a) Exothermic: combustion of methane</text>
+    <text x="61" y="79" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:middle"><tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">Δ</tspan><tspan style="font-family:Gulliver Italic">H</tspan> = <tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">−</tspan>802.6 MJ/kmol CH<tspan style="font-size:65%;baseline-shift:sub">4</tspan> (25 °C, 1 atm)</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 130,68 L 130,4" />
+    <path style="fill:#212121;stroke:none" d="M 130,2 L 130.95,4.4 L 129.05,4.4 Z" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 130,68 L 234,68" />
+    <path style="fill:#212121;stroke:none" d="M 236,68 L 233.6,68.95 L 233.6,67.05 Z" />
+    <text transform="translate(127.5,34) rotate(-90)" x="0" y="0" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Energy (enthalpy)</text>
+    <text x="236" y="73" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">reaction progress <tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">→</tspan></text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.9" d="M 134,50 H 156 C 164,50 175,8 183,8 C 191,8 194.08,30 202.08,30 H 206" />
+    <path style="fill:none;stroke:#555555;stroke-width:0.35;stroke-dasharray:1,0.5" d="M 156,50 H 215" />
+    <path style="fill:none;stroke:#555555;stroke-width:0.35;stroke-dasharray:1,0.5" d="M 138,8 H 191" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.45" d="M 139,49.7 V 10.4" />
+    <path style="fill:#212121;stroke:none" d="M 139,8 L 139.85,10.2 L 138.15,10.2 Z" />
+    <path style="fill:none;stroke:none" d="M 139,8.3 V 47.6" />
+    <path style="fill:#212121;stroke:none" d="M 139,50 L 138.15,47.8 L 139.85,47.8 Z" />
+    <text x="140.5" y="27.197" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">activation</text>
+    <text x="140.5" y="31.396" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">energy</text>
+    <text x="183" y="5" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:middle">transition state</text>
+    <path style="fill:none;stroke:#D55E00;stroke-width:0.7" d="M 212,50 V 32.4" />
+    <path style="fill:#D55E00;stroke:none" d="M 212,30 L 212.95,32.4 L 211.05,32.4 Z" />
+    <text x="214" y="39.617" style="font-size:4.4px;font-family:Gulliver;fill:#D55E00;stroke:none;text-anchor:start"><tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">Δ</tspan><tspan style="font-family:Gulliver Italic">H</tspan> &gt; 0</text>
+    <text x="214" y="44.197" style="font-size:3.8px;font-family:Gulliver;fill:#D55E00;stroke:none;text-anchor:start">endothermic</text>
+    <circle cx="137.35" cy="60.5" r="1.45" style="fill:url(#sph_3f6fd8);stroke:#212121;stroke-width:0.15" />
+    <circle cx="139.65" cy="60.5" r="1.45" style="fill:url(#sph_3f6fd8);stroke:#212121;stroke-width:0.15" />
+    <circle cx="143.85" cy="60.5" r="1.45" style="fill:url(#sph_e53935);stroke:#212121;stroke-width:0.15" />
+    <circle cx="146.15" cy="60.5" r="1.45" style="fill:url(#sph_e53935);stroke:#212121;stroke-width:0.15" />
+    <text x="135" y="55" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">N<tspan style="font-size:65%;baseline-shift:sub">2</tspan> + O<tspan style="font-size:65%;baseline-shift:sub">2</tspan></text>
+    <circle cx="203.93" cy="25" r="1.45" style="fill:url(#sph_3f6fd8);stroke:#212121;stroke-width:0.15" />
+    <circle cx="206.23" cy="25" r="1.45" style="fill:url(#sph_e53935);stroke:#212121;stroke-width:0.15" />
+    <circle cx="210.43" cy="25" r="1.45" style="fill:url(#sph_3f6fd8);stroke:#212121;stroke-width:0.15" />
+    <circle cx="212.73" cy="25" r="1.45" style="fill:url(#sph_e53935);stroke:#212121;stroke-width:0.15" />
+    <text x="202.08" y="35" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">2 NO</text>
+    <text x="183" y="-6.5" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">(b) Endothermic: formation of NO</text>
+    <text x="183" y="79" style="font-size:3.8px;font-family:Gulliver;fill:#555555;stroke:none;text-anchor:middle"><tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">Δ</tspan><tspan style="font-family:Gulliver Italic">H</tspan> = +182.5 MJ/kmol N<tspan style="font-size:65%;baseline-shift:sub">2</tspan> (25 °C, 1 atm)</text>
+    </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1NDMyOGQ0NS1lMjIwLTRjOTEtOTE5Ny0xYTIyNzgzOWE0NjUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBpy5LGZoTFChmbAP7SgAx8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowODM2MGU2My0wMDEyLTRjMjktOWRkZS1kYWM4NDhlOTQzMzJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoIasbnGJllKszR3TY8JOCdAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg6LbkF/QHmBuUSOQVTUKU5OvEUGC53waf+1QyddK8BYekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLmMRZ9RwGxI+sjcPQZCntMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHkwSqNWYrqeDL+LfsG+wRsLVbGmaC+b1qivkFaiZdt2ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS7NZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU0MzI4ZDQ1LWUyMjAtNGM5MS05MTk3LTFhMjI3ODM5YTQ2NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjczYjZmYWZmLWZkMmEtNDg1MS1iMmUyLTIxNDkwZGVkZDE0N3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDotuQX9AeYG5RI5BVNQpTk68RQYLnfBp/7VDJ10rwFh6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggHp4sQNmJxgKqv+WG3xGHWCqMJjZwxLAIcaCzMvkRuAGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggbj8qUc/UiKn5h/iixDPRirow9IwsWGF11O4rYERxySV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJ00/8ASi1Jz6eiVUrgBDX3+SKNl99ivrCmBuR22noCuPOq4UwxTe79Xp5bQ2oI+tedIn2QWwUE4ms3KOGxYm7M=</c2pa:manifest></metadata></svg>
