@@ -220,3 +220,8 @@ making it possible to define and integrate its thermodynamic properties.
 * States describe the condition of a system; processes describe transformations between states.
 * Relaxation time connects dynamics with equilibrium.
 * Quasi-static processes, though idealized, form the analytical foundation of Thermodynamics.
+
+
+```python
+
+```

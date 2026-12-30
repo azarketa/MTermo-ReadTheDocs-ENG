@@ -382,4 +382,3 @@ Common-rail is not merely “higher pressure.” The key advantage is the abilit
 - In SI engines, overfeeding is constrained by **knock**; intercooling and combustion control are central to enabling high performance with acceptable efficiency.
 - In Diesel engines, overfeeding is naturally compatible with compression ignition, but thermal/emissions management becomes more critical; intercooling is a powerful system lever.
 - The evolution of SI and Diesel technologies is driven by the coupled goals of efficiency, emissions compliance, and drivability—achieved through improved fueling systems, overfeeding architectures, and electronic control.
-
