@@ -28,6 +28,14 @@ $$
 
 This indicates that the **specific enthalpy change** equals the **negative of the shaft work per unit mass**.
 
+:::{figure} 1_fundamentals_figs/turbine_cv.svg
+:name: fig-turbine-cv
+:width: 40%
+:align: center
+
+Turbine as a control volume (dashed): the steam enters with a high specific enthalpy $h$ and leaves with a lower one, and the difference leaves the system as shaft work, $w_{\text{shaft}} > 0$.
+:::
+
 :::{important}
 
 **PHYSICAL INTERPRETATION**
@@ -56,6 +64,14 @@ $$
 
 This expression shows that the **drop or gain in enthalpy** is entirely converted into **kinetic energy** (or vice versa).
 
+:::{figure} 1_fundamentals_figs/nozzle_cv.svg
+:name: fig-nozzle-cv
+:width: 80%
+:align: center
+
+Nozzle: from the inlet to the outlet the specific enthalpy $h$ falls and the velocity $c$ rises (the fluid, coloured by an illustrative temperature, cools as it accelerates); a diffuser does the opposite.
+:::
+
 :::{tip}
 
 **ON FLOW GEOMETRY**
@@ -81,6 +97,14 @@ $$
 $$
 
 This means that the **heat supplied to the control volume** directly increases the **enthalpy** of the flowing fluid, primarily as an increase in **internal energy** and **temperature**.
+
+:::{figure} 1_fundamentals_figs/heater_cv.svg
+:name: fig-heater-cv
+:width: 80%
+:align: center
+
+Heater: the heat $q$ supplied through the wall of the control volume (dashed) raises the specific enthalpy $h$ of the fluid from the inlet to the outlet (the fluid, coloured by an illustrative temperature, warms up).
+:::
 
 :::{note}
 
@@ -115,6 +139,14 @@ h = u + pv \implies u_2 - u_1 = -(p_2v_2 - p_1v_1).
 $$
 
 This means that a **decrease in flow work** (drop in $Pv$) must be balanced by an **increase in internal energy** ($u$), or vice versa.
+
+:::{figure} 1_fundamentals_figs/throttle_cv.svg
+:name: fig-throttle-cv
+:width: 80%
+:align: center
+
+Throttling: the restriction (here an orifice plate, with the eddies it sheds downstream) drops the pressure $p$ from the inlet to the outlet at constant enthalpy.
+:::
 In practice, the pressure drop usually causes the **temperature to decrease**, as part of the internal energy is expended to perform the pressure–volume work.
 
 :::{note}
@@ -149,6 +181,14 @@ $$
 
 Hence, the **enthalpy increase of one fluid** equals the **enthalpy decrease of the other**.
 
+:::{figure} 1_fundamentals_figs/hx_cv.svg
+:name: fig-hx-cv
+:width: 85%
+:align: center
+
+Double-pipe counterflow heat exchanger: the hot fluid $a$ (inner tube) cools down from its inlet to its outlet, while the cold fluid $b$ (shell) warms up; the two streams never mix.
+:::
+
 :::{note}
 
 **PRACTICAL EXAMPLES**
@@ -182,6 +222,14 @@ $$
 
 The resulting outlet enthalpy $h_3$ represents a **mass-weighted average** of the inlet enthalpies.
 
+:::{figure} 1_fundamentals_figs/tee_mixer.svg
+:name: fig-tee-mixer
+:width: 55%
+:align: center
+
+Mixing at a tee: hot (1) and cold (2) water merge and leave as a single stream (3) whose state lies in between, each inlet fading to the mixed tone as it approaches the junction.
+:::
+
 :::{tip}
 
 **APPLICATIONS**
@@ -194,6 +242,14 @@ Mixing devices are found in **combustion chambers**, **humidifiers**, and **stea
 (subsec_summary_table_canonical_systems)=
 
 ### Summary of canonical steady-flow systems
+
+:::{figure} 1_fundamentals_figs/steady_flow_devices.svg
+:name: fig-steady-flow-devices
+:width: 100%
+:align: center
+
+The canonical steady-flow devices: nozzle, diffuser, throttling valve, turbine, compressor, mixing chamber and heat exchanger, each fluid coloured by an illustrative temperature (expansion cools, compression heats).
+:::
 
 | **Device**            | **Main energy interaction** | **Simplified form of the $1^{\text{st}}$ law** | **Typical assumptions**                                           | **Main physical effect**                                  |
 | :-------------------- | :-------------------------- | :--------------------------------------------- | :---------------------------------------------------------------- | :-------------------------------------------------------- |

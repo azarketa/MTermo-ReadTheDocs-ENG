@@ -77,6 +77,14 @@ $$
 
 where the Mach number is $Ma = \dfrac{c}{c_s}$ and the speed of sound is $c_s = \sqrt{\gamma R T}$.
 
+:::{figure} 2_gas_cycles_figs/nz_nozzle_diffuser.svg
+:name: fig-nz-nozzle-diffuser
+:width: 75%
+:align: center
+
+Subsonic nozzle (the flow accelerates, $c_2 > c_1$, and its pressure falls, $p_2 < p_1$) and subsonic diffuser (the flow decelerates, $c_2 < c_1$, and its pressure rises, $p_2 > p_1$).
+:::
+
 :::{important}
 
 **GEOMETRY DEPENDS ON THE FLOW REGIME**
@@ -93,6 +101,14 @@ accelerate or decelerate a flow.
 
 :::
 
+:::{figure} 2_gas_cycles_figs/nz_cd_cases.svg
+:name: fig-nz-cd-cases
+:width: 90%
+:align: center
+
+The four area–velocity cases: (a) nozzles, $dc > 0$ (case 1 subsonic and converging, case 2 supersonic and diverging); (b) diffusers, $dc < 0$ (case 3 supersonic and converging, case 4 subsonic and diverging).
+:::
+
 ---
 
 (subsec_back_pressure_effect)=
@@ -107,6 +123,14 @@ When the discharge pressure reaches a **critical value**, the flow becomes **cho
 - further reductions in discharge pressure do not increase $\dot{m}$.
 
 This saturation effect is particularly relevant in convergent–divergent (Laval) nozzles.
+
+:::{figure} 2_gas_cycles_figs/nz_conv_choking.svg
+:name: fig-nz-conv-choking
+:width: 85%
+:align: center
+
+Convergent nozzle fed from a reservoir ($p_0$, $T_0$), computed for air ($\gamma = 1.4$): (a) pressure along the nozzle for decreasing back pressure $p_b$ (a: no flow; b, c: subsonic; d: critical, $p_M/p_0 = 0.528$; e: choked, the expansion ends outside the nozzle); (b) mass flow rate, constant once the nozzle is choked.
+:::
 
 :::{note}
 
@@ -128,11 +152,27 @@ Consider a convergent–divergent nozzle designed to operate with supersonic exp
 - For lower discharge pressures, the flow becomes **supersonic** in part of the divergent section, but a **normal shock** may appear inside the nozzle. Downstream of the shock the flow becomes subsonic again, and the remainder of the divergent duct behaves as a diffuser.
 - As the discharge pressure decreases further, the shock moves downstream and may eventually reach the nozzle exit.
 
+:::{figure} 2_gas_cycles_figs/nz_cd_pressure.svg
+:name: fig-nz-cd-pressure
+:width: 60%
+:align: center
+
+Pressure distributions in a convergent–divergent nozzle (exit-to-throat area ratio 2, air): a–d subsonic (d critical), e–h normal shock in the divergent part (h at the exit plane), i overexpanded, j design, k underexpanded.
+:::
+
 Once the internal flow reaches its fully expanded isentropic pattern, further reductions of discharge pressure are compensated outside the nozzle. This leads to three classic regimes:
 
 - **Overexpanded nozzle:** $p_e < p_{\text{amb}}$; oblique shocks form outside the nozzle to compress the jet. Typical at low altitude (high ambient pressure).
 - **Ideally expanded nozzle:** $p_e = p_{\text{amb}}$; no external shock structure is needed.
 - **Underexpanded nozzle:** $p_e > p_{\text{amb}}$; expansion continues outside the nozzle through expansion fans and shock cells. Typical at high altitude (low ambient pressure).
+
+:::{figure} 2_gas_cycles_figs/nz_jets.svg
+:name: fig-nz-jets
+:width: 85%
+:align: center
+
+Exit jets of an overexpanded (a) and an underexpanded (b) supersonic nozzle, with their wave and shock-cell patterns (conceptual).
+:::
 
 ---
 

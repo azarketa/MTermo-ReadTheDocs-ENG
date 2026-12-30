@@ -28,11 +28,27 @@ A **Carnot cycle** is the **idealized reversible cycle** of a heat engine. It co
 4. **Adiabatic compression (4–1):**
    The system is again isolated, and compression continues **adiabatically** until the temperature rises back to $T_H$, returning to the initial state.
 
+:::{figure} 1_fundamentals_figs/carnot_pistons.svg
+:name: fig-carnot-pistons
+:width: 55%
+:align: center
+
+The four processes of a Carnot heat engine in a piston-cylinder device: isothermal expansion in contact with the source at $T_H$ (*a*), adiabatic expansion (*b*), isothermal compression in contact with the sink at $T_L$ (*c*) and adiabatic compression (*d*).
+:::
+
 During one complete cycle, the system absorbs $Q_H$ from the high-temperature reservoir, rejects $Q_L$ to the low-temperature reservoir, and delivers a **net work output**
 
 $$
 W_{\text{net,out}} = Q_H - Q_L.
 $$
+
+:::{figure} 1_fundamentals_figs/carnot_pv_engine.svg
+:name: fig-carnot-pv-engine
+:width: 60%
+:align: center
+
+Schematic $p$-$V$ diagram of the Carnot cycle (clockwise): two isotherms ($pV = \text{const.}$) and two adiabats ($pV^{\gamma} = \text{const.}$) enclose the net work output.
+:::
 
 Even though every step is reversible, the **$2^{\text{nd}}$ law** is fully respected:
 some energy must always be rejected as heat, so the total conversion of $Q_H$ into work is impossible.
@@ -56,6 +72,14 @@ Because the Carnot cycle is **reversible**, it can be **operated in reverse**. W
 * The system **receives work input** $W_{\text{in}}$.
 * It **absorbs heat** $Q_L$ from a low-temperature reservoir.
 * It **rejects heat** $Q_H$ to a high-temperature reservoir.
+
+:::{figure} 1_fundamentals_figs/carnot_pv_refrigerator.svg
+:name: fig-carnot-pv-refrigerator
+:width: 60%
+:align: center
+
+Schematic $p$-$V$ diagram of the inverse Carnot cycle (counterclockwise): $Q_L$ absorbed at $T_L$, $Q_H$ rejected at $T_H$ and net work input.
+:::
 
 The process satisfies the **Clausius postulate**: heat can flow from cold to hot **only if external work is supplied**.
 
@@ -85,6 +109,14 @@ The analysis of Carnot cycles leads to two fundamental propositions that form th
    All reversible heat engines operating between the same two reservoirs have the same efficiency, regardless of the working fluid or construction details.
    :::
 
+:::{figure} 1_fundamentals_figs/carnot_postulates.svg
+:name: fig-carnot-postulates
+:width: 70%
+:align: center
+
+Carnot's postulates: an irreversible engine (1) is less efficient than a reversible one (2) between the same reservoirs, and two reversible engines (2, 3) are equally efficient.
+:::
+
 ---
 
 (subsec_thermodynamic_temperature_scale)=
@@ -94,6 +126,14 @@ The **Carnot postulates** make it possible to define a **temperature scale** tha
 
 Consider three **reversible heat engines**, labeled A, B, and C, arranged in cascade between three thermal reservoirs at temperatures $T_1$, $T_2$, and $T_3$, with $T_1 > T_2 > T_3$.
 Engine A operates between $T_1$ and $T_2$, engine B between $T_2$ and $T_3$, and engine C between $T_1$ and $T_3$.
+
+:::{figure} 1_fundamentals_figs/temp_scale.svg
+:name: fig-temp-scale
+:width: 45%
+:align: center
+
+Reversible heat engines A and B in series ($T_1 \to T_2 \to T_3$) and C operating directly between $T_1$ and $T_3$.
+:::
 
 For any reversible heat engine, the thermal efficiency is expressed as
 
@@ -199,6 +239,22 @@ $$
 $$
 
 These represent the **maximum theoretical values** attainable by any refrigeration or heat-pump system operating between the same temperatures.
+
+:::{figure} 1_fundamentals_figs/carnot_he_cases.svg
+:name: fig-carnot-he-cases
+:width: 70%
+:align: center
+
+Heat engines between 1000 K and 300 K ($\eta_{\text{Carnot}} = 70\%$): reversible (70 %), irreversible (45 %) and impossible (80 %).
+:::
+
+:::{figure} 1_fundamentals_figs/carnot_r_cases.svg
+:name: fig-carnot-r-cases
+:width: 75%
+:align: center
+
+Refrigerators between 300 K and 275 K ($\text{COP}_{\text{R,Carnot}} = 11$): reversible (COP$_\text{R}$ = 11), irreversible (7) and impossible (13).
+:::
 
 :::{important}
 

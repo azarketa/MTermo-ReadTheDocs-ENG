@@ -182,7 +182,23 @@ Although countless processes exist, only a few idealized cases have analytical i
 1. **Cyclic processes (cycles):** repetitive transformations that start and end at the same state.
    Examples include power and refrigeration cycles.
 
+   :::{figure} 1_fundamentals_figs/thermodynamic_cycles_examples.svg
+   :name: fig-cycles-examples
+   :width: 100%
+   :align: center
+
+   Examples of thermodynamic cycles: the ideal Otto and Diesel cycles on the $p$–$v$ diagram and the ideal Rankine cycle on the $T$–$s$ diagram of water (dashed: variant with superheating, 1′–2′). In every case the system returns to its initial state 1.
+   :::
+
 2. **Quasi-static (reversible) processes:** infinitely slow transformations in which the system remains infinitesimally close to equilibrium at all times. In practice, no process is truly quasi-static, but this idealization allows us to derive fundamental relationships among state variables.
+
+   :::{figure} 1_fundamentals_figs/quasi_static_process.svg
+   :name: fig-quasi-static-process
+   :width: 85%
+   :align: center
+
+   Quasi-static compression: small pebbles are added to the piston one at a time, so that the gas passes through a succession of equilibrium states. Since each of them is an equilibrium state, its pressure and volume can be measured and the process can be drawn as a continuous curve on the $p$–$V$ diagram.
+   :::
 
 :::{important}
 

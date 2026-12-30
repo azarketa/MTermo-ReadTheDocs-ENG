@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- steam_rankine_plant: simple Rankine plant: pump, boiler, turbine and condenser -->
+<svg
+   width="172mm"
+   height="120mm"
+   viewBox="0 0 172 120"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs id="defs1">
+    <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+            transform="rotate(180,0.125,0)" />
+    </marker>
+    <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+    </marker>
+    <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+    </marker>
+  </defs>
+
+  <g inkscape:label="Boiler" inkscape:groupmode="layer" id="layer_boiler">
+    <defs><linearGradient id="boil_steam_rankine_plant" x1="0" y1="74" x2="0" y2="14" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#f5c1b6" /><stop offset="1" style="stop-color:#f1f1f1" /></linearGradient></defs>
+    <path style="fill:url(#boil_steam_rankine_plant);stroke:none" d="M 22,14 H 56 V 74 H 22 Z" />
+  </g>
+
+  <g inkscape:label="Pipes" inkscape:groupmode="layer" id="layer_pipes">
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 51,62 L 28,62 L 28,50 L 51,50 L 51,38 L 28,38 L 28,26 L 51,26" />
+    <defs><linearGradient id="bc_steam_rankine_plant" x1="0" y1="62" x2="0" y2="26" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#8597e3" /><stop offset="1" style="stop-color:#efa290" /></linearGradient></defs>
+    <path style="fill:none;stroke:url(#bc_steam_rankine_plant);stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 51,62 L 28,62 L 28,50 L 51,50 L 51,38 L 28,38 L 28,26 L 51,26" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 51,26 L 84,26" />
+    <path style="fill:none;stroke:#efa290;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 51,26 L 84,26" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 106,42.008 L 106,87" />
+    <path style="fill:none;stroke:#8597e3;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 106,42.008 L 106,87" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 83,101.5 L 75.5,101.5" />
+    <path style="fill:none;stroke:#8597e3;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 83,101.5 L 75.5,101.5" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 63.1,92 L 63.1,62 L 51,62" />
+    <path style="fill:none;stroke:#8597e3;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 63.1,92 L 63.1,62 L 51,62" />
+  </g>
+
+  <g inkscape:label="Condenser" inkscape:groupmode="layer" id="layer_condenser">
+    <defs><linearGradient id="cond_steam_rankine_plant" x1="0" y1="86" x2="0" y2="106" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#b0bbed" /><stop offset="1" style="stop-color:#8597e3" /></linearGradient></defs>
+    <path style="fill:url(#cond_steam_rankine_plant);stroke:#212121;stroke-width:1.5" d="M 84,86 H 132 V 106 H 84 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 102.4,84 H 109.6 V 88 H 102.4 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 82,97.9 H 86 V 105.1 H 82 Z" />
+  </g>
+
+  <g inkscape:label="Boiler walls" inkscape:groupmode="layer" id="layer_boiler_walls">
+    <path style="fill:none;stroke:#212121;stroke-width:1.5" d="M 22,14 H 56 V 74 H 22 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 54,58.4 H 58 V 65.6 H 54 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 54,22.4 H 58 V 29.6 H 54 Z" />
+  </g>
+
+  <g inkscape:label="Machines" inkscape:groupmode="layer" id="layer_machines">
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 84,23.4 H 89 V 28.6 H 84 Z"/>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 103.4,35.492 H 108.6 V 42.008 H 103.4 Z"/>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 88,20 L 112,13 L 112,39 L 88,32 Z"/>
+    <text x="100" y="29.308" style="font-size:9px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">T</text>
+    <path style="fill:none;stroke:#4d4d4d;stroke-width:1.4" d="M 112,26 H 122" />
+    <path style="fill:#4d4d4d;stroke:#212121;stroke-width:1.5" d="M 111.5,24 H 114.1 V 28 H 111.5 Z" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.4;stroke-linecap:round;marker-end:url(#arrowDim)" d="M 116.872,24.974 L 116.94,24.592 L 117.029,24.237 L 117.137,23.916 L 117.261,23.636 L 117.4,23.402 L 117.55,23.218 L 117.71,23.089 L 117.875,23.016 L 118.042,23.002 L 118.208,23.046 L 118.371,23.147 L 118.526,23.304 L 118.671,23.513 L 118.803,23.771 L 118.919,24.072 L 119.018,24.41 L 119.096,24.78 L 119.154,25.173 L 119.188,25.582 L 119.2,26 L 119.188,26.418 L 119.154,26.827 L 119.096,27.22 L 119.018,27.59 L 118.919,27.928 L 118.803,28.229 L 118.671,28.487 L 118.526,28.696 L 118.371,28.853 L 118.208,28.954 L 118.042,28.998 L 117.875,28.984 L 117.71,28.911 L 117.55,28.782 L 117.4,28.598 L 117.261,28.364 L 117.137,28.084 L 117.029,27.763 L 116.94,27.408 L 116.872,27.026" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 66,98.9 H 75.5 V 104.1 H 66 Z"/>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 60.5,92 H 65.7 V 101.5 H 60.5 Z"/>
+    <circle cx="66" cy="101.5" r="5.5" style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" />
+    <text x="66" y="103.705" style="font-size:6px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">P</text>
+  </g>
+
+  <g inkscape:label="Flow arrows" inkscape:groupmode="layer" id="layer_flow_arrows">
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 68,26 78,26" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 106,50 106,60" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 80,101.5 74,101.5" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 63.1,84 63.1,76" />
+  </g>
+
+  <g inkscape:label="Energy" inkscape:groupmode="layer" id="layer_energy">
+    <path style="fill:none;stroke:#dc5d4a;stroke-width:0.7;stroke-linecap:round;stroke-linejoin:round" d="M 8,44 L 8.221,44.077 L 8.442,44.286 L 8.662,44.561 L 8.883,44.81 L 9.104,44.935 L 9.325,44.778 L 9.546,44.421 L 9.767,44 L 9.988,43.579 L 10.208,43.222 L 10.429,42.984 L 10.65,42.9 L 10.871,42.984 L 11.092,43.222 L 11.312,43.579 L 11.533,44 L 11.754,44.421 L 11.975,44.778 L 12.196,45.016 L 12.417,45.1 L 12.637,45.016 L 12.858,44.778 L 13.079,44.421 L 13.3,44 L 13.521,43.579 L 13.742,43.222 L 13.962,42.984 L 14.183,42.9 L 14.404,42.984 L 14.625,43.222 L 14.846,43.579 L 15.067,44 L 15.288,44.421 L 15.508,44.778 L 15.729,45.016 L 15.95,45.1 L 16.171,45.016 L 16.392,44.778 L 16.612,44.421 L 16.833,44 L 17.054,43.579 L 17.275,43.222 L 17.496,43.065 L 17.717,43.19 L 17.938,43.439 L 18.158,43.714 L 18.379,43.923 L 18.6,44" />
+    <path style="fill:#dc5d4a;stroke:none" d="M 21,44 L 18.6,44.95 L 18.6,43.05 Z" />
+    <text x="4" y="38" style="font-size:6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start"><tspan style="font-family:Gulliver Italic">q</tspan><tspan style="font-size:65%;baseline-shift:sub">in</tspan></text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.7" d="M 122,26 L 134,26" />
+    <path style="fill:#212121;stroke:none" d="M 136,26 L 133.6,26.95 L 133.6,25.05 Z" />
+    <text x="137" y="28.205" style="font-size:6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start"><tspan style="font-family:Gulliver Italic">w</tspan><tspan style="font-size:65%;baseline-shift:sub">turb,out</tspan></text>
+    <path style="fill:none;stroke:#5f7fe8;stroke-width:0.7;stroke-linecap:round;stroke-linejoin:round" d="M 108,107 L 107.906,107.269 L 107.652,107.537 L 107.317,107.806 L 107.015,108.075 L 106.984,108.344 L 107.222,108.612 L 107.579,108.881 L 108,109.15 L 108.421,109.419 L 108.778,109.688 L 109.016,109.956 L 109.1,110.225 L 109.016,110.494 L 108.778,110.763 L 108.421,111.031 L 108,111.3 L 107.579,111.569 L 107.222,111.838 L 106.984,112.106 L 106.9,112.375 L 106.984,112.644 L 107.222,112.912 L 107.579,113.181 L 108,113.45 L 108.421,113.719 L 108.778,113.987 L 109.016,114.256 L 108.985,114.525 L 108.683,114.794 L 108.348,115.062 L 108.094,115.331 L 108,115.6" />
+    <path style="fill:#5f7fe8;stroke:none" d="M 108,118 L 107.05,115.6 L 108.95,115.6 Z" />
+    <text x="111" y="116.205" style="font-size:6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start"><tspan style="font-family:Gulliver Italic">q</tspan><tspan style="font-size:65%;baseline-shift:sub">out</tspan></text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.7" d="M 50,110.5 L 60.025,106.385" />
+    <path style="fill:#212121;stroke:none" d="M 61.875,105.625 L 60.016,107.415 L 59.294,105.658 Z" />
+    <text x="49" y="112.705" style="font-size:6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end"><tspan style="font-family:Gulliver Italic">w</tspan><tspan style="font-size:65%;baseline-shift:sub">pump,in</tspan></text>
+  </g>
+
+  <g inkscape:label="States" inkscape:groupmode="layer" id="layer_states">
+    <circle cx="78" cy="101.5" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 78,102.25 L 78,105.9" />
+    <circle cx="78" cy="108.5" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="78" y="110.043" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">1</text>
+    <circle cx="63.1" cy="70" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 62.35,70 L 58.7,70" />
+    <circle cx="56.1" cy="70" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="56.1" y="71.543" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">2</text>
+    <circle cx="74" cy="26" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 74,25.25 L 74,21.6" />
+    <circle cx="74" cy="19" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="74" y="20.544" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">3</text>
+    <circle cx="106" cy="66" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 106.75,66 L 110.4,66" />
+    <circle cx="113" cy="66" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="113" y="67.543" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">4</text>
+  </g>
+
+  <g inkscape:label="Labels" inkscape:groupmode="layer" id="layer_labels">
+    <text x="39" y="22.131" style="font-size:5.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Boiler</text>
+    <text x="100" y="10.131" style="font-size:5.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Turbine</text>
+    <text x="114" y="97.132" style="font-size:5.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Condenser</text>
+    <text x="66" y="114.632" style="font-size:5.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Pump</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNjU0MjE1OC00ZGI0LTQzZGYtYWU3NS1mYjE0NjIzZTE3NTAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAVxNtv6rTzJg6lFuQijKAsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowYWZlMThjYS0yNmMyLTQyMjMtOGZhZC02YzQyMDM0MDg2ZjdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoV4ubozhJ0cu9t5ZMPzOMBQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggP+z/gUqxl/di9YMQ6/CfIkE06ejSVp5yBrDQoEIhGw+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHnFIA896c33IT2RAEIdB1YAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIWol+QULvqRdwzrdbgD/uNadwd4gCgI1HXtHO9yp3GjZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTCXZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE2NTQyMTU4LTRkYjQtNDNkZi1hZTc1LWZiMTQ2MjNlMTc1MC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM4NzhkZmNiLTgwZTItNDI0Ny1hNTRiLWUwODRiNzU3MmFmNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA/7P+BSrGX92L1gxDr8J8iQTTp6NJWnnIGsNCgQiEbD6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggnaiR6/BaIeD4GqrXupUQPAiQlH2IFXH806GIJ6wOB0eiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggPzbx9+xQy1X7rumzbSItE4i7lRCudofQSK2+igN34RV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGZcRDktFhrE0FwdyRzCoYLyrcx6WttNIAh02mgnnEiTIMz0a/88Tb/wbv20JNo/+OCuxaG9BjuySiV6hrWm3IA=</c2pa:manifest></metadata></svg>

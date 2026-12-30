@@ -101,6 +101,14 @@ $$
 
 Here the numerator represents the *ideal* (minimum) energy input, and the denominator the *actual* one. The difference in signs and the order of integration limits follow from the fact that both energy and entropy **increase** during compression. Thus, the enthalpy differences are **positive** in the above expression.
 
+:::{figure} 1_fundamentals_figs/isen_compressor.svg
+:name: fig-isen-compressor
+:width: 90%
+:align: center
+
+Air compressor (left) and its isentropic (solid) and actual (dashed) compression from the inlet state 1 to the exit pressure $p_2$ on the $h-s$ diagram (right), with the isentropic and actual works $w_s$ and $w_a$.
+:::
+
 For specific substance models:
 
 * **Generic (tabulated) substances:** enthalpies from $h(p,T)$ or $h(p,s)$.
@@ -151,6 +159,14 @@ $$
 
 In expansions, energy and enthalpy **decrease**, so the sign and integration limits invert compared to compression, thus enforcing **positive** enthalpy differences.
 
+:::{figure} 1_fundamentals_figs/isen_turbine.svg
+:name: fig-isen-turbine
+:width: 90%
+:align: center
+
+Steam turbine (left) and its isentropic (solid) and actual (dashed) expansion from the inlet state 1 to the exit pressure $p_2$ on the $h-s$ diagram (right), with the isentropic and actual works $w_s$ and $w_a$.
+:::
+
 * **Ideal gases:**
   
   $$
@@ -182,6 +198,14 @@ A **nozzle** converts **enthalpy** into **kinetic energy** of a fluid stream. Th
 $$
 h_1 + \frac{c_1^2}{2} = h_2 + \frac{c_2^2}{2}.
 $$
+
+:::{figure} 1_fundamentals_figs/isen_nozzle.svg
+:name: fig-isen-nozzle
+:width: 90%
+:align: center
+
+Air nozzle (left) and its isentropic (solid) and actual (dashed) expansion from the inlet state 1 to the exit pressure $p_2$ on the $h-s$ diagram (right), with the kinetic energies $V_{2s}^2/2$ and $V_{2a}^2/2$ reached at the exit.
+:::
 
 The **isentropic efficiency of a nozzle** is defined as:
 

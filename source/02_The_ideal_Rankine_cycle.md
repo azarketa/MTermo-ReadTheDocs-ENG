@@ -48,6 +48,14 @@ The **Real Rankine Cycle** differs from the ideal model due to **irreversibiliti
     * **The Consequence:** The steam leaves the evaporator at a pressure slightly lower than the design pressure. It then enters the turbine at an even lower pressure due to friction in the connecting pipes.
     * **The Compensation:** While pressure drops in the condenser are usually small, the overall system losses mean the water must be pumped to a **relatively higher pressure** than required in the ideal case. This necessitates larger pumps and greater work input ($w_{\text{pump,in}}$).
 
+    :::{figure} 4_steam_cycles_figs/steam_rankine_losses.svg
+    :name: fig-steam-rankine-losses
+    :width: 75%
+    :align: center
+
+    Ideal vs actual Rankine cycle on a $T$–$s$ diagram, computed for water. Ideal: 10 MPa, 500 °C, 10 kPa. Actual, with the deviations exaggerated for visibility: pump efficiency 0.60, pressure drop in the boiler from 10 to 9 MPa (500 °C at the turbine inlet), turbine efficiency 0.85 and pressure drop in the condenser from 14 to 10 kPa.
+    :::
+
 2. Heat losses:
 
     As the steam travels through components and piping, heat is inevitably transferred to the cooler surroundings.
@@ -124,6 +132,14 @@ The presence of significant moisture at the turbine exhaust is damaging. Water d
     * **The Side Effect:** As seen in $T\!-\!s$ diagrams, higher pressure shifts the cycle to the left. This **increases the moisture content** at the turbine exit.
     * **The Solution:** Because of this moisture issue, high-pressure cycles almost always require **reheating** the steam (extracting it, heating it again, and re-expanding it) to keep the turbine blades safe.
 
+:::{figure} 4_steam_cycles_figs/steam_rankine_improve.svg
+:name: fig-steam-rankine-improve
+:width: 60%
+:align: center
+
+The three ways of raising the efficiency of the Rankine cycle, computed for water (10 MPa, 500 °C and 10 kPa unless varied): (a) lowering the condenser pressure from 50 to 10 kPa raises $\eta_\text{th}$ from 0.354 to 0.402 but lowers the turbine-exit quality from 0.847 to 0.793; (b) superheating from 400 to 550 °C raises $\eta_\text{th}$ from 0.387 to 0.410 and the quality from 0.742 to 0.815; (c) raising the boiler pressure from 5 to 15 MPa at 550 °C raises $\eta_\text{th}$ from 0.384 to 0.422 but lowers the quality from 0.863 to 0.783 (green: gain in net work; orange: loss). The pump rise 1–2 is exaggerated.
+:::
+
 ---
 
 (subsec_rankine_supercritical)=
@@ -135,6 +151,14 @@ In these cycles:
 * There is no distinct phase change process (no boiling bubbles).
 * The fluid transitions continuously from a liquid-like density to a gas-like density.
 * Thermal efficiencies can reach approximately **$40\%$**.
+
+:::{figure} 4_steam_cycles_figs/steam_supercrit.svg
+:name: fig-steam-supercrit
+:width: 100%
+:align: center
+
+Subcritical (10 MPa, 500 °C) vs supercritical (25 MPa, 600 °C) Rankine cycle with a 10 kPa condenser, computed for water: $\eta_\text{th}$ = 0.402 and 0.444. In the supercritical cycle there is no evaporation at constant temperature; its 25 MPa line is drawn slightly lifted near the critical point, and the pump rise 1–2 is exaggerated.
+:::
 
 ---
 

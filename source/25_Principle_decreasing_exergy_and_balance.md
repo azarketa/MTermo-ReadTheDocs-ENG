@@ -17,6 +17,14 @@ The principle may be demonstrated by considering an **isolated system**, one tha
 
 For such a composite, **no external boundary interactions** exist. Any mechanical or thermal exchange between the system and the environment becomes **internal** to the overall isolated whole. In particular, the **ambient pressure work** term $p_0(V_2 - V_1)$, which appears when analyzing the system *alone*, now vanishes from the global balance because the work **done by the system** on the environment is **exactly balanced** by the opposite work **done by the environment** on the system. Hence, their effects **cancel out**, leaving only the total internal energy change of the combined universe.
 
+:::{figure} 1_fundamentals_figs/isolated_system.svg
+:name: fig-isolated-system
+:width: 35%
+:align: center
+
+Isolated system: no heat, work or mass crosses its boundary, so its exergy can only decrease, $\Delta X_{\text{isolated}} \le 0$ (or $X_{\text{destroyed}} \ge 0$).
+:::
+
 Accordingly, the **$1^{\text{st}}$ law** for the isolated composite reads:
 
 (eq_first_law_isolated)=

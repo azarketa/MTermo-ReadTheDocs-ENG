@@ -30,6 +30,22 @@ Despite their many technological forms — internal‐combustion engines, steam 
 3. They **reject the remaining heat** to a **low-temperature reservoir**. We will symbolize it as $Q_L$.
 4. They operate **cyclically**, returning their working fluid to its initial state after each cycle.
 
+:::{figure} 1_fundamentals_figs/heat_engine_eff.svg
+:name: fig-heat-engine
+:width: 40%
+:align: center
+
+Conceptual scheme of a heat engine (HE): heat $Q_H$ absorbed from the high-temperature reservoir at $T_H$, net work $W_{\text{net,out}}$ delivered and heat $Q_L$ rejected to the low-temperature reservoir at $T_L$.
+:::
+
+:::{figure} 1_fundamentals_figs/steam_plant_he.svg
+:name: fig-steam-plant-heat-engine
+:width: 65%
+:align: center
+
+A steam power plant as a heat engine: the water absorbs $Q_{\text{in}}$ in the boiler from an energy source, delivers work in the turbine ($W_{\text{out}}$), rejects $Q_{\text{out}}$ in the condenser to an energy sink and is pumped back to the boiler ($W_{\text{in}}$), closing the cycle inside the system boundary.
+:::
+
 :::{important}
 
 **THE CYCLIC CONDITION**
@@ -119,6 +135,14 @@ $$
 Q_H = 100~\text{kJ}, \quad W_{\text{out}} = 15~\text{kJ}, \quad Q_L = 85~\text{kJ}.
 $$
 
+:::{figure} 1_fundamentals_figs/piston_engine_cycle.svg
+:name: fig-piston-engine-cycle
+:width: 85%
+:align: center
+
+The toy cycle: the gas, heated from 30 °C to 90 °C by the reservoir at 100 °C ($Q_H = 100$ kJ), lifts the load ($W_{\text{out}} = 15$ kJ); to close the cycle it is cooled back to 30 °C, giving $Q_L = 85$ kJ to the reservoir at 20 °C.
+:::
+
 This example illustrates in concrete form the **general limitation** just discussed: no cyclic process — no matter how ideal — can transform all the absorbed heat into mechanical work.
 
 :::
@@ -172,6 +196,14 @@ The conclusions drawn so far — the necessity of two heat reservoirs and the im
 
 :::{epigraph}
 **It is impossible to construct a device that operates in a cycle and produces no other effect than the extraction of heat from a single thermal reservoir and its complete conversion into work.**
+:::
+
+:::{figure} 1_fundamentals_figs/kp_violation.svg
+:name: fig-kelvin-planck-violation
+:width: 40%
+:align: center
+
+A device that violates the Kelvin–Planck statement: a heat engine taking $\dot{Q}_H = 100$ kW from a single reservoir and delivering $\dot{W}_{\text{net,out}} = 100$ kW, with $\dot{Q}_L = 0$. It is impossible.
 :::
 
 This statement formalizes the limitation inherent to all heat engines: a **cyclic device** cannot transform into work the entire quantity of heat it absorbs from a single source.

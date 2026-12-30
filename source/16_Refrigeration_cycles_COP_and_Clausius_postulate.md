@@ -18,10 +18,34 @@ Their operation can be summarized as follows:
 3. **Heat rejection:** the device expels heat $Q_H$ to a **high-temperature region**.
 4. **Cyclic operation:** the working fluid returns to its initial state at the end of each cycle.
 
+:::{figure} 1_fundamentals_figs/fridge_plant.svg
+:name: fig-fridge-plant
+:width: 70%
+:align: center
+
+A household refrigerator as a reversed heat engine: the refrigerant absorbs $Q_L$ from the refrigerated space in the evaporator, is compressed ($W_{\text{net,in}}$), rejects $Q_H$ to the kitchen air in the condenser and is throttled back to the evaporator pressure in the expansion valve.
+:::
+
 The two devices differ only in purpose:
 
 * a **refrigerator** removes heat from a low-temperature space,
 * a **heat pump** delivers heat to a warm space.
+
+:::{figure} 1_fundamentals_figs/refrigerator_scheme.svg
+:name: fig-refrigerator-scheme
+:width: 40%
+:align: center
+
+Refrigerator (R): the desired output is the heat $Q_L$ removed from the cold space; the required input is $W_{\text{net,in}}$.
+:::
+
+:::{figure} 1_fundamentals_figs/heat_pump_scheme.svg
+:name: fig-heat-pump-scheme
+:width: 40%
+:align: center
+
+Heat pump (HP): the desired output is the heat $Q_H$ delivered to the warm space; the required input is $W_{\text{net,in}}$.
+:::
 
 :::{important}
 
@@ -103,6 +127,14 @@ This restriction is expressed by the **Clausius postulate**, the complementary f
 **No cyclic process can transfer heat from a colder body to a hotter body without consuming external work.**
 :::
 
+:::{figure} 1_fundamentals_figs/clausius_violation.svg
+:name: fig-clausius-violation
+:width: 40%
+:align: center
+
+A device that violates the Clausius statement: a refrigerator moving $Q_L = Q_H = 5$ kJ from a cold space to a warm environment with $W_{\text{net,in}} = 0$. It is impossible.
+:::
+
 The Clausius postulate conveys the same physical limitation as the **Kelvin–Planck** statement but viewed from the opposite perspective:
 the latter forbids total conversion of heat into work, while the former forbids spontaneous heat transfer from cold to hot.
 
@@ -118,6 +150,14 @@ Assume a **heat engine** capable of violating the Kelvin–Planck postulate, con
 If this work drives a **refrigeration cycle** operating between the same two reservoirs, that cycle would absorb $Q_L$ from the cold reservoir and expel $Q_H + Q_L$ to the hot one.
 The overall effect would be a **net transfer of $Q_L$ from cold to hot without any external work** — a direct violation of the **Clausius postulate**.
 The inverse argument leads to the same conclusion, proving that both postulates are **logically equivalent** and impose identical restrictions on thermodynamic cycles.
+
+:::{figure} 1_fundamentals_figs/postulates_equivalence.svg
+:name: fig-postulates-equivalence
+:width: 85%
+:align: center
+
+Equivalence of both postulates: a heat engine with $\eta_{\text{th}} = 100\%$ driving a refrigerator (left) amounts to a refrigerator that moves $Q_L$ from the cold to the hot reservoir without any work input (right).
+:::
 
 :::{important}
 

@@ -30,6 +30,14 @@ Substances are categorized according to their **chemical composition** and **hom
 The **phase** of a substance refers to a spatial region where its physical properties are uniform.
 In thermodynamics, *phase changes* always imply *state changes* — the two notions are considered synonymous.
 
+:::{figure} 1_fundamentals_figs/phases_molecular.svg
+:name: fig-phases-molecular
+:width: 90%
+:align: center
+
+Molecular picture of the three phases. In a gas the molecules are far apart and move freely and fast; in a liquid they are close together but can still slide past each other; in a solid they are held at fixed positions of a lattice by intermolecular forces (springs) and can only vibrate about them.
+:::
+
 :::{note}
 
 **PHASES AS THERMODYNAMIC DOMAINS**

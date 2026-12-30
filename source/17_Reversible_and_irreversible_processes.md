@@ -50,6 +50,14 @@ At the end of this restoration, the can regains its initial state, but the **roo
 Hence, although the system (the can) is back to its initial condition, the **environment is not**.
 The overall process is therefore **irreversible**.
 
+:::{figure} 1_fundamentals_figs/can_processes.svg
+:name: fig-can-processes
+:width: 40%
+:align: center
+
+A can at 5 °C in air at 20 °C: warming up to 20 °C is an irreversible heat transfer (*a*); cooling down to 2 °C while giving heat to the warmer air is impossible (*b*).
+:::
+
 However, the **heat transfer within the can** — that is, inside the system’s boundaries — can be approximated as **internally reversible** if it proceeds quasi-statically and without dissipative effects.
 The **irreversibility** of the process arises from the **finite temperature difference** between the can and the room, i.e. from the **external interaction** between the system and its surroundings.
 

@@ -52,6 +52,14 @@ One possible Carnot implementation (often drawn with the loop intersecting the s
 
 At first glance, this looks feasible: evaporators, turbines, condensers, and compressors all exist. The difficulties appear as soon as one tries to implement the required processes with real hardware and real working-fluid behavior.
 
+:::{figure} 4_steam_cycles_figs/steam_carnot.svg
+:name: fig-steam-carnot
+:width: 100%
+:align: center
+
+Carnot cycle of water on a $T$–$s$ diagram (saturation dome from IAPWS-95): (a) inside the saturation dome ($T_\mathrm{H}$ = 300 °C, $T_\mathrm{C}$ = 40 °C), where the isothermal heat transfers are achievable but the wet expansion erodes the blades, the partial condensation 3–4 is hard to control and the compression 4–1 of a two-phase mixture is impracticable; (b) beyond the critical temperature ($T_\mathrm{H}$ = 420 °C), where isothermal heating with falling pressure and compressing the liquid to extreme pressures are required.
+:::
+
 ---
 
 (subsec_steam_carnot_difficulties)=
@@ -161,6 +169,14 @@ The **ideal Rankine cycle** is therefore defined as an internally reversible ste
 
 The associated hardware—the **pump**, **steam generator**, **turbine**, and **condenser**—corresponds directly and unambiguously to these thermodynamic processes. This one-to-one correspondence between process and component is one of the main strengths of the Rankine cycle as an engineering model.
 
+:::{figure} 4_steam_cycles_figs/steam_rankine_plant.svg
+:name: fig-steam-rankine-plant
+:width: 70%
+:align: center
+
+Simple Rankine plant: pump (1–2), boiler or steam generator (2–3), turbine (3–4) and condenser (4–1), with the heat and work exchanged by each component (schematic).
+:::
+
 The working fluid enters the pump at state 1 as **saturated liquid**. Because liquids are only weakly compressible, the specific volume changes very little during compression. As a result, the **pump work is small** compared to the turbine work, a crucial advantage over gas cycles. Although water is often modeled as incompressible, in reality a slight decrease in specific volume occurs, producing a small temperature rise. The primary effect of the pump is therefore an increase in **pressure**, shifting the fluid to a higher isobar that sets the saturation and superheating conditions in the boiler.
 
 At state 2, the fluid enters the steam generator as **subcooled liquid**. Heat is transferred at constant pressure until the fluid vaporizes and is usually **superheated** to state 3. This heat addition occurs over a wide temperature range, which is well matched to real heat sources such as combustion gases or nuclear fuel. The evaporator and superheater together constitute the **steam generator**, a key element of steam power plants.
@@ -170,6 +186,14 @@ From state 3, the steam expands isentropically through the turbine, producing me
 In the condenser, heat is rejected at constant pressure to an external cold reservoir, fully condensing the steam into saturated liquid at state 1 and closing the cycle. Condensation at nearly constant temperature enables efficient heat rejection and stable operation. Depending on site constraints, condensers may be water-cooled or air-cooled.
 
 In the $T$–$s$ diagram, the **area under process $2 \rightarrow 3$** represents the heat supplied to the cycle, while the **area under process $4 \rightarrow 1$** represents the heat rejected. The area enclosed by the cycle corresponds to the **net work output**, consistent with the first law of thermodynamics.
+
+:::{figure} 4_steam_cycles_figs/steam_rankine_ts.svg
+:name: fig-steam-rankine-ts
+:width: 65%
+:align: center
+
+Ideal Rankine cycle on a $T$–$s$ diagram, computed for water at 10 MPa and 500 °C at the turbine inlet and 10 kPa in the condenser: the shaded area is the net work. The temperature rise in the pump (1–2), about 1 °C, is exaggerated for visibility.
+:::
 
 ---
 
@@ -191,7 +215,23 @@ The Rankine cycle was not the first steam-based power cycle. The earliest practi
 
 In a classical Watt engine, steam produced in a boiler enters a cylinder and expands, pushing a piston. The piston’s linear motion is transmitted via a connecting rod to a rotating wheel. After expansion, the steam is exhausted and condensed, often using a separate condenser, before being returned as liquid water to the boiler. Valve mechanisms control the admission and exhaust of steam, enabling repeated cycles of operation.
 
+:::{figure} 4_steam_cycles_figs/anim_steam_slide_valve.*
+:name: fig-steam-slide-valve-animation
+:width: 80%
+:align: center
+
+Double-acting steam engine with a slide valve driven by an eccentric, through one revolution: live steam from the boiler fills the steam chest and the valve admits it alternately to each side of the piston while it exhausts the other side. Below, the indicator diagram of the right-hand chamber: admission at boiler pressure, cut-off, expansion, release, exhaust and compression.
+:::
+
 Numerous variants of early steam engines exist, such as the **oscillating-cylinder engine**, in which steam is admitted through ports synchronized with piston motion. Although mechanically simple and inefficient by modern standards, these machines embody the same fundamental principle as modern steam turbines: **the conversion of thermal energy carried by steam into mechanical work**.
+
+:::{figure} 4_steam_cycles_figs/anim_steam_oscillating.*
+:name: fig-steam-oscillating-animation
+:width: 90%
+:align: center
+
+Double-acting oscillating-cylinder steam engine, through one revolution: the cylinder swings about its pivot to follow the crank pin, so its ports meet the inlet holes (left) and the exhaust holes (right) of the standard behind it (dashed). Right, the indicator diagram of the upper chamber: steam is admitted during almost the whole stroke and leaves at boiler pressure, without expansion, which is why these engines are simple but wasteful.
+:::
 
 The Rankine cycle can thus be viewed as the thermodynamic idealization and refinement of these early concepts, adapted to steady-flow operation and large-scale power generation.
 

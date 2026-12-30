@@ -20,6 +20,14 @@ The core kinematic system of a reciprocating engine is the **combustion chamberâ
 - $a$: **crank radius**.
 - $s = 2a$: **stroke**, the piston travel between TDC and BDC.
 
+:::{figure} 3_ICRE_figs/icre_geometry.svg
+:name: fig-icre-geometry
+:width: 60%
+:align: center
+
+Crank-slider geometry of one cylinder: crank angle $\theta$ (measured from the cylinder axis), TDC ($\theta=0^\circ$) and BDC ($\theta=180^\circ$), bore $b$, stroke $s=2a$, crank radius $a$, connecting-rod length $l$ and piston travel $y$ from TDC.
+:::
+
 The **stroke-to-bore ratio**, $s/b$, is an important geometric indicator. Typical values are:
 
 - automotive **spark-ignition (SI)** engines: $0.6 \le s/b \le 1.1$,
@@ -59,6 +67,14 @@ The **compression ratio** is defined as:
 $$
 r = \frac{V_1}{V_2}.
 $$
+
+:::{figure} 3_ICRE_figs/icre_volumes.svg
+:name: fig-icre-volumes
+:width: 55%
+:align: center
+
+Cylinder volumes: (a) with the piston at TDC only the clearance volume $V_2$ remains; (b) at BDC the cylinder holds $V_1 = V_2 + V_d$, $V_d$ being the volume swept by the piston.
+:::
 
 :::{important}
 

@@ -76,6 +76,22 @@ In thermal turbomachines, energy extraction may occur through:
 - a reduction of **enthalpy**, as in gas and steam turbines,
 - a reduction of **kinetic energy**, as in certain aero-turbines.
 
+:::{figure} 2_gas_cycles_figs/turbo_tree.svg
+:name: fig-turbo-tree
+:width: 100%
+:align: center
+
+General classification of turbomachines: hydraulic and thermal machines, each split into generators and receivers according to the energy they add to or extract from the flow, with typical examples.
+:::
+
+:::{figure} 2_gas_cycles_figs/turbo_geometry.svg
+:name: fig-turbo-geometry
+:width: 75%
+:align: center
+
+Geometry-based classification (meridional sections): in **radial** machines the flow leaves in the radial direction, in **axial** machines it runs parallel to the axis, and in **mixed** machines it leaves with both radial and axial components.
+:::
+
 ---
 
 (subsec_gas_turbine_applications)=
@@ -86,6 +102,14 @@ The thermal turbomachines studied in this module are those that provide a **net 
 - **Stationary gas turbines**, whose sole objective is the generation of mechanical and electrical power. These systems are widely used in combined-cycle power plants, large marine propulsion, and heavy-duty industrial applications.
 
 - **Propulsion gas turbines**, whose objective is to increase the kinetic energy of the exhaust gases to generate thrust, as in aircraft engines. Although the underlying gas cycle is the same, different propulsion architectures exist, such as the **turbojet**, **turbofan**, and **turboprop**. Their detailed analysis is deferred until the Brayton cycle has been thoroughly studied.
+
+:::{figure} 2_gas_cycles_figs/apps_gas_turbines.svg
+:name: fig-apps-gas-turbines
+:width: 85%
+:align: center
+
+Gas-turbine applications: a stationary gas turbine driving an electric generator (net shaft power) and a turbojet (kinetic energy of the exhaust gases, i.e. thrust).
+:::
 
 ---
 

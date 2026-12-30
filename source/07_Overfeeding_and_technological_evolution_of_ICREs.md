@@ -42,6 +42,14 @@ A turbocharger consists of:
 
 The turbine extracts part of the exhaust gas energy (enthalpy and pressure) and converts it into shaft power that drives the intake compressor. Conceptually, the arrangement resembles the compressor–turbine pairing in a Brayton-cycle gas turbine, but here the purpose is not to generate net shaft power; it is to **increase cylinder air charge**.
 
+:::{figure} 3_ICRE_figs/icre_boost_turbo.svg
+:name: fig-icre-boost-turbo
+:width: 100%
+:align: center
+
+Turbocharged engine: the turbine, driven by the exhaust gases, and the compressor, which raises the intake pressure, share one shaft (schematic).
+:::
+
 #### Practical outcomes of turbocharging
 
 For a given displacement, turbocharging typically provides:
@@ -71,11 +79,27 @@ Turbocharged systems commonly include a **charge-air cooler** (intercooler) betw
 - **air-to-air** intercoolers,
 - **air-to-water** intercoolers (often referred to as **WCAC**, Water Charge Air Cooler).
 
+:::{figure} 3_ICRE_figs/icre_boost_cac.svg
+:name: fig-icre-boost-cac
+:width: 100%
+:align: center
+
+Intercooler configurations: (a) air-to-air, cooled by the ambient air stream; (b) air-to-water (WCAC), cooled by a water loop with its own low-temperature radiator (schematic).
+:::
+
 Intercooling can:
 
 - increase intake density (more air mass per cycle at the same boost pressure),
 - reduce knock tendency in SI engines by lowering end-gas temperature,
 - reduce peak cycle temperatures and associated thermal loads.
+
+:::{figure} 3_ICRE_figs/icre_boost_ic.svg
+:name: fig-icre-boost-ic
+:width: 100%
+:align: center
+
+Turbocharger with intercooler and wastegate (schematic). The wastegate, moved by an actuator fed with the boost pressure, lets part of the exhaust bypass the turbine: it stays closed at low load, opens partly at mid load and opens further at high load, which limits the boost pressure.
+:::
 
 ---
 
@@ -101,6 +125,14 @@ The choice is a design trade-off between transient response, packaging, cost, an
 ### Mechanically driven supercharging: crankshaft-driven compressors
 
 In mechanically supercharged engines, the compressor is directly driven by the crankshaft through a belt, chain, or gear train. Typical compressor rotational speeds can be very high (order-of-magnitude ranges such as 10,000–15,000 rpm are common depending on design and ratios).
+
+:::{figure} 3_ICRE_figs/icre_boost_super.svg
+:name: fig-icre-boost-super
+:width: 70%
+:align: center
+
+Mechanically supercharged engine: the compressor is driven by a belt from the crankshaft (schematic).
+:::
 
 #### Strengths of mechanical supercharging
 
@@ -140,6 +172,14 @@ In an SI engine, overfeeding raises the intake pressure and typically increases 
 - **Higher trapped mass and higher peak pressures** after combustion (potentially higher torque/power).
 - **Increased knock propensity** (autoignition risk) because the end-gas reaches higher temperatures and pressures.
 
+:::{figure} 3_ICRE_figs/icre_boost_otto_turbo.svg
+:name: fig-icre-boost-otto-turbo
+:width: 100%
+:align: center
+
+Otto cycle ($r = 8$, $\lambda = 1$), atmospheric vs turbocharged, per unit mass (top) and for the whole cylinder (bottom): the turbo raises the end-of-compression temperature $T_2$ from 651 to 775 K (higher knock risk) and the trapped mass, so $W_{\text{net}}$ grows from 1180 to 1585 J, while the efficiency, which depends only on $r$, stays at 0.565. Air-standard cycles ($\gamma = 1.4$; one cylinder with $V_d$ = 500 cm³; ambient air at 1 atm and 10 °C; turbo pressure ratio 1.6 and isentropic compressor efficiency 0.75, i.e. a charge at 64 °C; ideal intercooler back to 10 °C; compressor work supplied by the exhaust turbine, outside the closed cycle; entropy measured from the ambient state).
+:::
+
 For this reason, SI boosted engines often rely heavily on **intercooling**. Without charge cooling, a designer may be forced to:
 
 - reduce the geometric compression ratio,
@@ -148,6 +188,14 @@ For this reason, SI boosted engines often rely heavily on **intercooling**. With
 - or adopt other knock-mitigation strategies.
 
 These measures protect the engine but can reduce efficiency, so the intercooler becomes central to making overfeeding compatible with high efficiency.
+
+:::{figure} 3_ICRE_figs/icre_boost_otto_ic.svg
+:name: fig-icre-boost-otto-ic
+:width: 100%
+:align: center
+
+Otto cycle ($r = 8$, $\lambda = 1$): atmospheric, turbo and turbo + intercooler. The intercooler brings $T_2$ back to 651 K, so the compression ratio need not be lowered, and the densest charge gives the largest $W_{\text{net}}$ (1888 J); neither the turbo nor the intercooler changes the efficiency of the ideal cycle. Air-standard cycles ($\gamma = 1.4$; one cylinder with $V_d$ = 500 cm³; ambient air at 1 atm and 10 °C; turbo pressure ratio 1.6 and isentropic compressor efficiency 0.75, i.e. a charge at 64 °C; ideal intercooler back to 10 °C; compressor work supplied by the exhaust turbine, outside the closed cycle; entropy measured from the ambient state).
+:::
 
 :::{note}
 
@@ -172,6 +220,14 @@ For Diesel engines, the increased intake temperature after compression is not a 
 - Increased pressure during combustion can slightly reduce the effective cutoff behavior (depending on injection strategy), often improving efficiency trends.
 - **Higher temperatures** can increase formation of certain pollutants (notably NOx tendencies), so thermal management and aftertreatment become more critical.
 
+:::{figure} 3_ICRE_figs/icre_boost_diesel_turbo.svg
+:name: fig-icre-boost-diesel-turbo
+:width: 100%
+:align: center
+
+Diesel cycle ($r = 18$, $\lambda = 1.4$), atmospheric vs turbocharged: the higher $T_2$ (1072 K instead of 900 K) lowers the cut-off ratio from 3.32 to 2.94, so the efficiency rises slightly (0.577 → 0.591), while the maximum temperature and the trapped mass grow ($W_{\text{net}}$ from 798 to 1098 J). Air-standard cycles ($\gamma = 1.4$; one cylinder with $V_d$ = 500 cm³; ambient air at 1 atm and 10 °C; turbo pressure ratio 1.6 and isentropic compressor efficiency 0.75, i.e. a charge at 64 °C; ideal intercooler back to 10 °C; compressor work supplied by the exhaust turbine, outside the closed cycle; entropy measured from the ambient state).
+:::
+
 #### Role of intercooling in Diesel engines
 
 Intercooling is not strictly required for ignition stability, but it can be beneficial:
@@ -181,6 +237,14 @@ Intercooling is not strictly required for ignition stability, but it can be bene
 - **Cycle-shape effects:** cooling the intake can alter in-cylinder conditions and the effective combustion development; depending on how fueling and timing are managed, it may slightly affect cutoff-like behavior and the overall thermal efficiency.
 
 Intercooling therefore becomes a system-level optimization tool rather than a strict necessity.
+
+:::{figure} 3_ICRE_figs/icre_boost_diesel_ic.svg
+:name: fig-icre-boost-diesel-ic
+:width: 100%
+:align: center
+
+Diesel cycle ($r = 18$, $\lambda = 1.4$): atmospheric, turbo and turbo + intercooler. The intercooler gives the densest charge and the largest $W_{\text{net}}$ (1277 J) and lowers $T_2$ and the maximum temperature; the cut-off ratio grows back to 3.32, so the efficiency falls slightly below the turbo-only case (0.577 vs 0.591). Air-standard cycles ($\gamma = 1.4$; one cylinder with $V_d$ = 500 cm³; ambient air at 1 atm and 10 °C; turbo pressure ratio 1.6 and isentropic compressor efficiency 0.75, i.e. a charge at 64 °C; ideal intercooler back to 10 °C; compressor work supplied by the exhaust turbine, outside the closed cycle; entropy measured from the ambient state).
+:::
 
 ---
 
@@ -203,8 +267,24 @@ A simplified technological progression is:
    - improve combustion stability in certain regimes,
    - enable **stratified charge** operation under selected conditions.
 
+   :::{figure} 3_ICRE_figs/icre_evo_strat.svg
+   :name: fig-icre-evo-strat
+   :width: 100%
+   :align: center
+
+   Homogeneous vs stratified charge at part load in a direct-injection SI engine (schematic): with a homogeneous charge ($\lambda = 1$ everywhere) the throttle must be partly closed, with the corresponding pumping losses; with a stratified charge the spray, guided by the piston bowl, forms a rich cloud around the spark plug in an overall lean charge, so the throttle can stay open.
+   :::
+
 4. **Toward compression-ignition-like gasoline concepts:**  
    A major research and development trend is to achieve higher efficiencies by operating gasoline engines with higher effective compression and combustion modes closer to compression ignition (various “sparkless” or mixed-mode strategies). The underlying objective is to combine gasoline fuel properties with Diesel-like efficiency mechanisms, while controlling combustion stability and emissions.
+
+:::{figure} 3_ICRE_figs/icre_evo_si.svg
+:name: fig-icre-evo-si
+:width: 100%
+:align: center
+
+Fuel delivery in SI engines (schematic): carburettor (mixture formed upstream of the intake port), indirect (port) injection and direct injection into the combustion chamber, with the approximate periods in which each was the usual solution in passenger cars.
+:::
 
 :::{tip}
 
@@ -232,6 +312,14 @@ Earlier Diesel designs widely used **pre-chamber** (indirect injection) architec
 
 - Fuel is injected into a small pre-chamber where turbulence promotes mixing.
 - Initial combustion occurs in the pre-chamber, producing a pressure rise that drives flow through an orifice into the main chamber, where combustion continues.
+
+:::{figure} 3_ICRE_figs/icre_evo_idi.svg
+:name: fig-icre-evo-idi
+:width: 85%
+:align: center
+
+Indirect-injection Diesel engine with a swirl pre-chamber (schematic): during compression the air enters the pre-chamber through the throat and swirls while the fuel is injected; the glow plug helps at cold start.
+:::
 
 Key advantages historically attributed to this approach include:
 
@@ -266,6 +354,14 @@ A conceptual system outline is:
 - transfer pump feeding a high-pressure pump,
 - high-pressure pump feeding the common rail,
 - rail distributing fuel to injectors under electronic control.
+
+:::{figure} 3_ICRE_figs/icre_evo_cr.svg
+:name: fig-icre-evo-cr
+:width: 85%
+:align: center
+
+Common-rail injection system (schematic): the low-pressure pump in the tank feeds the high-pressure pump through the filter; the rail stores fuel at high pressure (up to about 2000 bar), measured by the pressure sensor and limited by the pressure limiter; the ECU, using the engine sensors, commands the injectors and the rail pressure.
+:::
 
 :::{important}
 

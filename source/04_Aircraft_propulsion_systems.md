@@ -37,6 +37,14 @@ Aircraft gas turbines are designed according to the intended operating regime, l
     
     Turbojets are compact and capable of operating at very high flight speeds. However, they exhibit high fuel consumption, elevated noise levels, and poor efficiency at low speeds.
 
+    :::{figure} 2_gas_cycles_figs/aps_turbojet.svg
+    :name: fig-aps-turbojet
+    :width: 85%
+    :align: center
+
+    Turbojet: diffuser, compressor, combustion chamber, turbine and nozzle; the turbine drives the compressor through a single shaft.
+    :::
+
 <br/>
 
 - **Turboprop engines**
@@ -50,6 +58,14 @@ Aircraft gas turbines are designed according to the intended operating regime, l
     - significantly reduced fuel consumption compared to turbojets.
     
     Turboprops are well suited for low-speed and low-altitude flight, such as in cargo aircraft and helicopters. Their main limitations arise from the weight of the gearbox–propeller assembly and from the onset of sonic conditions at the propeller blade tips, which restricts their maximum operating speed.
+
+    :::{figure} 2_gas_cycles_figs/aps_turboprop.svg
+    :name: fig-aps-turboprop
+    :width: 85%
+    :align: center
+
+    Turboprop: the turbine drives the compressor and, through a reduction gearbox, the propeller, whose slipstream provides most of the thrust.
+    :::
 
 <br/>
 
@@ -65,6 +81,14 @@ Aircraft gas turbines are designed according to the intended operating regime, l
     
     Turbofans are more efficient than turbojets over a wide range of subsonic speeds, though their larger frontal area and higher weight reduce effectiveness at very high altitudes.
 
+    :::{figure} 2_gas_cycles_figs/aps_turbofan.svg
+    :name: fig-aps-turbofan
+    :width: 80%
+    :align: center
+
+    Turbofan: the fan sends the secondary (bypass) flow around the core to the secondary nozzle, while the primary flow goes through compressor, combustion chamber and turbine to the primary nozzle.
+    :::
+
 ---
 
 (subsec_high_speed_engines)=
@@ -75,9 +99,33 @@ At higher flight speeds, alternative propulsion concepts are employed.
 - **Ramjets** (stato-reactors) operate without compressors or turbines. Compression is achieved through the deceleration of the incoming high-speed flow. Fuel is
   injected, combustion occurs, and expansion takes place through a nozzle. Ramjets are effective at high subsonic and supersonic speeds but cannot operate from rest.
 
+  :::{figure} 2_gas_cycles_figs/other_ramjet.svg
+  :name: fig-other-ramjet
+  :width: 85%
+  :align: center
+
+  Ramjet: the incoming supersonic flow is slowed down to subsonic speed by the inlet spike and the diffuser; fuel is injected ahead of the flame holders, burns at subsonic speed in the combustion chamber and expands through a converging–diverging nozzle.
+  :::
+
 - **Scramjets** (supersonic combustion ramjets) are a variation in which combustion occurs at supersonic flow conditions. These engines contain no rotating machinery and consist essentially of a shaped duct. Scramjets do not operate according to a Brayton cycle and represent the simplest architecture from a mechanical standpoint.
 
+  :::{figure} 2_gas_cycles_figs/other_scramjet.svg
+  :name: fig-other-scramjet
+  :width: 85%
+  :align: center
+
+  Scramjet: compression, combustion and expansion all take place at supersonic speed in a shaped duct around the inlet body, with no rotating machinery.
+  :::
+
 - **Rocket engines** differ fundamentally from air-breathing engines. They carry both fuel and oxidizer and do not rely on atmospheric air. Their operating principles lie outside the scope of gas-turbine Brayton-cycle analysis.
+
+  :::{figure} 2_gas_cycles_figs/other_rockets.svg
+  :name: fig-other-rockets
+  :width: 75%
+  :align: center
+
+  Rockets carry both fuel and oxidizer: liquid propellants are pumped from their tanks into the combustion chamber, whereas a solid propellant grain burns from its central core outward.
+  :::
 
 ---
 
@@ -144,6 +192,22 @@ From the previous definitions, three efficiencies are introduced:
 
 Different propulsion systems exhibit distinct efficiency trends as functions of flight speed. Turboprops are most efficient at low speeds, turbofans dominate a broad subsonic regime, and turbojets become advantageous at very high speeds.
 
+:::{figure} 2_gas_cycles_figs/aps_eta_prop.svg
+:name: fig-aps-eta-prop
+:width: 70%
+:align: center
+
+Propulsive efficiency against flight speed (indicative model, $\eta_{\text{prop}} = 2c_0/(2c_0 + F_s)$ with typical specific thrusts $F_s = c_{\text{out}} - c_0$, plus a propeller-tip compressibility loss for the turboprop).
+:::
+
+:::{figure} 2_gas_cycles_figs/aps_envelope.svg
+:name: fig-aps-envelope
+:width: 70%
+:align: center
+
+Conceptual altitude–Mach envelope of the propulsion systems, bounded by the lift, temperature and aerodynamic-load limits.
+:::
+
 ---
 
 (subsec_specific_impulse)=
@@ -161,6 +225,14 @@ where $g_0$ is the standard gravitational acceleration and $\dot{m}$ is the fuel
 The specific impulse measures how efficiently a propulsion system uses its propellant. A high specific impulse implies lower fuel consumption for a given thrust and operating time.
 
 Specific impulse is inversely related to **specific fuel consumption**, which quantifies the fuel required to produce a given thrust over a given time interval.
+
+:::{figure} 2_gas_cycles_figs/aps_isp.svg
+:name: fig-aps-isp
+:width: 70%
+:align: center
+
+Specific impulse against Mach number: indicative ranges of the propulsion systems and engine points obtained from their cruise specific fuel consumption.
+:::
 
 ---
 

@@ -19,6 +19,14 @@ $$
 
 This quantity expresses the **mechanical action of the ambient pressure** upon the boundary.
 
+:::{figure} 1_fundamentals_figs/surr_work.svg
+:name: fig-surr-work
+:width: 45%
+:align: center
+
+A system expanding from $V_1$ to $V_2$ pushes back the atmospheric air at $p_0$: the surroundings work $W_{\text{surr.}} = p_0(V_2 - V_1)$.
+:::
+
 The **useful work** is then defined as the **net work** obtained after subtracting this unavoidable environmental contribution from the total boundary work $W$:
 
 (eq_work_useful)=
@@ -58,6 +66,14 @@ $$
 
 where the subscript **out** denotes that the quantities refer to **work output**.
 
+:::{figure} 1_fundamentals_figs/work_paths.svg
+:name: fig-work-paths
+:width: 45%
+:align: center
+
+Reversible (solid) and actual (dashed) processes between the same initial and final states: the actual useful work falls short of the reversible one, $W_u < W_{\text{rev}}$, by the irreversibility $I$.
+:::
+
 In real systems, $I > 0$, and only in the **ideal reversible limit** does $I = 0$, indicating no loss of work potential.
 
 :::{note}
@@ -88,7 +104,23 @@ $$
 \boxed{\eta_{II} = \frac{\eta_{\text{th.}}}{\eta_{\text{th.,rev.}}}}
 $$
 
+:::{figure} 1_fundamentals_figs/eta2_meaning.svg
+:name: fig-eta2-meaning
+:width: 50%
+:align: center
+
+The $2^{\text{nd}}$-law efficiency as the fraction of the reversible efficiency achieved: a thermal efficiency of 30 % where 50 % is reversibly possible gives $\eta_{II} = 60\ \%$.
+:::
+
 To illustrate this quantitatively, consider two heat engines, **A** and **B**, each with a **thermal efficiency** of $\eta_{\text{th.}} = 0.30$. Engine **A** operates between $T_H = 600\ \text{K}$ and $T_L = 300\ \text{K}$, while engine **B** operates between $T_H = 1000\ \text{K}$ and $T_L = 300\ \text{K}$.
+
+:::{figure} 1_fundamentals_figs/he_pair.svg
+:name: fig-he-pair
+:width: 60%
+:align: center
+
+Heat engines A and B with the same thermal efficiency (30 %) between different reservoirs: their maximum (reversible) efficiencies differ, 50 % and 70 %.
+:::
 
 Their **reversible (Carnot) efficiencies** are:
 

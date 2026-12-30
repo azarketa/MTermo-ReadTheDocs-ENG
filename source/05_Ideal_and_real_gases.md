@@ -68,6 +68,19 @@ $$
 
 where $v = V/m$ is the specific volume ($\text{m}^3/\text{kg}$).
 
+| Gas | Formula | M [kg/kmol] | R [J/(kg·K)] |
+| :-- | :--: | :--: | :--: |
+| Air | — | 28.97 | 287.0 |
+| Argon | Ar | 39.95 | 208.1 |
+| Carbon dioxide | $\text{CO}_{2}$ | 44.01 | 188.9 |
+| Carbon monoxide | CO | 28.01 | 296.8 |
+| Helium | He | 4.00 | 2077.3 |
+| Hydrogen | $\text{H}_{2}$ | 2.02 | 4124.2 |
+| Methane | $\text{CH}_{4}$ | 16.04 | 518.3 |
+| Nitrogen | $\text{N}_{2}$ | 28.01 | 296.8 |
+| Oxygen | $\text{O}_{2}$ | 32.00 | 259.8 |
+| Water vapour | $\text{H}_{2}\text{O}$ | 18.02 | 461.5 |
+
 :::{note}
 
 **RELATION TO THE STATE POSTULATE**
@@ -88,6 +101,14 @@ Z = \frac{p{}v}{R{}T}
 $$
 
 For an ideal gas, $Z = 1$. If $Z < 1$, attractive interactions dominate; if $Z > 1$, repulsive effects prevail. The compressibility factor thus provides a compact, dimensionless measure of real-gas deviation.
+
+:::{figure} 1_fundamentals_figs/ideal_gas_error.svg
+:name: fig-ideal-gas-error
+:width: 85%
+:align: center
+
+Percentage error made when the specific volume of water vapor is computed with the ideal gas law instead of its real value, $100\,|R{}T/p - v|/v$, on the $T-v$ diagram (CoolProp, IAPWS-95; logarithmic $v$ axis). The error is given at the saturated-vapor point and every 100 °C of the isobars from 0.8 kPa to 30 MPa; the shaded region is where it stays below 1 %. Water vapor behaves as an ideal gas at low pressures, whatever its temperature, but not near the saturation line or the critical point, where the error grows to tens or hundreds of percent.
+:::
 
 :::{note}
 

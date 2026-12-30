@@ -17,6 +17,14 @@ Hence, consider a **piston–cylinder system** acting as the **source** of a **h
 * Releases a **heat quantity** $\delta Q$ that drives the heat engine,
 * Allows the engine to deliver an **additional work** $\delta W_{\text{HE}}$.
 
+:::{figure} 1_fundamentals_figs/exergy_closed.svg
+:name: fig-exergy-closed
+:width: 40%
+:align: center
+
+Piston–cylinder system at $(p, T)$ as the source of a reversible heat engine: on its way to the dead state $(p_0, T_0)$ it delivers useful boundary work and heat $\delta Q$, from which the engine produces $\delta W_{\text{HE}}$.
+:::
+
 Applying the **$1^{\text{st}}$ law** to the closed system:
 
 $$
@@ -98,6 +106,14 @@ $$
 
 This term represents the **work needed to displace** the volume of atmospheric air occupied by the flowing fluid.
 It plays the same role here as the $p_0(v - v_0)$ term in the closed-system expression.
+
+:::{figure} 1_fundamentals_figs/flow_exergy.svg
+:name: fig-flow-exergy
+:width: 55%
+:align: center
+
+Flow exergy: the fluid crossing the boundary at $(p, v)$ pushes an imaginary piston that displaces the atmospheric air at $p_0$; of the flow work $pv$, only $(p - p_0)v$ is available as useful work.
+:::
 
 Adding the flow term to the closed-system exergy gives the **specific exergy for open systems**:
 

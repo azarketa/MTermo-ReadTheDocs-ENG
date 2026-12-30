@@ -20,8 +20,24 @@ Instead of expanding the steam in one continuous drop from boiler pressure to co
 2.  **Reheating:** the steam is sent back to the boiler (or a dedicated heat exchanger) where it is reheated at constant pressure, typically back to the inlet temperature of the first turbine.
 3.  **Low-pressure expansion:** the reheated steam expands in a second turbine down to the condenser pressure.
 
+:::{figure} 4_steam_cycles_figs/steam_reheat_plant.svg
+:name: fig-steam-reheat-plant
+:width: 70%
+:align: center
+
+Ideal Rankine cycle with reheating: the steam expands in the high-pressure turbine (3–4), is reheated in the boiler at constant pressure (4–5) and expands again in the low-pressure turbine (5–6).
+:::
+
 **Thermodynamic impact:**
 The inclusion of states 5 and 6 (in the $T-s$ diagram) shifts the expansion process to the right, significantly reducing the moisture content at the final exit.
+
+:::{figure} 4_steam_cycles_figs/steam_reheat_ts.svg
+:name: fig-steam-reheat-ts
+:width: 65%
+:align: center
+
+$T-s$ diagram of the reheat cycle, computed for water (15 MPa, 600 °C; reheating at 4 MPa back to 600 °C; 10 kPa): the expansion ends at $x_6$ = 0.896, instead of $x$ = 0.804 for a single expansion from state 3, and $\eta_\text{th}$ = 0.450.
+:::
 
 The energy equations are adjusted to account for the two stages:
 
@@ -69,10 +85,26 @@ An **O-FWH** is essentially a mixing chamber.
 * **Process:** extracted steam mixes directly with the cold feedwater from the pump.
 * **Ideal outcome:** the mixture leaves the heater as **saturated liquid** at the heater's pressure.
 
+:::{figure} 4_steam_cycles_figs/steam_ofwh_plant.svg
+:name: fig-steam-ofwh-plant
+:width: 70%
+:align: center
+
+Regenerative Rankine cycle with one open feedwater heater (OFW): a fraction $y$ of the steam is extracted from the turbine (6) and mixed with the feedwater coming from pump 1 (2); the mixture leaves as saturated liquid (3) and pump 2 sends it to the boiler (4).
+:::
+
 **Analyzing Mass Flow:**
 In regenerative cycles, the mass flow rate is not constant throughout the entire loop. We analyze based on **1 kg** of steam flowing through the boiler.
 * Let $y$ be the fraction of steam extracted for the heater.
 * Then $(1 - y)$ is the fraction that continues to the condenser.
+
+:::{figure} 4_steam_cycles_figs/steam_ofwh_ts.svg
+:name: fig-steam-ofwh-ts
+:width: 65%
+:align: center
+
+$T-s$ diagram of the cycle with an open feedwater heater, per kg of steam through the boiler, computed for water (15 MPa, 600 °C; extraction at 1.2 MPa; 10 kPa): $y$ = 0.227 and $\eta_\text{th}$ = 0.463. The pump rises 1–2 and 3–4 are not exaggerated.
+:::
 
 **Energy Analysis (per unit mass of boiler steam):**
 * **Heat Input:** $q_{\text{in}} = h_{\text{turb,in}} - h_{\text{boiler,in}}$
@@ -100,8 +132,24 @@ In a **C-FWH**, the streams **do not mix**. It functions like a standard shell-a
 * *Ideal:* feedwater is heated to the exact exit temperature of the extracted steam.
 * *Real:* feedwater leaves slightly cooler than the steam (due to finite heat transfer capability).
 
+:::{figure} 4_steam_cycles_figs/steam_cfwh_plant.svg
+:name: fig-steam-cfwh-plant
+:width: 70%
+:align: center
+
+Regenerative Rankine cycle with one closed feedwater heater (CFW): the extracted steam (7) condenses in the shell without mixing with the feedwater (2–9). Here the condensate (3) is pumped forward into the feedwater line through a mixing chamber (M), the alternative to throttling it backwards through a trap.
+:::
+
 **Handling the Condensate:**
 After the extracted steam condenses in the shell, it must go somewhere. It is usually routed through a **trap**—a throttling device that drops the pressure (keeping enthalpy constant) and dumps the fluid into a lower-pressure line or the condenser.
+
+:::{figure} 4_steam_cycles_figs/steam_cfwh_ts.svg
+:name: fig-steam-cfwh-ts
+:width: 65%
+:align: center
+
+$T-s$ diagram of the cycle with a closed feedwater heater, computed for water (15 MPa, 600 °C; extraction at 1.2 MPa; 10 kPa; ideal heater, so that the feedwater leaves at the condensate temperature, $T_9 = T_3$): $y$ = 0.225 and $\eta_\text{th}$ = 0.463.
+:::
 
 ---
 
@@ -118,6 +166,22 @@ After the extracted steam condenses in the shell, it must go somewhere. It is us
 **Real-World Application:**
 
 Modern steam power plants rarely choose just one. They typically use a **combination** of open and closed heaters to balance cost, efficiency, and deaeration needs.
+
+:::{figure} 4_steam_cycles_figs/steam_rr_plant.svg
+:name: fig-steam-rr-plant
+:width: 75%
+:align: center
+
+Power plant combining reheating with one closed and one open feedwater heater (15 MPa, 600 °C; reheating at 4 MPa; extractions at 4 MPa and 0.5 MPa; 10 kPa; after Çengel and Boles, example 10-6).
+:::
+
+:::{figure} 4_steam_cycles_figs/steam_rr_ts.svg
+:name: fig-steam-rr-ts
+:width: 65%
+:align: center
+
+$T-s$ diagram of that plant, computed for water; the inset enlarges the states that crowd together at 4 MPa and 15 MPa.
+:::
 
 ---
 

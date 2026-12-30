@@ -49,6 +49,14 @@ The answer depends not only on the system’s internal state but also on that of
 A system is said to be in its **dead state** when it is in **complete thermodynamic equilibrium with the environment** — that is, when no gradients of temperature, pressure, or chemical potential exist between them.
 At that point, **no more work** can be extracted from the system.
 
+:::{figure} 1_fundamentals_figs/dead_state.svg
+:name: fig-dead-state
+:width: 40%
+:align: center
+
+A system in its dead state: air in a rigid tank at the temperature and pressure of its environment (25 °C, 101 kPa), at rest and at the reference height.
+:::
+
 The **atmosphere** illustrates this well: although it contains an immense amount of energy, a device in equilibrium with it cannot extract any work, since there are no property differences to exploit.
 To generate work, a system must first be **out of equilibrium** — having a higher temperature, pressure, or some other potential difference relative to its surroundings.
 
@@ -91,6 +99,14 @@ When studying **exergy**, it is essential to define precisely what is meant by t
 Irreversibilities appear both **within the system** and in its **immediate surroundings**, where finite differences in temperature or pressure drive transfers of heat or mass.
 It is in these regions of non-equilibrium that **entropy generation** and, consequently, **exergy destruction** take place.
 
+:::{figure} 1_fundamentals_figs/hot_potato.svg
+:name: fig-hot-potato
+:width: 55%
+:align: center
+
+A hot potato (70 °C) cooling in air: the temperature falls to 25 °C within the immediate surroundings (dashed), where the irreversibilities occur; the environment beyond remains unaffected at 25 °C.
+:::
+
 The concept of **exergy** extends beyond systems that directly produce mechanical work.
 Even if a device performs no shaft work, as long as it is **not in equilibrium** with its environment, it possesses a **potential to do work** — a stored capacity for useful energy conversion.
 
@@ -99,6 +115,14 @@ Indeed:
 * If the system’s **temperature** is greater than that of the environment ($T_f > T_{\text{env.}}$), a **heat engine** could, in principle, operate between them to produce work.
 * If its **pressure** is higher than the ambient value ($P_f > P_{\text{env.}}$), expansion could yield mechanical energy.
 * If the system possesses **kinetic**, **potential**, or **chemical energy**, these can likewise be transformed into useful work — for instance, when motion ($c_f > 0$) or elevation ($z_f > 0$) differences exist.
+
+:::{figure} 1_fundamentals_figs/wind_turbine.svg
+:name: fig-wind-turbine
+:width: 35%
+:align: center
+
+Wind turbine facing a uniform wind of 10 m/s (rotor diameter 12 m): the kinetic energy of the air, out of equilibrium with the environment at rest, is a work potential.
+:::
 
 Once all such property differences vanish, the system reaches the **dead state** — full thermodynamic equilibrium with the environment, where no further work can be obtained.
 The **reversible process** that brings a system from its initial condition to this equilibrium defines the **maximum useful work** it can deliver, that is, its **exergy**.

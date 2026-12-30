@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- icre_heat_loss_split: share of the heat lost, by location and by stroke (ranges) -->
+<svg
+   width="244mm"
+   height="66mm"
+   viewBox="0 0 244 66"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs id="defs1">
+    <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+            transform="rotate(180,0.125,0)" />
+    </marker>
+    <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+    </marker>
+    <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+    </marker>
+  </defs>
+    <text x="4" y="4" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start"><tspan style="font-family:Gulliver Bold">Where the heat is lost</tspan></text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 46,10 V 50" />
+    <text x="46" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">0</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 54.857,10 V 50" />
+    <text x="54.857" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">10</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 63.714,10 V 50" />
+    <text x="63.714" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">20</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 72.571,10 V 50" />
+    <text x="72.571" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">30</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 81.429,10 V 50" />
+    <text x="81.429" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">40</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 90.286,10 V 50" />
+    <text x="90.286" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">50</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 99.143,10 V 50" />
+    <text x="99.143" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">60</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 108,10 V 50" />
+    <text x="108" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">70</text>
+    <text x="77" y="60" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Share of the heat lost (%)</text>
+    <text x="44" y="16.544" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Cylinder head</text>
+    <path style="fill:#b7c5f5;stroke:#7792eb;stroke-width:0.35" d="M 90.286,12.4 H 99.143 V 17.6 H 90.286 Z" />
+    <text x="101.143" y="16.396" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">50–60 %</text>
+    <text x="44" y="26.544" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Cylinder wall</text>
+    <path style="fill:#b7c5f5;stroke:#7792eb;stroke-width:0.35" d="M 53.086,22.4 H 65.486 V 27.6 H 53.086 Z" />
+    <text x="67.486" y="26.396" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">8–22 %</text>
+    <text x="44" y="36.544" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Exhaust ducts</text>
+    <path style="fill:#b7c5f5;stroke:#7792eb;stroke-width:0.35" d="M 60.171,32.4 H 69.029 V 37.6 H 60.171 Z" />
+    <text x="71.029" y="36.397" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">16–26 %</text>
+    <text x="44" y="46.544" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Others</text>
+    <path style="fill:#b7c5f5;stroke:#7792eb;stroke-width:0.35" d="M 47.771,42.4 H 51.314 V 47.6 H 47.771 Z" />
+    <text x="53.314" y="46.397" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">2–6 %</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.35" d="M 46,10 V 50 H 108" />
+    <text x="122" y="4" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start"><tspan style="font-family:Gulliver Bold">When the heat is lost</tspan></text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 166,10 V 50" />
+    <text x="166" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">0</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 174.857,10 V 50" />
+    <text x="174.857" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">10</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 183.714,10 V 50" />
+    <text x="183.714" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">20</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 192.571,10 V 50" />
+    <text x="192.571" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">30</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 201.429,10 V 50" />
+    <text x="201.429" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">40</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 210.286,10 V 50" />
+    <text x="210.286" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">50</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 219.143,10 V 50" />
+    <text x="219.143" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">60</text>
+    <path style="fill:none;stroke:#e4e4e4;stroke-width:0.25" d="M 228,10 V 50" />
+    <text x="228" y="54.4" style="font-size:3.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">70</text>
+    <text x="197" y="60" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Share of the heat lost (%)</text>
+    <text x="164" y="16.544" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Compression</text>
+    <path style="fill:#efb6ae;stroke:#e17565;stroke-width:0.35" d="M 166.886,12.4 H 168.657 V 17.6 H 166.886 Z" />
+    <text x="170.657" y="16.396" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">1–3 %</text>
+    <text x="164" y="26.544" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Combustion</text>
+    <path style="fill:#efb6ae;stroke:#e17565;stroke-width:0.35" d="M 171.314,22.4 H 174.857 V 27.6 H 171.314 Z" />
+    <text x="176.857" y="26.396" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">6–10 %</text>
+    <text x="164" y="36.544" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Expansion</text>
+    <path style="fill:#efb6ae;stroke:#e17565;stroke-width:0.35" d="M 192.571,32.4 H 210.286 V 37.6 H 192.571 Z" />
+    <text x="212.286" y="36.397" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">30–50 %</text>
+    <text x="164" y="46.544" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Exhaust</text>
+    <path style="fill:none;stroke:#e17565;stroke-width:0.9" d="M 210.286,42.4 V 47.6" />
+    <text x="212.286" y="46.397" style="font-size:3.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start"><tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">≈</tspan> 50 %</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.35" d="M 166,10 V 50 H 228" />
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1ZDY5NWE5OC1lOTE3LTRjMjYtOGI1ZS1mNzZlYzRhZWNlZGQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNpFvALFS9UuCYaZOTFEDYEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkYzM1MTIzYy00YzEwLTQ4MDQtYWViMC03MjQwMGE0N2NjMWNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNovmBPljsxmus0RvaJqXarjQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggqVkbiXa+Upxem3cvC4gaKudb0WVDmonwwQCmJxuWFUukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKJM3jWdaAhqjvl2xNx+VBMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMRG6ksfcUer9jpbHzo1Vssxw84we2qF29MaOzh/ZTdvZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSIdZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVkNjk1YTk4LWU5MTctNGMyNi04YjVlLWY3NmVjNGFlY2VkZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZhYzY2OTlhLTNmNzUtNDgxYy04Nzg0LWQ1Zjg3NjEyNzA5M3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCpWRuJdr5SnF6bdy8LiBoq51vRZUOaifDBAKYnG5YVS6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggsQfchNuhL81CUfHWDty8wJkOK+3zsKT6ufU+9Ao1rLyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggTlRw0sWz4+zuHSreCCmRuHO40GqcI5A6jMBCMgRL46d0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBB9yDEdOb9ShYEgyI2c/rFU8LjrksxLJDRY72BI7ek5SXfdQhKkdXAEm3U2t+oA6CmKC+Pe/OA8gDiCmw0zNbA=</c2pa:manifest></metadata></svg>

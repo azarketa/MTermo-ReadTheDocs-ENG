@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- icre_layouts: in-line five (a) and V10 (b), top and front views -->
+<svg
+   width="208mm"
+   height="105mm"
+   viewBox="0 0 208 105"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs id="defs1">
+    <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+            transform="rotate(180,0.125,0)" />
+    </marker>
+    <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+    </marker>
+    <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+    </marker>
+  </defs>
+    <g transform="translate(0,0)">
+      <defs id="defs1">
+        <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+                markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+          <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+                transform="rotate(180,0.125,0)" />
+        </marker>
+        <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+                markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+          <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+        </marker>
+        <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+                markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+          <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+        </marker>
+      </defs>
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:1.5" d="M 6,10 H 95 V 32 H 6 Z" />
+        <circle cx="16.5" cy="21" r="7.8" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="16.5" cy="21" r="6.6" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="16.5" y="22.691" style="font-size:4.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">1</text>
+        <circle cx="33.5" cy="21" r="7.8" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="33.5" cy="21" r="6.6" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="33.5" y="22.691" style="font-size:4.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">2</text>
+        <circle cx="50.5" cy="21" r="7.8" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="50.5" cy="21" r="6.6" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="50.5" y="22.691" style="font-size:4.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">3</text>
+        <circle cx="67.5" cy="21" r="7.8" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="67.5" cy="21" r="6.6" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="67.5" y="22.691" style="font-size:4.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">4</text>
+        <circle cx="84.5" cy="21" r="7.8" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="84.5" cy="21" r="6.6" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="84.5" y="22.691" style="font-size:4.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">5</text>
+        <text x="50.5" y="6.691" style="font-size:4.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Top view</text>
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:1.5" d="M 43,68.071 L 57,68.071 L 57,38.071 L 43,38.071 Z" />
+        <path style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" d="M 45,68.071 L 55,68.071 L 55,40.071 L 45,40.071 Z" />
+        <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 45.6,65.071 L 54.4,65.071 L 54.4,57.071 L 45.6,57.071 Z" />
+        <path style="fill:none;stroke:#4d4d4d;stroke-width:2.2;stroke-linecap:round" d="M 53,78.804 L 50,62.071" />
+        <circle cx="50" cy="62.071" r="0.9" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+        <path style="fill:none;stroke:#212121;stroke-width:0.3;stroke-dasharray:1,0.5" d="M 56,84 A 6,6 0 1 1 44,84 A 6,6 0 1 1 56,84" />
+        <path style="fill:none;stroke:#212121;stroke-width:2.6;stroke-linecap:round" d="M 50,84 L 53,78.804" />
+        <circle cx="53" cy="78.804" r="1.1" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+        <circle cx="50" cy="84" r="1.6" style="fill:#212121;stroke:#212121;stroke-width:0.3" />
+        <text x="70" y="55.691" style="font-size:4.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Front view</text>
+    </g>
+    <text x="50" y="102.5" style="font-size:5.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle"><tspan style="font-family:Gulliver Bold">(a)</tspan> In-line five</text>
+    <g transform="translate(108,0)">
+      <defs id="defs1">
+        <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+                markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+          <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+                transform="rotate(180,0.125,0)" />
+        </marker>
+        <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+                markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+          <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+        </marker>
+        <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+                markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+          <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+        </marker>
+      </defs>
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:1.5" d="M 6,12 H 96 V 26 H 6 Z" />
+        <circle cx="16" cy="19" r="6.9" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="16" cy="19" r="5.8" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="16" y="20.47" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">1</text>
+        <circle cx="32" cy="19" r="6.9" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="32" cy="19" r="5.8" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="32" y="20.47" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">3</text>
+        <circle cx="48" cy="19" r="6.9" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="48" cy="19" r="5.8" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="48" y="20.47" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">5</text>
+        <circle cx="64" cy="19" r="6.9" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="64" cy="19" r="5.8" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="64" y="20.47" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">7</text>
+        <circle cx="80" cy="19" r="6.9" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="80" cy="19" r="5.8" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="80" y="20.47" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">9</text>
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:1.5" d="M 6,28 H 96 V 42 H 6 Z" />
+        <circle cx="22" cy="35" r="6.9" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="22" cy="35" r="5.8" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="22" y="36.47" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">2</text>
+        <circle cx="38" cy="35" r="6.9" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="38" cy="35" r="5.8" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="38" y="36.47" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">4</text>
+        <circle cx="54" cy="35" r="6.9" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="54" cy="35" r="5.8" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="54" y="36.47" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">6</text>
+        <circle cx="70" cy="35" r="6.9" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="70" cy="35" r="5.8" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="70" y="36.47" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">8</text>
+        <circle cx="86" cy="35" r="6.9" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" />
+        <circle cx="86" cy="35" r="5.8" style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" />
+        <text x="86" y="36.47" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">10</text>
+        <path style="fill:none;stroke:#212121;stroke-width:0.3;stroke-dasharray:3,0.8,0.6,0.8" d="M 3,27 H 99" />
+        <text x="51" y="7.691" style="font-size:4.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Top view</text>
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:1.5" d="M 36.111,84.01 L 46.01,74.111 L 29.04,57.14 L 19.14,67.04 Z" />
+        <path style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" d="M 37.525,82.596 L 44.596,75.525 L 29.04,59.968 L 21.968,67.04 Z" />
+        <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 35.828,80.05 L 42.05,73.828 L 36.393,68.171 L 30.171,74.393 Z" />
+        <path style="fill:none;stroke:#4d4d4d;stroke-width:2.2;stroke-linecap:round" d="M 52.052,82.362 L 36.818,74.818" />
+        <circle cx="36.818" cy="74.818" r="0.9" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:1.5" d="M 56.539,71.561 L 66.439,81.461 L 83.409,64.49 L 73.51,54.591 Z" />
+        <path style="fill:#f0f0f0;stroke:#212121;stroke-width:0.4" d="M 57.953,72.976 L 65.024,80.047 L 80.581,64.49 L 73.51,57.419 Z" />
+        <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 60.499,71.279 L 66.721,77.501 L 72.378,71.844 L 66.156,65.622 Z" />
+        <path style="fill:none;stroke:#4d4d4d;stroke-width:2.2;stroke-linecap:round" d="M 52.052,82.362 L 65.731,72.269" />
+        <circle cx="65.731" cy="72.269" r="0.9" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+        <path style="fill:none;stroke:#212121;stroke-width:0.3;stroke-dasharray:1,0.5" d="M 56,88 A 6,6 0 1 1 44,88 A 6,6 0 1 1 56,88" />
+        <path style="fill:none;stroke:#212121;stroke-width:2.6;stroke-linecap:round" d="M 50,88 L 52.052,82.362" />
+        <circle cx="52.052" cy="82.362" r="1.1" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+        <circle cx="50" cy="88" r="1.6" style="fill:#212121;stroke:#212121;stroke-width:0.3" />
+        <path style="fill:none;stroke:#212121;stroke-width:0.3;stroke-dasharray:3,0.8,0.6,0.8" d="M 50,79 V 48" />
+        <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 41.515,79.515 A 12,12 0 0 1 58.485,79.515" />
+        <text x="54.2" y="62.47" style="font-size:4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">90°</text>
+        <text x="74" y="87.691" style="font-size:4.6px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Front view</text>
+    </g>
+    <text x="158" y="102.5" style="font-size:5.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle"><tspan style="font-family:Gulliver Bold">(b)</tspan> V10</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphNjhmZWQ3ZC05MGVmLTQ4OTEtOTZlMy00Zjg0ODNiOWQxNmIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIwJ00nNmRAoOXNZnNBPQ/UAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5NzQwMGE2Yi04MGI3LTQwYTAtOWRlNi0wYTQ1ZTRjMjY4NjlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoL+vFfEtVZat6w0a23ayoeQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggTf2eu6N4Qpj1h/r9DzaIYYEPpZ0KHKiPuZDpT0L2AWukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIYmZ/FuS06JdWOPbtp3okQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHsHdSb6US/Y+ajqYJqXH58J7Acmq3M1to/nd7MITJXTZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTHbZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE2OGZlZDdkLTkwZWYtNDg5MS05NmUzLTRmODQ4M2I5ZDE2Yi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmVmYWVhM2M4LTc4ZDQtNDFkNy04MmNkLWYzNjJkNzM4NDM4NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBN/Z67o3hCmPWH+v0PNohhgQ+lnQocqI+5kOlPQvYBa6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggzCYPa1s45VnHD6Sxipm1bVeIT7dZUTTCbX8GB1TuP06iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggkOQDWPZxNmGKBRfJ+zEcoIJFAUPC5nzh9/vfO67C4490Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMi2K6UoTb9G2e/hBUJA5lv+JZYtsJwhh3Pc1s/cP5lTGYSS1+SclGr32+llIkuXQQVei7ZaZxcEF3BI1DpPgSk=</c2pa:manifest></metadata></svg>

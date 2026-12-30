@@ -77,6 +77,14 @@ The four strokes are:
 - **Exhaust stroke:**  
   The piston returns from BDC to TDC while the exhaust valve is open, expelling the burned gases.
 
+:::{figure} 3_ICRE_figs/anim_4stroke.*
+:name: fig-icre-4stroke-animation
+:width: 45%
+:align: center
+
+Four-stroke spark-ignition engine through two crankshaft revolutions, with the corresponding ideal Otto cycle on the p-v diagram (intake and exhaust along the line 0-1).
+:::
+
 :::{note}
 
 **MECHANICAL SEPARATION OF FUNCTIONS**
@@ -104,6 +112,14 @@ A simplified description is:
 - **Upward stroke (compression + ignition preparation):**  
   The piston moves upward, compressing the fresh charge. Near TDC, ignition occurs (SI) or fuel is injected and auto-ignites (CI), starting the next expansion.
 
+:::{figure} 3_ICRE_figs/anim_2stroke.*
+:name: fig-icre-2stroke-animation
+:width: 45%
+:align: center
+
+Crankcase-scavenged two-stroke spark-ignition engine through one crankshaft revolution: the piston uncovers the exhaust and transfer ports, and a reed valve admits the fresh charge into the crankcase. Below, the corresponding ideal cycle on the p-v diagram, between TDC and the ports, with the scavenging at constant pressure.
+:::
+
 Because intake and exhaust overlap, part of the fresh charge may escape through the exhaust. This tends to increase fuel consumption and emissions.
 
 Lubrication often differs from four-stroke engines. A separate oil sump is not always feasible, and oil may be mixed with fuel or delivered in a simplified manner, which can cause oil to burn and increase pollutant emissions.
@@ -129,6 +145,14 @@ The Wankel engine replaces the piston-cylinder arrangement with:
 - rotating within an approximately oval chamber.
 
 As the rotor turns, three separate volumes form between rotor faces and the housing. Each volume undergoes intake, compression, combustion, and exhaust, but the processes occur in different spatial regions of the housing rather than in distinct time-separated strokes.
+
+:::{figure} 3_ICRE_figs/anim_wankel.*
+:name: fig-icre-wankel-animation
+:width: 45%
+:align: center
+
+Wankel rotary engine through one rotor revolution (three revolutions of the eccentric shaft): each of the three chambers (A, B, C) goes through intake, compression, combustion and expansion, and exhaust in its own region of the housing. Below, the ideal Otto cycle on the p-v diagram with one marker per chamber.
+:::
 
 Advantages commonly include:
 

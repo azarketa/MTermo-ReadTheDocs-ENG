@@ -146,6 +146,14 @@ Since entropy $s$ is a **state property**, its value is determined uniquely once
 
 Thus, for real substances, entropy variations are computed by reading $s_1$ and $s_2$ directly from the tables or interpolating between nearby states.
 
+:::{figure} 1_fundamentals_figs/ts_water.svg
+:name: fig-ts-water
+:width: 70%
+:align: center
+
+$T-s$ diagram of water (IAPWS-95): saturation line, isobars (dashed) and isochores (dash-dotted), with how $s$ is obtained for a compressed liquid (1), a saturated mixture (2) and a superheated vapor (3).
+:::
+
 :::{important}
 
 **SUMMARY OF ENTROPY VARIATION CALCULATIONS**

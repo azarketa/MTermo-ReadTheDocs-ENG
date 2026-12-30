@@ -92,6 +92,14 @@ The Diesel cycle (typically associated with compression-ignition engines) shares
 
 Thus, the Diesel cycle preserves the compression and expansion modelling but replaces **isochoric** combustion with **isobaric** combustion.
 
+:::{figure} 3_ICRE_figs/icre_cycles_pv.svg
+:name: fig-icre-cycles-pv
+:width: 95%
+:align: center
+
+Ideal (air-standard) cycles in the $p-v$ plane: (a) Otto cycle, with heat added at constant volume at TDC; (b) Diesel cycle, with heat added at constant pressure. Both share the isentropic compression and expansion and the constant-volume heat rejection at BDC.
+:::
+
 ---
 
 (subsec_icre_otto_efficiency)=
@@ -149,6 +157,14 @@ Therefore, pushing $r$ ever higher yields diminishing returns in ideal efficienc
 
 :::
 
+:::{figure} 3_ICRE_figs/icre_eta_otto.svg
+:name: fig-icre-eta-otto
+:width: 60%
+:align: center
+
+Ideal Otto efficiency $\eta_{\text{th,Otto}} = 1 - 1/r^{\gamma-1}$ against the compression ratio for $\gamma$ = 1.3, 1.4 and 1.667; shaded, the usual range of spark-ignition engines ($8 \lesssim r \lesssim 11$).
+:::
+
 #### Practical limitation in spark-ignition engines: knock
 
 In spark-ignition engines, increasing $r$ raises the end-of-compression temperature. If the mixture reaches conditions that promote **auto-ignition** before the flame front propagates smoothly from the spark, parts of the mixture can ignite prematurely, producing rapid pressure rise and pressure waves. This is the phenomenon of **knock** (often perceived as a metallic pinging). Knock increases mechanical and thermal loading and is undesirable for durability.
@@ -193,12 +209,36 @@ The ideal Otto cycle can be interpreted visually through the standard thermodyna
 
 A key point is that even though Otto and Diesel differ noticeably in the $p-v$ diagram during heat addition, their $T-s$ diagrams remain qualitatively similar: two isentropic vertical lines connected by two heat-transfer curves, with the heat-addition curve having different slope depending on whether the process is isochoric (Otto) or isobaric (Diesel).
 
+:::{figure} 3_ICRE_figs/icre_otto_energy.svg
+:name: fig-icre-otto-energy
+:width: 100%
+:align: center
+
+Ideal Otto cycle computed with the air-standard model ($\gamma = 1.4$; $r = 8$; state 1 at 1 atm and 10 °C; $q_{\text{in}} = \text{LHV}/(\lambda A_s)$ with LHV = 44 000 kJ/kg, $A_s = 15$, $\lambda = 1.1$): compression, expansion and net work as areas in the $p-v$ plane, and heat supplied, released and net as areas in the $T-s$ plane.
+:::
+
+:::{figure} 3_ICRE_figs/icre_diesel_energy.svg
+:name: fig-icre-diesel-energy
+:width: 100%
+:align: center
+
+Ideal Diesel cycle computed with the air-standard model ($\gamma = 1.4$; $r = 18$; state 1 at 1 atm and 10 °C; $q_{\text{in}} = \text{LHV}/(\lambda A_s)$ with LHV = 44 000 kJ/kg, $A_s = 15$, $\lambda = 1.4$): compression, expansion and net work as areas in the $p-v$ plane, and heat supplied, released and net as areas in the $T-s$ plane.
+:::
+
 ---
 
 (subsec_icre_diesel_efficiency)=
 ### Thermal efficiency of the ideal Diesel cycle
 
 For the Diesel cycle, the heat-addition process occurs at **constant pressure**, and therefore boundary work occurs during combustion. Applying the first law to process $2 \rightarrow 3$:
+
+:::{figure} 3_ICRE_figs/icre_diesel_ts.svg
+:name: fig-icre-diesel-ts
+:width: 70%
+:align: center
+
+Ideal Diesel cycle in the $T-s$ plane: isentropic compression 1–2, heat added at constant pressure 2–3, isentropic expansion 3–4 and heat rejected at constant volume 4–1.
+:::
 
 $$
 q_{\text{in}} - w_{b,\text{out}} = u_3 - u_2 .
@@ -248,6 +288,14 @@ At fixed compression ratio, the Diesel cycle has lower ideal efficiency than the
 
 However, Diesel engines typically operate at much higher compression ratios in practice, which can more than compensate for this ideal-cycle disadvantage.
 
+:::
+
+:::{figure} 3_ICRE_figs/icre_eta_diesel.svg
+:name: fig-icre-eta-diesel
+:width: 60%
+:align: center
+
+Ideal Diesel efficiency against the compression ratio for cutoff ratios $r_c$ = 1 (Otto), 2, 3 and 4 ($\gamma = 1.4$); shaded, the usual range of compression-ignition engines ($12 \lesssim r \lesssim 23$).
 :::
 
 ---
@@ -316,6 +364,30 @@ Several comparison levels are useful in cycle analysis:
   Richer mixtures (lower $\lambda$) can increase released chemical energy but may lead to incomplete combustion and higher emissions.  
   Lean mixtures (higher $\lambda$) tend to increase cycle efficiency partly through the effective thermophysical properties of the mixture and reduced dissociation and heat losses in some regimes.
 
+:::{figure} 3_ICRE_figs/icre_cmp_same_r.svg
+:name: fig-icre-cmp-same-r
+:width: 100%
+:align: center
+
+Ideal Otto and Diesel cycles with the same compression ratio ($r = 8$) and the same heat supplied ($q_{\text{in}}$ = 2667 kJ/kg, $\lambda = 1.1$), computed with the air-standard model ($\gamma = 1.4$; state 1 at 1 atm and 10 °C): the Otto cycle gives more net work and a higher efficiency.
+:::
+
+:::{figure} 3_ICRE_figs/icre_cmp_r.svg
+:name: fig-icre-cmp-r
+:width: 100%
+:align: center
+
+Ideal Otto ($\lambda = 1.1$; $r$ = 4 to 10) and Diesel ($\lambda = 1.4$; $r$ = 10 to 20) cycles for several compression ratios, same air-standard model: net work and efficiency increase with $r$.
+:::
+
+:::{figure} 3_ICRE_figs/icre_cmp_lambda.svg
+:name: fig-icre-cmp-lambda
+:width: 100%
+:align: center
+
+Ideal Otto ($r = 8$; $\lambda$ = 0.9 to 1.2) and Diesel ($r = 18$; $\lambda$ = 1.2 to 2) cycles for several excess-air factors, same air-standard model: the net work falls as $\lambda$ rises; the ideal Otto efficiency does not depend on $\lambda$, whereas the ideal Diesel efficiency rises with it (smaller cutoff ratio).
+:::
+
 In more advanced analyses, the dependence of the effective $\gamma$ on mixture composition can be introduced through mixture-averaged specific heats, making $\gamma$ an increasing function of the air–fuel ratio in many practical ranges.
 
 ---
@@ -348,6 +420,14 @@ Two parameters are defined:
   $$
   r_c = \frac{v_3}{v_x}.
   $$
+
+:::{figure} 3_ICRE_figs/icre_dual_pv.svg
+:name: fig-icre-dual-pv
+:width: 70%
+:align: center
+
+Ideal dual (mixed) cycle in the $p-v$ plane: heat added partly at constant volume (2–x) and partly at constant pressure (x–3).
+:::
 
 The dual-cycle efficiency depends on $r$, $r_p$, $r_c$, and $\gamma$, and its expression is more involved than the Otto and Diesel results. Nevertheless, the dual cycle is often a more realistic idealization for modern CI engines than the pure Diesel cycle, while still preserving analytical tractability.
 

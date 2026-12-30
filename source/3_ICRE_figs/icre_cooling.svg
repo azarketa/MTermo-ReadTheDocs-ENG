@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- icre_cooling: air-cooled (a) and liquid-cooled (b) engines -->
+<svg
+   width="222mm"
+   height="99mm"
+   viewBox="0 0 222 99"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs id="defs1">
+    <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+            transform="rotate(180,0.125,0)" />
+    </marker>
+    <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+    </marker>
+    <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+    </marker>
+  </defs>
+    <g transform="translate(0,4)">
+      <defs id="defs1">
+        <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+                markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+          <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+                transform="rotate(180,0.125,0)" />
+        </marker>
+        <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+                markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+          <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+        </marker>
+        <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+                markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+          <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+        </marker>
+      </defs>
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,21 H 56 V 22.4 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,24.4 H 56 V 25.8 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,27.8 H 56 V 29.2 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,31.2 H 56 V 32.6 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,34.6 H 56 V 36 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,38 H 56 V 39.4 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,41.4 H 56 V 42.8 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,44.8 H 56 V 46.2 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,48.2 H 56 V 49.6 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,51.6 H 56 V 53 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,55 H 56 V 56.4 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,58.4 H 56 V 59.8 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,61.8 H 56 V 63.2 H 24 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.3" d="M 24,65.2 H 56 V 66.6 H 24 Z" />
+        <path style="fill:#9a9a9a;stroke:#212121;stroke-width:1.5" d="M 33,18 H 47 V 66 H 33 Z" />
+        <path style="fill:#eeeeee;stroke:#212121;stroke-width:0.4" d="M 35,26 H 45 V 66 H 35 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.4" d="M 35,40 H 45 V 48 H 35 Z" />
+        <path style="fill:#9a9a9a;stroke:#212121;stroke-width:1.5" d="M 27,66 H 53 V 72 Q 40,78 27,72 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.4" d="M 11.1,30 Q 13.6,36 12,40.8 Q 10.4,36 11.1,30 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.4" d="M 12.9,54 Q 10.4,48 12,43.2 Q 13.6,48 12.9,54 Z" />
+        <path style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" d="M 10.4,39.8 h 3.2 v 4.4 h -3.2 Z" />
+        <path style="fill:none;stroke:#8aacfb;stroke-width:0.7" d="M 15,26 H 23" />
+        <path style="fill:#8aacfb;stroke:none" d="M 23,26 L 20.6,26.95 L 20.6,25.05 Z" />
+        <path style="fill:none;stroke:#f08d6f;stroke-width:0.7" d="M 57,26 H 67" />
+        <path style="fill:#f08d6f;stroke:none" d="M 67,26 L 64.6,26.95 L 64.6,25.05 Z" />
+        <path style="fill:none;stroke:#8aacfb;stroke-width:0.7" d="M 15,34 H 23" />
+        <path style="fill:#8aacfb;stroke:none" d="M 23,34 L 20.6,34.95 L 20.6,33.05 Z" />
+        <path style="fill:none;stroke:#f08d6f;stroke-width:0.7" d="M 57,34 H 67" />
+        <path style="fill:#f08d6f;stroke:none" d="M 67,34 L 64.6,34.95 L 64.6,33.05 Z" />
+        <path style="fill:none;stroke:#8aacfb;stroke-width:0.7" d="M 15,42 H 23" />
+        <path style="fill:#8aacfb;stroke:none" d="M 23,42 L 20.6,42.95 L 20.6,41.05 Z" />
+        <path style="fill:none;stroke:#f08d6f;stroke-width:0.7" d="M 57,42 H 67" />
+        <path style="fill:#f08d6f;stroke:none" d="M 67,42 L 64.6,42.95 L 64.6,41.05 Z" />
+        <path style="fill:none;stroke:#8aacfb;stroke-width:0.7" d="M 15,50 H 23" />
+        <path style="fill:#8aacfb;stroke:none" d="M 23,50 L 20.6,50.95 L 20.6,49.05 Z" />
+        <path style="fill:none;stroke:#f08d6f;stroke-width:0.7" d="M 57,50 H 67" />
+        <path style="fill:#f08d6f;stroke:none" d="M 67,50 L 64.6,50.95 L 64.6,49.05 Z" />
+        <path style="fill:none;stroke:#8aacfb;stroke-width:0.7" d="M 15,58 H 23" />
+        <path style="fill:#8aacfb;stroke:none" d="M 23,58 L 20.6,58.95 L 20.6,57.05 Z" />
+        <path style="fill:none;stroke:#f08d6f;stroke-width:0.7" d="M 57,58 H 67" />
+        <path style="fill:#f08d6f;stroke:none" d="M 67,58 L 64.6,58.95 L 64.6,57.05 Z" />
+        <text x="12" y="61.544" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Fan</text>
+        <text x="40" y="14.543" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Cooling fins</text>
+    </g>
+    <text x="41" y="96.5" style="font-size:5.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle"><tspan style="font-family:Gulliver Bold">(a)</tspan> Air-cooled</text>
+    <g transform="translate(90,0)">
+      <defs id="defs1">
+        <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+                markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+          <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+                transform="rotate(180,0.125,0)" />
+        </marker>
+        <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+                markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+          <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+        </marker>
+        <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+                markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+          <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+        </marker>
+      </defs>
+        <path style="fill:#9a9a9a;stroke:#212121;stroke-width:1.5" d="M 6,28 H 52 V 70 H 6 Z" />
+        <path style="fill:#f4a993;stroke:#212121;stroke-width:0.4" d="M 9,31 H 49 V 59 H 9 Z" />
+        <path style="fill:#eeeeee;stroke:#212121;stroke-width:0.4" d="M 11,34 H 19 V 62 H 11 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.4" d="M 11,44 H 19 V 50 H 11 Z" />
+        <path style="fill:#eeeeee;stroke:#212121;stroke-width:0.4" d="M 25,34 H 33 V 62 H 25 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.4" d="M 25,48 H 33 V 54 H 25 Z" />
+        <path style="fill:#eeeeee;stroke:#212121;stroke-width:0.4" d="M 39,34 H 47 V 62 H 39 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.4" d="M 39,44 H 47 V 50 H 39 Z" />
+        <text x="21" y="76.043" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Engine block</text>
+        <defs><linearGradient id="rad" x1="0" y1="26" x2="0" y2="72" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#e88c7c" /><stop offset="1" style="stop-color:#f5c4b0" /></linearGradient></defs>
+        <path style="fill:url(#rad);stroke:#212121;stroke-width:1.5" d="M 82,26 H 98 V 72 H 82 Z" />
+        <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 84.667,30 V 68" />
+        <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 87.333,30 V 68" />
+        <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 90,30 V 68" />
+        <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 92.667,30 V 68" />
+        <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 95.333,30 V 68" />
+        <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 82,30 H 98 M 82,68 H 98" />
+        <path style="fill:none;stroke:#212121;stroke-width:6.3;stroke-linejoin:round;stroke-linecap:butt" d="M 44,29 L 44,20 L 90,20 L 90,27" />
+        <path style="fill:none;stroke:#e88c7c;stroke-width:3.3;stroke-linejoin:round;stroke-linecap:butt" d="M 44,29 L 44,20 L 90,20 L 90,27" />
+        <path style="fill:#4d4d4d;stroke:#212121;stroke-width:0.4" d="M 65.4,11 H 66.6 V 16 H 65.4 Z" />
+        <path style="fill:none;stroke:#4d4d4d;stroke-width:1.4;stroke-linecap:round" d="M 62.8,11 H 69.2" />
+        <circle cx="66" cy="20" r="4" style="fill:#4d4d4d;stroke:#212121;stroke-width:0.6" />
+        <path style="fill:#e88c7c;stroke:none" d="M 62,17.6 H 70 V 22.4 H 62 Z" />
+        <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 62.4,17.6 H 69.6 M 62.4,22.4 H 69.6" />
+        <circle cx="66" cy="20" r="4" style="fill:none;stroke:#212121;stroke-width:0.6" />
+        <text x="60.1" y="14.743" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Thermostat</text>
+        <path style="fill:none;stroke:#212121;stroke-width:6.3;stroke-linejoin:round;stroke-linecap:butt" d="M 90,71 L 90,78 L 72.5,78" />
+        <path style="fill:none;stroke:#f5c4b0;stroke-width:3.3;stroke-linejoin:round;stroke-linecap:butt" d="M 90,71 L 90,78 L 72.5,78" />
+        <path style="fill:none;stroke:#212121;stroke-width:6.3;stroke-linejoin:round;stroke-linecap:butt" d="M 59.5,78 L 44,78 L 44,69" />
+        <path style="fill:none;stroke:#f5c4b0;stroke-width:3.3;stroke-linejoin:round;stroke-linecap:butt" d="M 59.5,78 L 44,78 L 44,69" />
+        <circle cx="66" cy="78" r="4.5" style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" />
+        <text x="66" y="80.205" style="font-size:6px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">P</text>
+        <text x="66" y="88.043" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Pump</text>
+        <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 73,20 79,20" />
+        <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 80,78 74,78" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.4" d="M 106.1,35 Q 108.6,42 107,47.8 Q 105.4,42 106.1,35 Z" />
+        <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.4" d="M 107.9,63 Q 105.4,56 107,50.2 Q 108.6,56 107.9,63 Z" />
+        <path style="fill:#9a9a9a;stroke:#212121;stroke-width:0.4" d="M 105.4,46.8 h 3.2 v 4.4 h -3.2 Z" />
+        <path style="fill:none;stroke:#8aacfb;stroke-width:0.7" d="M 119,35 H 99.6" />
+        <path style="fill:#8aacfb;stroke:none" d="M 99.6,35 L 102,34.05 L 102,35.95 Z" />
+        <path style="fill:none;stroke:#f08d6f;stroke-width:0.7" d="M 80.4,35 H 72" />
+        <path style="fill:#f08d6f;stroke:none" d="M 72,35 L 74.4,34.05 L 74.4,35.95 Z" />
+        <path style="fill:none;stroke:#8aacfb;stroke-width:0.7" d="M 119,45 H 99.6" />
+        <path style="fill:#8aacfb;stroke:none" d="M 99.6,45 L 102,44.05 L 102,45.95 Z" />
+        <path style="fill:none;stroke:#f08d6f;stroke-width:0.7" d="M 80.4,45 H 72" />
+        <path style="fill:#f08d6f;stroke:none" d="M 72,45 L 74.4,44.05 L 74.4,45.95 Z" />
+        <path style="fill:none;stroke:#8aacfb;stroke-width:0.7" d="M 119,55 H 99.6" />
+        <path style="fill:#8aacfb;stroke:none" d="M 99.6,55 L 102,54.05 L 102,55.95 Z" />
+        <path style="fill:none;stroke:#f08d6f;stroke-width:0.7" d="M 80.4,55 H 72" />
+        <path style="fill:#f08d6f;stroke:none" d="M 72,55 L 74.4,54.05 L 74.4,55.95 Z" />
+        <path style="fill:none;stroke:#8aacfb;stroke-width:0.7" d="M 119,65 H 99.6" />
+        <path style="fill:#8aacfb;stroke:none" d="M 99.6,65 L 102,64.05 L 102,65.95 Z" />
+        <path style="fill:none;stroke:#f08d6f;stroke-width:0.7" d="M 80.4,65 H 72" />
+        <path style="fill:#f08d6f;stroke:none" d="M 72,65 L 74.4,64.05 L 74.4,65.95 Z" />
+        <text x="93" y="78.043" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Radiator</text>
+        <text x="111" y="84.043" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Fan</text>
+        <text x="119" y="31.544" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Air</text>
+    </g>
+    <text x="156" y="96.5" style="font-size:5.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle"><tspan style="font-family:Gulliver Bold">(b)</tspan> Liquid-cooled</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5NTY2MjA1ZS0wOGU0LTRhYmYtYTE2MC05NDNjYmE0ZGIwMzUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIKVvnF/+WDRJKh8ab7128gAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyZTIwZTgzMi1hOGY4LTQ4M2MtYWRkZi05NDc1NDVhMTM3ZmRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoqOs/sCtQ/gjU7gwc/OpKJwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg5jqFn4bc1T0i7r7/mu4+eO45tsn+LPcXxO9xOMxvGnukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEIDKshOq7u/omQLNi4otNQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILK77rEp4L/Crwfh7MnIxO3uEdWeVyPugJyNFk2Qt1evZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTdLZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk1NjYyMDVlLTA4ZTQtNGFiZi1hMTYwLTk0M2NiYTRkYjAzNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjYxOGNlODRhLTBiZDItNGM2YS05MjczLWU1M2FlZjM4NjY0Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDmOoWfhtzVPSLuvv+a7j547jm2yf4s9xfE73E4zG8ae6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggzqY//pc00Hyofc8+SbtAWI31K5IqGWzQvXmswM54iLaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg24WHUzFgAf0eSgpVMxdnhWZX7Ij9p5++dHEJE+IurQx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQF+Z4qBmIm9kQeYzMpakx7yg5zD4RabGgFUcIlsdW8YhqhgC0iYMQKt/U/oTerXFNKGJ/d3AJjAN6noRJsIw4+U=</c2pa:manifest></metadata></svg>

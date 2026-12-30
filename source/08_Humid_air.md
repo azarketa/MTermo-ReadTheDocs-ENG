@@ -51,6 +51,14 @@ In the $T$–$s$ diagram of water, lines of constant enthalpy and constant tempe
 (eq_hv_hg_relation)=
 $$h_{\text{v}}(T, \text{low }p) \simeq h_g(T)$$
 
+:::{figure} 1_fundamentals_figs/ts_isenthalps.svg
+:name: fig-ts-isenthalps
+:width: 85%
+:align: center
+
+$T-s$ diagram of water (CoolProp, IAPWS-95) with lines of constant enthalpy in the vapor region. At low pressure they become horizontal, i.e. lines of constant temperature: below about 50 °C the enthalpy of the vapor depends on its temperature only. Below the triple-point pressure the low-enthalpy lines are continued as ideal gas.
+:::
+
 Given that the enthalpy of saturated water vapor at $0 \ ^{\circ}\mathrm{C}$ is $2500.9\ \mathrm{kJ/kg}$ and that its average specific heat is $c_p{}={}1.82\ \mathrm{kJ/kg\cdot K}$, one may write:
 
 (eq_hg_approximation)=
@@ -157,6 +165,14 @@ In thermodynamic terms, it is the **saturation temperature** of water correspond
 
 (eq_dew_point_definition)=
 $$T_{\text{dp}}{}={}T_{\text{sat. @ }p_{\text{v}}}$$
+
+:::{figure} 1_fundamentals_figs/ts_dewpoint.svg
+:name: fig-ts-dewpoint
+:width: 70%
+:align: center
+
+Dew point on the $T-s$ diagram of water (CoolProp; warped axes, not to scale). Humid air at state 1 is cooled at constant partial vapor pressure $p_{\text{v}}$; the vapor becomes saturated at state 2, at the dew-point temperature $T_{\text{dp}}$.
+:::
 
 :::{note}
 

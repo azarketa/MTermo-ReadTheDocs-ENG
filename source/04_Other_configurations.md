@@ -23,6 +23,14 @@ Since these industries need both **electricity** and **process heat**, it makes 
 **Definition:**
 **Cogeneration** is the production of more than one form of useful energy (usually process heat + electricity) from a single energy source.
 
+:::{figure} 4_steam_cycles_figs/steam_cogen.svg
+:name: fig-steam-cogen
+:width: 100%
+:align: center
+
+Cogeneration: (a) plant that only supplies process heat; (b) ideal cogeneration plant, where all the heat not converted into work goes to the process (illustrative figures: 120 kW in, 20 kW of work, 100 kW of process heat, negligible pump work); (c) cogeneration plant with an expansion valve, an extraction to the process heater and a condenser, so that power and process heat can follow the demand (7 MPa, 500 °C; 500 kPa; 5 kPa; after Çengel and Boles, example 10-8).
+:::
+
 ---
 
 (subsec_combined_cycle)=
@@ -39,8 +47,24 @@ Instead of wasting the hot exhaust from the gas turbine, it is routed into a hea
 1.  **Top:** gas turbine produces work and hot exhaust.
 2.  **Bottom:** steam cycle uses that exhaust to boil water and produce more work.
 
+:::{figure} 4_steam_cycles_figs/ccgt.svg
+:name: fig-ccgt
+:width: 85%
+:align: center
+
+Combined gas–steam cycle: the gas-turbine exhaust raises steam in a heat-recovery steam generator (HRSG), the only component shared by the gas cycle (Brayton, top) and the steam cycle (Rankine, bottom).
+:::
+
 **Result:**
 The combined cycle utilizes the high-temperature capabilities of gas turbines and the heat-recovery capabilities of steam cycles. Thermal efficiencies can exceed **$60\%$**, significantly higher than either cycle operating alone.
+
+:::{figure} 4_steam_cycles_figs/steam_combined_ts.svg
+:name: fig-steam-combined-ts
+:width: 90%
+:align: center
+
+Combined gas–steam cycle on a single $T-s$ chart: gas cycle (air as an ideal gas, pressure ratio 8, 300 K and 1300 K) and steam cycle (8 MPa, 400 °C, 10 kPa), each per kg of its own fluid, so the gas cycle is drawn on its own entropy scale. The exhaust, cooled from 445 °C to 177 °C in the HRSG (8–9), supplies the heating 2–3 of the steam (0.092 kg of steam per kg of air): $\eta_\text{th}$ = 0.448 for the gas cycle alone, 0.380 for the steam cycle alone and 0.582 for the combined cycle. The pump rise 1–2 is exaggerated.
+:::
 
 ---
 
@@ -71,6 +95,14 @@ Since no single fluid is perfect, engineers select fluids based on the applicati
 * They boil at lower temperatures, making them perfect for recovering low-grade heat.
 * **The saturation dome:** many organic fluids have a saturation dome shaped such that isentropic expansion naturally stays in the "dry" superheated region. This eliminates the risk of turbine blade erosion and removes the need for superheating.
 
+:::{figure} 4_steam_cycles_figs/steam_orc_domes.svg
+:name: fig-steam-orc-domes
+:width: 95%
+:align: center
+
+Saturation domes on $T-s$ from 0 °C up to the critical point (CoolProp, each fluid with its default entropy reference): (a) water and the organic fluids to scale; (b) the organic fluids enlarged. The saturated-vapour line of water leans to the right as the temperature drops ($ds_g/dT<0$, wet expansion), whereas that of the organic fluids leans to the left ($ds_g/dT>0$), so their isentropic expansion stays in the superheated region.
+:::
+
 ---
 
 (subsec_binary_cycle)=
@@ -81,10 +113,26 @@ A **binary cycle** uses two Rankine loops with different fluids: one for high te
 * **Bottom cycle:** uses water.
 * **Interface:** the condenser of the top cycle serves as the boiler for the bottom cycle.
 
+:::{figure} 4_steam_cycles_figs/steam_binary_plant.svg
+:name: fig-steam-binary-plant
+:width: 85%
+:align: center
+
+Binary mercury–steam cycle: the heat exchanger is the condenser of the mercury (top) cycle and, at the same time, the boiler of the steam (bottom) cycle; the steam is then superheated in the furnace before entering its turbine.
+:::
+
 **The mercury example:**
 Mercury has a critical temperature of $898 \ ^\circ\text{C}$ (excellent for high-temp heat absorption) and low critical pressure.
 * *Why not use mercury alone?* At ambient temperatures ($32 \ ^\circ\text{C}$), mercury's saturation pressure is virtually zero ($0.07\ \text{Pa}$). Maintaining such a vacuum is impossible.
 * *The fix:* use mercury only for the high-temperature loop. Condense it at roughly $237 \ ^\circ\text{C}$ (where its pressure is manageable), and use that heat to boil water for the bottom loop.
+
+:::{figure} 4_steam_cycles_figs/steam_binary_ts.svg
+:name: fig-steam-binary-ts
+:width: 80%
+:align: center
+
+Binary cycle on $T-s$: real water dome and steam cycle (raised at 200 °C, superheated to 500 °C, condensed at 40 °C) and sketched mercury dome (critical point 898 °C) with the mercury cycle boiling at 510 °C and condensing at 237 °C, on its own entropy scale. The pump rises 1–2 and 5–6 are exaggerated.
+:::
 
 **Outcome:**
 Binary cycles approximate the Carnot cycle more closely than a single water cycle, achieving efficiencies $>50\%$. However, due to the toxicity and cost of fluids like mercury, they have largely been superseded by **combined cycles** (gas-steam), which are safer and even more efficient.

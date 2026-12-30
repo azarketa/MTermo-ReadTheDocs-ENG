@@ -17,6 +17,14 @@ Consider, then, a **reversible engine** that absorbs an infinitesimal amount of 
 The heat it rejects, $\delta Q$, is fed to a **piston–cylinder assembly** containing a gas at temperature $T$.
 As the gas expands quasi-statically while absorbing this heat, it performs work $\delta W_{\text{sys}}$.
 
+:::{figure} 1_fundamentals_figs/combined_system.svg
+:name: fig-clausius-combined-system
+:width: 55%
+:align: center
+
+Clausius's configuration: a reversible cyclic device C receives $\delta Q_R$ from a reservoir at $T_R$, delivers $\delta W_{\text{rev}}$ and rejects $\delta Q$ to a piston–cylinder system at $T$, which delivers $\delta W_{\text{sys}}$; the dashed line bounds the combined system.
+:::
+
 The **total work output** of the combined system is therefore
 
 $$
@@ -94,6 +102,14 @@ $$
 then the integral of $\frac{\delta Q}{T}$ between two given states — *provided the process is reversible* — must depend **only on those states**, not on the path followed between them.
 Mathematically, this means the integral defines a **state function**.
 
+:::{figure} 1_fundamentals_figs/ts_paths.svg
+:name: fig-ts-paths-entropy
+:width: 50%
+:align: center
+
+Entropy as a state function: an irreversible (dashed) and a reversible (solid) process between the same states (1) and (2) undergo the same change $\Delta S = S_2 - S_1$.
+:::
+
 The **differential form** of that state function is therefore
 
 (eq_entropy_differential)=
@@ -154,6 +170,14 @@ By appending to it an **internally reversible return path** $(2) \rightarrow (1)
 $$
 \oint \frac{\delta Q}{T} \le 0.
 $$
+
+:::{figure} 1_fundamentals_figs/cycle_paths.svg
+:name: fig-cycle-paths-entropy
+:width: 45%
+:align: center
+
+Cycle formed by a generic process 1–2 (reversible or irreversible, dashed) and an internally reversible return path 2–1 (solid).
+:::
 
 Expanding the cyclic integral gives
 

@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- steam_rr_plant: Rankine plant with reheating, one closed and one open feedwater heater -->
+<svg
+   width="226mm"
+   height="172mm"
+   viewBox="0 0 226 172"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs id="defs1">
+    <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+            transform="rotate(180,0.125,0)" />
+    </marker>
+    <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+    </marker>
+    <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+    </marker>
+  </defs>
+
+  <g inkscape:label="Boiler" inkscape:groupmode="layer" id="layer_boiler">
+    <defs><linearGradient id="boiler_rr" x1="0" y1="122" x2="0" y2="12" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#c7435c" /><stop offset="1" style="stop-color:#f0e1da" /></linearGradient></defs>
+    <path style="fill:url(#boiler_rr);stroke:none" d="M 10,12 H 46 V 122 H 10 Z" />
+    <path style="fill:#4d4d4d;stroke:#212121;stroke-width:0.5" d="M 13.5,118.4 H 42.5 V 121 H 13.5 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:0.5" d="M 14.4,118.6 L 15.5,114 H 18.5 L 19.6,118.6 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:0.5" d="M 25.4,118.6 L 26.5,114 H 29.5 L 30.6,118.6 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:0.5" d="M 36.4,118.6 L 37.5,114 H 40.5 L 41.6,118.6 Z" />
+    <defs><linearGradient id="flame_rr0_0" x1="0" y1="114.3" x2="0" y2="103.8" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#f08a24" /><stop offset="1" style="stop-color:#c4262e" /></linearGradient></defs>
+    <defs><linearGradient id="flame_rr0_1" x1="0" y1="114.3" x2="0" y2="103.8" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#f9c74f" /><stop offset="1" style="stop-color:#f08a24" /></linearGradient></defs>
+    <defs><linearGradient id="flame_rr0_2" x1="0" y1="114.3" x2="0" y2="103.8" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#fff3b0" /><stop offset="1" style="stop-color:#f9c74f" /></linearGradient></defs>
+    <path style="fill:url(#flame_rr0_0);stroke:none" d="M 13.3,114.3 C 12.868,112.347 14.52,111.37 14.092,110.003 C 13.48,108.962 13.84,108.441 14.2,107.79 C 14.38,109.092 16.018,110.264 16.292,111.37 C 16.72,112.217 17.332,113.128 16.9,114.3 Z" />
+    <path style="fill:url(#flame_rr0_0);stroke:none" d="M 17.1,114.3 C 16.668,112.158 19.12,111.087 18.612,109.588 C 18.36,108.445 19.44,107.874 19.8,107.16 C 19.98,108.588 20.718,109.873 19.292,111.087 C 20.52,112.015 21.132,113.015 20.7,114.3 Z" />
+    <path style="fill:url(#flame_rr0_0);stroke:none" d="M 14.5,114.3 C 13.9,111.15 17.25,109.575 16.34,107.37 C 15.86,105.69 17.1,104.85 17.6,103.8 C 17.85,105.9 19.2,107.79 17.6,109.575 C 19.25,110.94 20.1,112.41 19.5,114.3 Z" />
+    <path style="fill:url(#flame_rr0_1);stroke:none" d="M 14.558,114.3 C 14.273,112.933 15.363,112.249 15.066,111.292 C 14.655,110.563 14.878,110.199 15.116,109.743 C 15.235,110.654 16.334,111.475 16.533,112.249 C 16.815,112.842 17.219,113.48 16.934,114.3 Z" />
+    <path style="fill:url(#flame_rr0_1);stroke:none" d="M 17.066,114.3 C 16.781,112.801 18.399,112.051 18.078,111.001 C 17.919,110.202 18.646,109.802 18.884,109.302 C 19.003,110.302 19.472,111.201 18.513,112.051 C 19.323,112.701 19.727,113.4 19.442,114.3 Z" />
+    <path style="fill:url(#flame_rr0_1);stroke:none" d="M 15.35,114.3 C 14.954,112.095 17.165,110.992 16.574,109.449 C 16.262,108.273 17.09,107.685 17.42,106.95 C 17.585,108.42 18.464,109.743 17.396,110.992 C 18.485,111.948 19.046,112.977 18.65,114.3 Z" />
+    <path style="fill:url(#flame_rr0_2);stroke:none" d="M 15.668,114.3 C 15.512,113.48 16.107,113.07 15.932,112.495 C 15.7,112.058 15.808,111.839 15.938,111.566 C 16.003,112.113 16.619,112.605 16.745,113.07 C 16.899,113.425 17.12,113.808 16.964,114.3 Z" />
+    <path style="fill:url(#flame_rr0_2);stroke:none" d="M 17.036,114.3 C 16.88,113.4 17.763,112.951 17.602,112.321 C 17.522,111.841 17.932,111.601 18.062,111.301 C 18.127,111.901 18.365,112.441 17.825,112.951 C 18.267,113.34 18.488,113.76 18.332,114.3 Z" />
+    <path style="fill:url(#flame_rr0_2);stroke:none" d="M 16.1,114.3 C 15.884,112.977 17.09,112.316 16.777,111.389 C 16.611,110.684 17.072,110.331 17.252,109.89 C 17.342,110.772 17.81,111.566 17.216,112.316 C 17.81,112.889 18.116,113.506 17.9,114.3 Z" />
+    <path style="fill:none;stroke:#8a1c1c;stroke-width:0.25" d="M 13.3,114.3 C 12.868,112.347 14.52,111.37 14.092,110.003 C 13.48,108.962 13.84,108.441 14.2,107.79 C 14.38,109.092 16.018,110.264 16.292,111.37 C 16.72,112.217 17.332,113.128 16.9,114.3 Z" />
+    <path style="fill:none;stroke:#8a1c1c;stroke-width:0.25" d="M 17.1,114.3 C 16.668,112.158 19.12,111.087 18.612,109.588 C 18.36,108.445 19.44,107.874 19.8,107.16 C 19.98,108.588 20.718,109.873 19.292,111.087 C 20.52,112.015 21.132,113.015 20.7,114.3 Z" />
+    <path style="fill:none;stroke:#8a1c1c;stroke-width:0.25" d="M 14.5,114.3 C 13.9,111.15 17.25,109.575 16.34,107.37 C 15.86,105.69 17.1,104.85 17.6,103.8 C 17.85,105.9 19.2,107.79 17.6,109.575 C 19.25,110.94 20.1,112.41 19.5,114.3 Z" />
+    <defs><linearGradient id="flame_rr1_0" x1="0" y1="114.3" x2="0" y2="103.8" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#f08a24" /><stop offset="1" style="stop-color:#c4262e" /></linearGradient></defs>
+    <defs><linearGradient id="flame_rr1_1" x1="0" y1="114.3" x2="0" y2="103.8" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#f9c74f" /><stop offset="1" style="stop-color:#f08a24" /></linearGradient></defs>
+    <defs><linearGradient id="flame_rr1_2" x1="0" y1="114.3" x2="0" y2="103.8" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#fff3b0" /><stop offset="1" style="stop-color:#f9c74f" /></linearGradient></defs>
+    <path style="fill:url(#flame_rr1_0);stroke:none" d="M 24.3,114.3 C 23.868,112.347 25.52,111.37 25.092,110.003 C 24.48,108.962 24.84,108.441 25.2,107.79 C 25.38,109.092 27.018,110.264 27.292,111.37 C 27.72,112.217 28.332,113.128 27.9,114.3 Z" />
+    <path style="fill:url(#flame_rr1_0);stroke:none" d="M 28.1,114.3 C 27.668,112.158 30.12,111.087 29.612,109.588 C 29.36,108.445 30.44,107.874 30.8,107.16 C 30.98,108.588 31.718,109.873 30.292,111.087 C 31.52,112.015 32.132,113.015 31.7,114.3 Z" />
+    <path style="fill:url(#flame_rr1_0);stroke:none" d="M 25.5,114.3 C 24.9,111.15 28.25,109.575 27.34,107.37 C 26.86,105.69 28.1,104.85 28.6,103.8 C 28.85,105.9 30.2,107.79 28.6,109.575 C 30.25,110.94 31.1,112.41 30.5,114.3 Z" />
+    <path style="fill:url(#flame_rr1_1);stroke:none" d="M 25.558,114.3 C 25.273,112.933 26.363,112.249 26.066,111.292 C 25.655,110.563 25.878,110.199 26.116,109.743 C 26.235,110.654 27.334,111.475 27.533,112.249 C 27.815,112.842 28.219,113.48 27.934,114.3 Z" />
+    <path style="fill:url(#flame_rr1_1);stroke:none" d="M 28.066,114.3 C 27.781,112.801 29.399,112.051 29.078,111.001 C 28.919,110.202 29.646,109.802 29.884,109.302 C 30.003,110.302 30.472,111.201 29.513,112.051 C 30.323,112.701 30.727,113.4 30.442,114.3 Z" />
+    <path style="fill:url(#flame_rr1_1);stroke:none" d="M 26.35,114.3 C 25.954,112.095 28.165,110.992 27.574,109.449 C 27.262,108.273 28.09,107.685 28.42,106.95 C 28.585,108.42 29.464,109.743 28.396,110.992 C 29.485,111.948 30.046,112.977 29.65,114.3 Z" />
+    <path style="fill:url(#flame_rr1_2);stroke:none" d="M 26.668,114.3 C 26.512,113.48 27.107,113.07 26.932,112.495 C 26.7,112.058 26.808,111.839 26.938,111.566 C 27.003,112.113 27.619,112.605 27.745,113.07 C 27.899,113.425 28.12,113.808 27.964,114.3 Z" />
+    <path style="fill:url(#flame_rr1_2);stroke:none" d="M 28.036,114.3 C 27.88,113.4 28.763,112.951 28.602,112.321 C 28.522,111.841 28.932,111.601 29.062,111.301 C 29.127,111.901 29.365,112.441 28.825,112.951 C 29.267,113.34 29.488,113.76 29.332,114.3 Z" />
+    <path style="fill:url(#flame_rr1_2);stroke:none" d="M 27.1,114.3 C 26.884,112.977 28.09,112.316 27.777,111.389 C 27.611,110.684 28.072,110.331 28.252,109.89 C 28.342,110.772 28.81,111.566 28.216,112.316 C 28.81,112.889 29.116,113.506 28.9,114.3 Z" />
+    <path style="fill:none;stroke:#8a1c1c;stroke-width:0.25" d="M 24.3,114.3 C 23.868,112.347 25.52,111.37 25.092,110.003 C 24.48,108.962 24.84,108.441 25.2,107.79 C 25.38,109.092 27.018,110.264 27.292,111.37 C 27.72,112.217 28.332,113.128 27.9,114.3 Z" />
+    <path style="fill:none;stroke:#8a1c1c;stroke-width:0.25" d="M 28.1,114.3 C 27.668,112.158 30.12,111.087 29.612,109.588 C 29.36,108.445 30.44,107.874 30.8,107.16 C 30.98,108.588 31.718,109.873 30.292,111.087 C 31.52,112.015 32.132,113.015 31.7,114.3 Z" />
+    <path style="fill:none;stroke:#8a1c1c;stroke-width:0.25" d="M 25.5,114.3 C 24.9,111.15 28.25,109.575 27.34,107.37 C 26.86,105.69 28.1,104.85 28.6,103.8 C 28.85,105.9 30.2,107.79 28.6,109.575 C 30.25,110.94 31.1,112.41 30.5,114.3 Z" />
+    <defs><linearGradient id="flame_rr2_0" x1="0" y1="114.3" x2="0" y2="103.8" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#f08a24" /><stop offset="1" style="stop-color:#c4262e" /></linearGradient></defs>
+    <defs><linearGradient id="flame_rr2_1" x1="0" y1="114.3" x2="0" y2="103.8" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#f9c74f" /><stop offset="1" style="stop-color:#f08a24" /></linearGradient></defs>
+    <defs><linearGradient id="flame_rr2_2" x1="0" y1="114.3" x2="0" y2="103.8" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#fff3b0" /><stop offset="1" style="stop-color:#f9c74f" /></linearGradient></defs>
+    <path style="fill:url(#flame_rr2_0);stroke:none" d="M 35.3,114.3 C 34.868,112.347 36.52,111.37 36.092,110.003 C 35.48,108.962 35.84,108.441 36.2,107.79 C 36.38,109.092 38.018,110.264 38.292,111.37 C 38.72,112.217 39.332,113.128 38.9,114.3 Z" />
+    <path style="fill:url(#flame_rr2_0);stroke:none" d="M 39.1,114.3 C 38.668,112.158 41.12,111.087 40.612,109.588 C 40.36,108.445 41.44,107.874 41.8,107.16 C 41.98,108.588 42.718,109.873 41.292,111.087 C 42.52,112.015 43.132,113.015 42.7,114.3 Z" />
+    <path style="fill:url(#flame_rr2_0);stroke:none" d="M 36.5,114.3 C 35.9,111.15 39.25,109.575 38.34,107.37 C 37.86,105.69 39.1,104.85 39.6,103.8 C 39.85,105.9 41.2,107.79 39.6,109.575 C 41.25,110.94 42.1,112.41 41.5,114.3 Z" />
+    <path style="fill:url(#flame_rr2_1);stroke:none" d="M 36.558,114.3 C 36.273,112.933 37.363,112.249 37.066,111.292 C 36.655,110.563 36.878,110.199 37.116,109.743 C 37.235,110.654 38.334,111.475 38.533,112.249 C 38.815,112.842 39.219,113.48 38.934,114.3 Z" />
+    <path style="fill:url(#flame_rr2_1);stroke:none" d="M 39.066,114.3 C 38.781,112.801 40.399,112.051 40.078,111.001 C 39.919,110.202 40.646,109.802 40.884,109.302 C 41.003,110.302 41.472,111.201 40.513,112.051 C 41.323,112.701 41.727,113.4 41.442,114.3 Z" />
+    <path style="fill:url(#flame_rr2_1);stroke:none" d="M 37.35,114.3 C 36.954,112.095 39.165,110.992 38.574,109.449 C 38.262,108.273 39.09,107.685 39.42,106.95 C 39.585,108.42 40.464,109.743 39.396,110.992 C 40.485,111.948 41.046,112.977 40.65,114.3 Z" />
+    <path style="fill:url(#flame_rr2_2);stroke:none" d="M 37.668,114.3 C 37.512,113.48 38.107,113.07 37.932,112.495 C 37.7,112.058 37.808,111.839 37.938,111.566 C 38.003,112.113 38.619,112.605 38.745,113.07 C 38.899,113.425 39.12,113.808 38.964,114.3 Z" />
+    <path style="fill:url(#flame_rr2_2);stroke:none" d="M 39.036,114.3 C 38.88,113.4 39.763,112.951 39.602,112.321 C 39.522,111.841 39.932,111.601 40.062,111.301 C 40.127,111.901 40.365,112.441 39.825,112.951 C 40.267,113.34 40.488,113.76 40.332,114.3 Z" />
+    <path style="fill:url(#flame_rr2_2);stroke:none" d="M 38.1,114.3 C 37.884,112.977 39.09,112.316 38.777,111.389 C 38.611,110.684 39.072,110.331 39.252,109.89 C 39.342,110.772 39.81,111.566 39.216,112.316 C 39.81,112.889 40.116,113.506 39.9,114.3 Z" />
+    <path style="fill:none;stroke:#8a1c1c;stroke-width:0.25" d="M 35.3,114.3 C 34.868,112.347 36.52,111.37 36.092,110.003 C 35.48,108.962 35.84,108.441 36.2,107.79 C 36.38,109.092 38.018,110.264 38.292,111.37 C 38.72,112.217 39.332,113.128 38.9,114.3 Z" />
+    <path style="fill:none;stroke:#8a1c1c;stroke-width:0.25" d="M 39.1,114.3 C 38.668,112.158 41.12,111.087 40.612,109.588 C 40.36,108.445 41.44,107.874 41.8,107.16 C 41.98,108.588 42.718,109.873 41.292,111.087 C 42.52,112.015 43.132,113.015 42.7,114.3 Z" />
+    <path style="fill:none;stroke:#8a1c1c;stroke-width:0.25" d="M 36.5,114.3 C 35.9,111.15 39.25,109.575 38.34,107.37 C 37.86,105.69 39.1,104.85 39.6,103.8 C 39.85,105.9 41.2,107.79 39.6,109.575 C 41.25,110.94 42.1,112.41 41.5,114.3 Z" />
+  </g>
+
+  <g inkscape:label="Pipes" inkscape:groupmode="layer" id="layer_pipes">
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 41,84 L 16,84 L 16,73.333 L 41,73.333 L 41,62.667 L 16,62.667 L 16,52 L 41,52" />
+    <defs><linearGradient id="mc_rr" x1="0" y1="84" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#dce0e7" /><stop offset="1" style="stop-color:#cc546b" /></linearGradient></defs>
+    <path style="fill:none;stroke:url(#mc_rr);stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 41,84 L 16,84 L 16,73.333 L 41,73.333 L 41,62.667 L 16,62.667 L 16,52 L 41,52" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 41,28 L 16,28 L 16,16 L 41,16" />
+    <defs><linearGradient id="rc_rr" x1="0" y1="28" x2="0" y2="16" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#ebdbd3" /><stop offset="1" style="stop-color:#cc546b" /></linearGradient></defs>
+    <path style="fill:none;stroke:url(#rc_rr);stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 41,28 L 16,28 L 16,16 L 41,16" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 41,52 L 66,52" />
+    <path style="fill:none;stroke:#cc546b;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 41,52 L 66,52" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 90,37.292 L 90,28 L 41,28" />
+    <path style="fill:none;stroke:#ebdbd3;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 90,37.292 L 90,28 L 41,28" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 80,64.625 L 80,95" />
+    <path style="fill:none;stroke:#ebdbd3;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 80,64.625 L 80,95" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 41,16 L 122,16 L 122,39.8" />
+    <path style="fill:none;stroke:#cc546b;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 41,16 L 122,16 L 122,39.8" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 124,64.564 L 124,89" />
+    <path style="fill:none;stroke:#dedfe0;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 124,64.564 L 124,89" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 156,70.382 L 156,99" />
+    <path style="fill:none;stroke:#8597e3;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 156,70.382 L 156,99" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 166,117 L 166,154 L 154.5,154" />
+    <path style="fill:none;stroke:#8597e3;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 166,117 L 166,154 L 154.5,154" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 142.1,144.5 L 142.1,100 L 131,100" />
+    <path style="fill:none;stroke:#8597e3;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 142.1,144.5 L 142.1,100 L 131,100" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 124,113 L 124,154 L 115.5,154" />
+    <path style="fill:none;stroke:#b0c7fc;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 124,113 L 124,154 L 115.5,154" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 103.1,144.5 L 103.1,115 L 95,115" />
+    <path style="fill:none;stroke:#b1c9fd;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 103.1,144.5 L 103.1,115 L 95,115" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 84,119 L 84,154 L 71.4,154" />
+    <path style="fill:none;stroke:#dce0e7;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 84,119 L 84,154 L 71.4,154" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 59,144.5 L 59,109" />
+    <path style="fill:none;stroke:#dce0e7;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 59,144.5 L 59,109" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 73,99 L 63,99" />
+    <path style="fill:none;stroke:#dce0e7;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 73,99 L 63,99" />
+    <path style="fill:none;stroke:#212121;stroke-width:6.7;stroke-linejoin:round;stroke-linecap:butt" d="M 59,95 L 59,84 L 41,84" />
+    <path style="fill:none;stroke:#dce0e7;stroke-width:3.7;stroke-linejoin:round;stroke-linecap:butt" d="M 59,95 L 59,84 L 41,84" />
+  </g>
+
+  <g inkscape:label="Heaters" inkscape:groupmode="layer" id="layer_heaters">
+    <defs><linearGradient id="cfw_rr_s" x1="0" y1="94" x2="0" y2="120" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#f2e8e2" /><stop offset="1" style="stop-color:#dce0e7" /></linearGradient></defs>
+    <path style="fill:url(#cfw_rr_s);stroke:#212121;stroke-width:1.5" d="M 74,94 H 94 V 120 H 74 Z" />
+    <path style="fill:none;stroke:#212121;stroke-width:4.7;stroke-linejoin:round;stroke-linecap:butt" d="M 94,115 L 78,115 L 78,107 L 90,107 L 90,99 L 74,99" />
+    <defs><linearGradient id="cfw_rr_t" x1="0" y1="115" x2="0" y2="99" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#b1c9fd" /><stop offset="1" style="stop-color:#dce0e7" /></linearGradient></defs>
+    <path style="fill:none;stroke:url(#cfw_rr_t);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:butt" d="M 94,115 L 78,115 L 78,107 L 90,107 L 90,99 L 74,99" />
+    <text x="89.5" y="91.117" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">CFW</text>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 76.4,92 H 83.6 V 96 H 76.4 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 80.4,118 H 87.6 V 122 H 80.4 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 92,111.4 H 96 V 118.6 H 92 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 72,95.4 H 76 V 102.6 H 72 Z" />
+    <path style="fill:#b0c7fc;stroke:none" d="M 116,88 H 132 V 114 H 116 Z" />
+    <defs><clipPath id="ofw_rr_clip"><path d="M 116,88 H 132 V 114 H 116 Z"/></clipPath></defs>
+    <g clip-path="url(#ofw_rr_clip)">
+    <defs><linearGradient id="ofw_rr_0" x1="124" y1="88" x2="124" y2="99" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#dedfe0" /><stop offset="0.50" style="stop-color:#dedfe0" /><stop offset="1" style="stop-color:#b0c7fc" /></linearGradient></defs>
+    <path style="fill:url(#ofw_rr_0);stroke:none" d="M 121.4,87.9 L 126.6,87.9 L 128.8,99 L 119.2,99 Z" />
+    <defs><linearGradient id="ofw_rr_1" x1="132" y1="100" x2="121" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#8597e3" /><stop offset="0.50" style="stop-color:#8597e3" /><stop offset="1" style="stop-color:#b0c7fc" /></linearGradient></defs>
+    <path style="fill:url(#ofw_rr_1);stroke:none" d="M 132.1,97.4 L 132.1,102.6 L 121,104.8 L 121,95.2 Z" />
+    </g>
+    <path style="fill:none;stroke:#212121;stroke-width:1.5" d="M 116,88 H 132 V 114 H 116 Z" />
+    <text x="124" y="110.617" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">OFW</text>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 120.4,86 H 127.6 V 90 H 120.4 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 120.4,112 H 127.6 V 116 H 120.4 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 130,96.4 H 134 V 103.6 H 130 Z" />
+    <path style="fill:#dce0e7;stroke:none" d="M 54,94 H 64 V 110 H 54 Z" />
+    <defs><clipPath id="mix_rr_clip"><path d="M 54,94 H 64 V 110 H 54 Z"/></clipPath></defs>
+    <g clip-path="url(#mix_rr_clip)">
+    <defs><linearGradient id="mix_rr_0" x1="64" y1="99" x2="58.5" y2="99" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#dce0e7" /><stop offset="1" style="stop-color:#dce0e7" /></linearGradient></defs>
+    <path style="fill:url(#mix_rr_0);stroke:none" d="M 64.1,96.4 L 64.1,101.6 L 58.5,102.8 L 58.5,95.2 Z" />
+    <defs><linearGradient id="mix_rr_1" x1="59" y1="110" x2="59" y2="101.2" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#dce0e7" /><stop offset="1" style="stop-color:#dce0e7" /></linearGradient></defs>
+    <path style="fill:url(#mix_rr_1);stroke:none" d="M 61.6,110.1 L 56.4,110.1 L 55.2,101.2 L 62.8,101.2 Z" />
+    </g>
+    <path style="fill:none;stroke:#212121;stroke-width:1.5" d="M 54,94 H 64 V 110 H 54 Z" />
+    <text x="59" y="107.117" style="font-size:4.4px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">M</text>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 55.4,108 H 62.6 V 112 H 55.4 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 62,95.4 H 66 V 102.6 H 62 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 55.4,92 H 62.6 V 96 H 55.4 Z" />
+  </g>
+
+  <g inkscape:label="Condenser" inkscape:groupmode="layer" id="layer_condenser">
+    <defs><linearGradient id="cond_rr" x1="0" y1="98" x2="0" y2="118" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#b0bbed" /><stop offset="1" style="stop-color:#8597e3" /></linearGradient></defs>
+    <path style="fill:url(#cond_rr);stroke:#212121;stroke-width:1.5" d="M 150,98 H 194 V 118 H 150 Z" />
+    <path style="fill:none;stroke:#212121;stroke-width:4.7;stroke-linejoin:round;stroke-linecap:butt" d="M 214,113 H 163 A 5,5 0 0 1 163,103 H 214" />
+    <defs><linearGradient id="cw_rr" x1="0" y1="113" x2="0" y2="103" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#7b88d6" /><stop offset="1" style="stop-color:#7e8dda" /></linearGradient></defs>
+    <path style="fill:none;stroke:url(#cw_rr);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:butt" d="M 214,113 H 163 A 5,5 0 0 1 163,103 H 214" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 214,99.4 c 0.8,1.235 -0.8,2.365 0,3.6 c 0.8,1.235 -0.8,2.365 0,3.6" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.4" d="M 214,109.4 c 0.8,1.235 -0.8,2.365 0,3.6 c 0.8,1.235 -0.8,2.365 0,3.6" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 192,110.4 H 196 V 115.6 H 192 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 192,100.4 H 196 V 105.6 H 192 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 152.4,96 H 159.6 V 100 H 152.4 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 162.4,116 H 169.6 V 120 H 162.4 Z" />
+  </g>
+
+  <g inkscape:label="Boiler walls" inkscape:groupmode="layer" id="layer_boiler_walls">
+    <path style="fill:none;stroke:#212121;stroke-width:1.5" d="M 10,12 H 46 V 122 H 10 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 44,80.4 H 48 V 87.6 H 44 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 44,48.4 H 48 V 55.6 H 44 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 44,24.4 H 48 V 31.6 H 44 Z" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 44,12.4 H 48 V 19.6 H 44 Z" />
+  </g>
+
+  <g inkscape:label="Machines" inkscape:groupmode="layer" id="layer_machines">
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 66,49.4 H 71 V 54.6 H 66 Z"/>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 87.4,37.292 H 92.6 V 43.375 H 87.4 Z"/>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 77.4,58.542 H 82.6 V 64.625 H 77.4 Z"/>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 70,46 L 94,41 L 94,63 L 70,58 Z"/>
+    <text x="82" y="55.307" style="font-size:9px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">HP</text>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 119.4,39.8 H 124.6 V 45.745 H 119.4 Z"/>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 121.4,58.618 H 126.6 V 64.564 H 121.4 Z"/>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 153.4,64.436 H 158.6 V 70.382 H 153.4 Z"/>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 118,45 L 162,37 L 162,67 L 118,59 Z"/>
+    <text x="140" y="55.307" style="font-size:9px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">LP</text>
+    <path style="fill:none;stroke:#212121;stroke-width:1.6" d="M 94,52 H 118" />
+    <path style="fill:none;stroke:#4d4d4d;stroke-width:1.4" d="M 162,52 H 172" />
+    <path style="fill:#4d4d4d;stroke:#212121;stroke-width:1.5" d="M 161.5,50 H 164.1 V 54 H 161.5 Z" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.4;stroke-linecap:round;marker-end:url(#arrowDim)" d="M 166.872,50.974 L 166.94,50.592 L 167.029,50.237 L 167.137,49.916 L 167.261,49.636 L 167.4,49.402 L 167.55,49.218 L 167.71,49.089 L 167.875,49.016 L 168.042,49.002 L 168.208,49.046 L 168.371,49.147 L 168.526,49.304 L 168.671,49.513 L 168.803,49.771 L 168.919,50.072 L 169.018,50.41 L 169.096,50.78 L 169.154,51.173 L 169.188,51.582 L 169.2,52 L 169.188,52.418 L 169.154,52.827 L 169.096,53.22 L 169.018,53.59 L 168.919,53.928 L 168.803,54.229 L 168.671,54.487 L 168.526,54.696 L 168.371,54.853 L 168.208,54.954 L 168.042,54.998 L 167.875,54.984 L 167.71,54.911 L 167.55,54.782 L 167.4,54.598 L 167.261,54.364 L 167.137,54.084 L 167.029,53.763 L 166.94,53.408 L 166.872,53.026" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" d="M 172,46 H 184 V 58 H 172 Z" />
+    <text x="178" y="54.205" style="font-size:6px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">G</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.7" d="M 178,46 L 178,39" />
+    <path style="fill:#212121;stroke:none" d="M 178,37 L 178.95,39.4 L 177.05,39.4 Z" />
+    <text x="171.673" y="34" style="font-size:6.35px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start"><tspan style="font-family:Gulliver Italic">W</tspan></text>
+    <circle cx="175.073" cy="28.25" r="0.42" style="fill:#212121;stroke:none" />
+    <text x="178.152" y="35.3" style="font-size:4.127px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">net</text>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 145,151.4 H 154.5 V 156.6 H 145 Z"/>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 139.5,144.5 H 144.7 V 154 H 139.5 Z"/>
+    <circle cx="145" cy="154" r="5.5" style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" />
+    <text x="145" y="156.205" style="font-size:6px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">P1</text>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 106,151.4 H 115.5 V 156.6 H 106 Z"/>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 100.5,144.5 H 105.7 V 154 H 100.5 Z"/>
+    <circle cx="106" cy="154" r="5.5" style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" />
+    <text x="106" y="156.205" style="font-size:6px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">P2</text>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 61.9,151.4 H 71.4 V 156.6 H 61.9 Z"/>
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5;stroke-linejoin:round" d="M 56.4,144.5 H 61.6 V 154 H 56.4 Z"/>
+    <circle cx="61.9" cy="154" r="5.5" style="fill:#b3b3b3;stroke:#212121;stroke-width:1.5" />
+    <text x="61.9" y="156.205" style="font-size:6px;font-family:Gulliver Bold;fill:#212121;stroke:none;text-anchor:middle">P3</text>
+  </g>
+
+  <g inkscape:label="Flow arrows" inkscape:groupmode="layer" id="layer_flow_arrows">
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 58,52 64,52" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 72,28 66,28" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 92,16 100,16" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 80,72 80,78" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 124,76 124,81" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 156,78 156,84" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 166,122 166,127" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 142.1,141 142.1,135" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 124,121 124,126" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 103.1,141 103.1,135" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 84,125 84,130" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 59,141 59,135" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 204,103 209,103" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 209,113 204,113" />
+    <path style="fill:none;stroke:#2c5aa0;stroke-width:0.5;marker-end:url(#arrowWater)" d="M 28,132 28,121.4" />
+  </g>
+
+  <g inkscape:label="States" inkscape:groupmode="layer" id="layer_states">
+    <circle cx="166" cy="133" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 166.75,133 L 170.4,133" />
+    <circle cx="173" cy="133" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="173" y="134.543" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">1</text>
+    <circle cx="142.1" cy="126" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 142.85,126 L 146.5,126" />
+    <circle cx="149.1" cy="126" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="149.1" y="127.543" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">2</text>
+    <circle cx="124" cy="136" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 123.25,136 L 119.6,136" />
+    <circle cx="117" cy="136" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="117" y="137.543" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">3</text>
+    <circle cx="103.1" cy="126" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 103.85,126 L 107.5,126" />
+    <circle cx="110.1" cy="126" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="110.1" y="127.543" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">4</text>
+    <circle cx="69" cy="99" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 69,99.75 L 69,103.9" />
+    <circle cx="69" cy="106.5" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="69" y="108.043" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">5</text>
+    <circle cx="84" cy="138" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 83.25,138 L 79.6,138" />
+    <circle cx="77" cy="138" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="77" y="139.543" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">6</text>
+    <circle cx="59" cy="125" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 59.75,125 L 63.4,125" />
+    <circle cx="66" cy="125" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="66" y="126.543" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">7</text>
+    <circle cx="51" cy="84" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 51,83.25 L 51,79.1" />
+    <circle cx="51" cy="76.5" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="51" y="78.043" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">8</text>
+    <circle cx="54" cy="52" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 54,51.25 L 54,47.1" />
+    <circle cx="54" cy="44.5" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="54" y="46.044" style="font-size:4.2px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">9</text>
+    <circle cx="90" cy="34" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 90.75,34 L 93.9,34" />
+    <circle cx="96.5" cy="34" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="96.5" y="35.249" style="font-size:3.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">10</text>
+    <circle cx="122" cy="26" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 122.75,26 L 126.4,26" />
+    <circle cx="129" cy="26" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="129" y="27.25" style="font-size:3.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">11</text>
+    <circle cx="124" cy="68" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 124.75,68 L 128.4,68" />
+    <circle cx="131" cy="68" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="131" y="69.249" style="font-size:3.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">12</text>
+    <circle cx="156" cy="68" r="0.75" style="fill:#212121;stroke:none" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.25" d="M 156.75,68 L 160.4,68" />
+    <circle cx="163" cy="68" r="2.6" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <text x="163" y="69.249" style="font-size:3.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">13</text>
+  </g>
+
+  <g inkscape:label="Labels" inkscape:groupmode="layer" id="layer_labels">
+    <text x="28" y="8" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Boiler</text>
+    <text x="28" y="137" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Fuel</text>
+    <text x="49" y="10.5" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Reheater outlet: 600 °C</text>
+    <text x="64" y="23.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">1 <tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">−</tspan> <tspan style="font-family:Gulliver Italic">y</tspan></text>
+    <text x="49" y="59.5" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">15 MPa</text>
+    <text x="49" y="64.5" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">600 °C</text>
+    <text x="86" y="35.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">4 MPa</text>
+    <text x="84" y="76.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start"><tspan style="font-family:Gulliver Italic">y</tspan></text>
+    <text x="120" y="69.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">0.5 MPa</text>
+    <text x="120" y="80.117" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end"><tspan style="font-family:Gulliver Italic">z</tspan></text>
+    <text x="169" y="69.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">10 kPa</text>
+    <text x="152" y="82.617" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">1 <tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">−</tspan> <tspan style="font-family:Gulliver Italic">y</tspan> <tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">−</tspan> <tspan style="font-family:Gulliver Italic">z</tspan></text>
+    <text x="170.5" y="124" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:start">Condenser</text>
+    <text x="145" y="165.5" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Pump 1</text>
+    <text x="106" y="165.5" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Pump 2</text>
+    <text x="61.9" y="165.5" style="font-size:5px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Pump 3</text>
+    <text x="215.5" y="89.5" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Cooling</text>
+    <text x="215.5" y="94.5" style="font-size:4.4px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">water</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5OTMyZGYwZC0xNmM2LTRkMWMtOGU3MS1lMzdhM2Q2Y2MyYzMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPFgAxxr0Z8KA6exlqf7fUsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxMDAxMTkwZC0yOWZmLTQzZGUtYTQ4My0zOWQ5MzczNTMzMTlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo2G5NguFbrcsDe46DIcwrPwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggICFX0ykIGWTEaDuwPOH3w09L+6AaYYnWxnciGKp5qE+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaO/dswIUsDX0AEU0+DwIZdUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICRiT/VNeFKJDgE2/yBekYKggW9lFxCXj3fvt0dn6K8nZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZoLZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk5MzJkZjBkLTE2YzYtNGQxYy04ZTcxLWUzN2EzZDZjYzJjMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjg2YjI4ZjIyLTg4YmEtNDM5Yi05Y2VkLWE1NWRhZjAyMDM2MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAgIVfTKQgZZMRoO7A84ffDT0v7oBphidbGdyIYqnmoT6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggalcESbtLJutmXYtiqMXWtv41gc5GHxXonJjWLLJyDIGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg7BfZwIMqWGpOraK8AnG0TaQ7HKuJTj/NTgpJauv4UAx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQI0d9bD4Vy4IWjW6+Axj0RDP5qBIH+vAi57mM2mmuQbE53uMa7NmwKaPeHL3519mBWr0fzPxm0hTyytV31hTQTE=</c2pa:manifest></metadata></svg>

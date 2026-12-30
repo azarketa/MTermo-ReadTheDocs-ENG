@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- icre_starter: starter motor engaging the flywheel ring gear -->
+<svg
+   width="236mm"
+   height="112mm"
+   viewBox="0 0 236 112"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs id="defs1">
+    <marker id="arrowDim" style="overflow:visible" refX="0" refY="0" orient="auto-start-reverse"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#212121;stroke-width:1;stroke-linecap:round" d="M 3,-3 0,0 3,3"
+            transform="rotate(180,0.125,0)" />
+    </marker>
+    <marker id="arrowWater" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:none;stroke:#2c5aa0;stroke-width:1;stroke-linecap:round" d="M -3,-3 0,0 -3,3" />
+    </marker>
+    <marker id="arrowFill" style="overflow:visible" refX="0" refY="0" orient="auto"
+            markerWidth="1" markerHeight="1" viewBox="0 0 1 1" preserveAspectRatio="xMidYMid">
+      <path style="fill:#212121;stroke:none" d="M 0.6,0 -3.4,-1.5 -3.4,1.5 Z" />
+    </marker>
+  </defs>
+    <g transform="translate(22,8)">
+    <circle cx="168" cy="50" r="34" style="fill:#c8c8c8;stroke:#212121;stroke-width:1.5" />
+    <circle cx="168" cy="50" r="6" style="fill:#9a9a9a;stroke:#212121;stroke-width:0.5" />
+    <circle cx="168" cy="50" r="1.6" style="fill:#212121;stroke:#212121;stroke-width:0.3" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 202,50 L 203.6,50" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 201.814,53.554 L 203.405,53.721" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 201.257,57.069 L 202.822,57.402" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 200.336,60.507 L 201.858,61.001" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 199.061,63.829 L 200.522,64.48" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 197.445,67 L 198.831,67.8" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 195.507,69.985 L 196.801,70.925" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 193.267,72.75 L 194.456,73.821" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 190.75,75.267 L 191.821,76.456" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 187.985,77.507 L 188.925,78.801" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 185,79.445 L 185.8,80.831" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 181.829,81.061 L 182.48,82.522" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 178.507,82.336 L 179.001,83.858" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 175.069,83.257 L 175.402,84.822" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 171.554,83.814 L 171.721,85.405" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 168,84 L 168,85.6" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 164.446,83.814 L 164.279,85.405" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 160.931,83.257 L 160.598,84.822" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 157.493,82.336 L 156.999,83.858" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 154.171,81.061 L 153.52,82.522" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 151,79.445 L 150.2,80.831" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 148.015,77.507 L 147.075,78.801" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 145.25,75.267 L 144.179,76.456" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 142.733,72.75 L 141.544,73.821" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 140.493,69.985 L 139.199,70.925" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 138.555,67 L 137.169,67.8" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 136.939,63.829 L 135.478,64.48" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 135.664,60.507 L 134.142,61.001" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 134.743,57.069 L 133.178,57.402" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 134.186,53.554 L 132.595,53.721" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 134,50 L 132.4,50" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 134.186,46.446 L 132.595,46.279" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 134.743,42.931 L 133.178,42.598" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 135.664,39.493 L 134.142,38.999" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 136.939,36.171 L 135.478,35.52" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 138.555,33 L 137.169,32.2" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 140.493,30.015 L 139.199,29.075" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 142.733,27.25 L 141.544,26.179" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 145.25,24.733 L 144.179,23.544" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 148.015,22.493 L 147.075,21.199" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 151,20.555 L 150.2,19.169" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 154.171,18.939 L 153.52,17.478" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 157.493,17.664 L 156.999,16.142" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 160.931,16.743 L 160.598,15.178" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 164.446,16.186 L 164.279,14.595" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 168,16 L 168,14.4" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 171.554,16.186 L 171.721,14.595" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 175.069,16.743 L 175.402,15.178" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 178.507,17.664 L 179.001,16.142" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 181.829,18.939 L 182.48,17.478" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 185,20.555 L 185.8,19.169" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 187.985,22.493 L 188.925,21.199" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 190.75,24.733 L 191.821,23.544" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 193.267,27.25 L 194.456,26.179" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 195.507,30.015 L 196.801,29.075" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 197.445,33 L 198.831,32.2" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 199.061,36.171 L 200.522,35.52" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 200.336,39.493 L 201.858,38.999" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 201.257,42.931 L 202.822,42.598" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 201.814,46.446 L 203.405,46.279" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 182,32 A 23,23 0 0 1 190,56" />
+    <path style="fill:#212121;stroke:none" d="M 190,56 L 189.41,53.458 L 191.31,53.742 Z" />
+    <path style="fill:#9a9a9a;stroke:#212121;stroke-width:1.5" d="M 52,60 H 104 V 84 H 52 Z" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 60,60 V 84" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 69,60 V 84" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 78,60 V 84" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 87,60 V 84" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 96,60 V 84" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:0.4" d="M 104,70.4 H 136.593 V 73.6 H 104 Z" />
+    <path style="fill:#c8c8c8;stroke:#212121;stroke-width:0.4" d="M 121.593,67.5 H 128.593 V 76.5 H 121.593 Z" />
+    <circle cx="134.593" cy="72" r="5" style="fill:#4d4d4d;stroke:#212121;stroke-width:0.4" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 139.593,72 L 140.993,72" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 138.924,74.5 L 140.136,75.2" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 137.093,76.33 L 137.793,77.543" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 134.593,77 L 134.593,78.4" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 132.093,76.33 L 131.393,77.543" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 130.263,74.5 L 129.051,75.2" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 129.593,72 L 128.193,72" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 130.263,69.5 L 129.051,68.8" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 132.093,67.67 L 131.393,66.457" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 134.593,67 L 134.593,65.6" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 137.093,67.67 L 137.793,66.457" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 138.924,69.5 L 140.136,68.8" />
+    <path style="fill:#c8c8c8;stroke:#212121;stroke-width:1.5" d="M 58,42 H 98 V 58 H 58 Z" />
+    <path style="fill:none;stroke:#e88c7c;stroke-width:0.6" d="M 62,44 V 56" />
+    <path style="fill:none;stroke:#e88c7c;stroke-width:0.6" d="M 66,44 V 56" />
+    <path style="fill:none;stroke:#e88c7c;stroke-width:0.6" d="M 70,44 V 56" />
+    <path style="fill:none;stroke:#e88c7c;stroke-width:0.6" d="M 74,44 V 56" />
+    <path style="fill:none;stroke:#e88c7c;stroke-width:0.6" d="M 78,44 V 56" />
+    <path style="fill:none;stroke:#e88c7c;stroke-width:0.6" d="M 82,44 V 56" />
+    <path style="fill:none;stroke:#e88c7c;stroke-width:0.6" d="M 86,44 V 56" />
+    <path style="fill:none;stroke:#e88c7c;stroke-width:0.6" d="M 90,44 V 56" />
+    <path style="fill:#b3b3b3;stroke:#212121;stroke-width:0.4" d="M 98,48 H 106 V 52 H 98 Z" />
+    <path style="fill:none;stroke:#4d4d4d;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round" d="M 106,50 L 110,57 L 125.093,67.5" />
+    <circle cx="110" cy="57" r="1.3" style="fill:#ffffff;stroke:#212121;stroke-width:0.4" />
+    <path style="fill:#c8c8c8;stroke:#212121;stroke-width:1.5" d="M 14,14 H 36 V 27 H 14 Z" />
+    <text x="19.5" y="22.264" style="font-size:4.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">+</text>
+    <text x="30.5" y="22.264" style="font-size:4.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle"><tspan style="font-family:Cambria, 'Cambria Math', 'DejaVu Serif', serif">−</tspan></text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.8" d="M 19.5,14 V 8 H 92 V 42" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.8" d="M 19.5,8 H 42" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.8" d="M 42,8 L 50,4" />
+    <circle cx="42" cy="8" r="0.8" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <circle cx="51" cy="8" r="0.8" style="fill:#ffffff;stroke:#212121;stroke-width:0.3" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.6" d="M 51.8,8 H 56 V 26 H 66 V 42" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 30.5,27 V 32 M 27.5,32 h 6 M 28.5,33.2 h 4 M 29.5,34.4 h 2" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.5" d="M 60,84 V 89 M 57,89 h 6 M 58,90.2 h 4 M 59,91.4 h 2" />
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 25,37.4 L 25,27" />
+    <circle cx="25" cy="27" r="0.55" style="fill:#212121;stroke:#212121;stroke-width:0.2" />
+    <text x="25" y="41.764" style="font-size:4.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Battery</text>
+    <text x="46" y="1.764" style="font-size:4.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Ignition switch</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 31,50 L 58,50" />
+    <circle cx="58" cy="50" r="0.55" style="fill:#212121;stroke:#212121;stroke-width:0.2" />
+    <text x="30" y="51.764" style="font-size:4.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Solenoid</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 31,74 L 52,74" />
+    <circle cx="52" cy="74" r="0.55" style="fill:#212121;stroke:#212121;stroke-width:0.2" />
+    <text x="30" y="75.764" style="font-size:4.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:end">Electric motor</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 104,34.6 L 111,56" />
+    <circle cx="111" cy="56" r="0.55" style="fill:#212121;stroke:#212121;stroke-width:0.2" />
+    <text x="104" y="33.764" style="font-size:4.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Engagement lever</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 100,93.4 L 130.593,76" />
+    <circle cx="130.593" cy="76" r="0.55" style="fill:#212121;stroke:#212121;stroke-width:0.2" />
+    <text x="100" y="97.764" style="font-size:4.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Pinion and freewheel</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 186,97.4 L 172,84.8" />
+    <circle cx="172" cy="84.8" r="0.55" style="fill:#212121;stroke:#212121;stroke-width:0.2" />
+    <text x="186" y="101.764" style="font-size:4.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Flywheel ring gear</text>
+    <path style="fill:none;stroke:#212121;stroke-width:0.3" d="M 172,8.6 L 168,45" />
+    <circle cx="168" cy="45" r="0.55" style="fill:#212121;stroke:#212121;stroke-width:0.2" />
+    <text x="172" y="7.764" style="font-size:4.8px;font-family:Gulliver;fill:#212121;stroke:none;text-anchor:middle">Crankshaft</text>
+    </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmN2ExODU4Yi1lZWZiLTRkNTgtYTAyNy1jYjE0YWE1OWM0ZmYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCw1bInO3XGZ9q2ZFyhPZmEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxZjU0OThjNS1kNzYzLTRhM2EtYjFhYS0yOTA5NDcwOWYyNzJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo2un96QGdCN2GYTb+HKJyMQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg3oIM7iUtk/Gv0uB6tN6usdCPYgCuvbAcyI/XLIC2K0SkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPVXhZu82WqtLtnf5Iu3DSwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIH+9vLBfkuFAzIROvbDGs0G/MN2X2Wy2YCjqIVl4ocRAZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GThSZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY3YTE4NThiLWVlZmItNGQ1OC1hMDI3LWNiMTRhYTU5YzRmZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjE2ZWE0NjY0LTY5YzMtNDk0NS04ZTMwLWZhNzhmYzEyNzkwOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDeggzuJS2T8a/S4Hq03q6x0I9iAK69sBzIj9csgLYrRKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggx31dqHqouQskJIUDoEYZccPb1TsiTspfGy5eaQazpGeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggySEXCbuyStqgZyirehBp5fZRLGNH0nBUGxWkfCblmTh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAzi1hm4rF4Ewyyi17UWrJXSjczvs22d5OqeYIY6H8HUrjOS2T2U8Gu0ucbR/DrcDH3+Jq+IChS+hb1+Tx2vHdI=</c2pa:manifest></metadata></svg>

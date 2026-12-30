@@ -31,6 +31,14 @@ The working fluid flows continuously through these devices, and the cycle is def
 - **Process $4 \rightarrow 1$ (heat rejection):**  
   In order to close the cycle, heat is rejected at **constant pressure**, returning the working fluid to its initial thermodynamic state.
 
+:::{figure} 2_gas_cycles_figs/brayton_schemes.svg
+:name: fig-brayton-schemes
+:width: 100%
+:align: center
+
+Brayton cycle: (a) as an open, non-cyclic system (fresh air in, exhaust gases out, fuel burnt in the combustion chamber); (b) as a closed cycle, where two heat exchangers supply $q_{\text{in}}$ and reject $q_{\text{out}}$.
+:::
+
 :::{important}
 
 **IDEAL BRAYTON CYCLE**
@@ -56,6 +64,14 @@ $T-s$ diagrams:
   - processes $2 \rightarrow 3$ and $4 \rightarrow 1$ appear as **curved lines** (isobaric).
 
 These representations highlight the fundamental symmetry of the cycle.
+
+:::{figure} 2_gas_cycles_figs/brayton_diagrams.svg
+:name: fig-brayton-diagrams
+:width: 100%
+:align: center
+
+Ideal Brayton cycle (air, $r_p = 4$, $T_1 = 300$ K, $T_3 = 1300$ K): (a) $p-v$ diagram; (b) $T-s$ diagram, isobars in green.
+:::
 
 ---
 
@@ -125,6 +141,22 @@ $$
 
 This expression shows that the thermal efficiency increases with both the pressure ratio and the ratio of specific heats.
 
+:::{figure} 2_gas_cycles_figs/brayton_eta_ts_rp.svg
+:name: fig-brayton-eta-rp
+:width: 90%
+:align: center
+
+(a) Thermal efficiency of the ideal Brayton cycle against the pressure ratio ($\gamma = 1.4$); (b) ideal cycles between the same $T_{\min} = 300$ K and $T_{\max} = 1300$ K for the pressure ratios marked in (a), with the same colours.
+:::
+
+:::{figure} 2_gas_cycles_figs/brayton_tmax_grid.svg
+:name: fig-brayton-tmax-grid
+:width: 100%
+:align: center
+
+Efficiency, net specific work and $T-s$ cycles against the pressure ratio for $T_{\max} = 1000$, $1250$ and $1500$ K ($T_{\min} = 300$ K, cold-air standard); the shaded band marks typical pressure ratios. The net work peaks at an intermediate $r_p$ and grows with $T_{\max}$.
+:::
+
 
 :::{note}
 
@@ -165,6 +197,14 @@ Low isentropic efficiencies in the compressor or turbine further increase this r
 
 By contrast, in steam power plants the back-work ratio is much smaller (typically $1–5 \ \%$), since compressing a liquid requires far less work than compressing a gas.
 As a consequence, for a given net power output, gas turbines must generally be larger than steam turbines.
+
+:::{figure} 2_gas_cycles_figs/back_work.svg
+:name: fig-back-work
+:width: 55%
+:align: center
+
+Back work: part of the turbine work drives the compressor and only the rest leaves as net work, $r_{\text{bw}} = w_{\text{compressor}}/w_{\text{turbine}}$.
+:::
 
 ---
 

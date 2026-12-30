@@ -38,6 +38,14 @@ Keeping these concepts separate prevents mixing “cycle efficiency” effects w
 
 :::
 
+:::{figure} 3_ICRE_figs/icre_losses_pv.svg
+:name: fig-icre-losses-pv
+:width: 70%
+:align: center
+
+Ideal (air-standard Otto) cycle and indicated cycle of a four-stroke SI engine in the $p-v$ plane, with the areas lost to finite combustion time, heat transfer, early exhaust opening and pumping. Schematic: the pressure axis is compressed ($p^{0.4}$) and the pumping loop is exaggerated so that both can be seen; the indicated cycle comes from a single-zone model with Wiebe heat release and wall heat transfer.
+:::
+
 In what follows, the emphasis is placed on the three main thermodynamic-cycle losses, because they are the ones that directly deform the Otto/Diesel ideal cycles into measured engine indicator diagrams.
 
 ---
@@ -63,6 +71,14 @@ Heat losses are not uniform across the cycle:
 - During **exhaust**, the products leave at high temperature, representing another strong channel of energy leaving the engine system.
 
 In a typical comparison between an ideal cycle and a measured indicator cycle, heat-transfer losses appear primarily as a reduction of the pressure level along the expansion path, shrinking the enclosed $p-v$ area (and hence indicated work).
+
+:::{figure} 3_ICRE_figs/icre_losses_heat.svg
+:name: fig-icre-losses-heat
+:width: 70%
+:align: center
+
+Heat-transfer losses (highlighted): the indicated pressure falls below the ideal one along the expansion stroke.
+:::
 
 :::{note}
 
@@ -111,6 +127,14 @@ Representative component temperatures help explain why some parts dominate heat 
 - The **exhaust valve** can reach temperatures on the order of **$700^\circ\text{C}$**, and is exposed to the hottest gases during blowdown and early exhaust.
 - The **piston crown** can reach high temperatures (hundreds of degrees Celsius), with large gradients across the material.
 
+:::{figure} 3_ICRE_figs/icre_wall_temps.svg
+:name: fig-icre-wall-temps
+:width: 70%
+:align: center
+
+Representative maximum temperatures of the metal parts of the cylinder, as limited by the materials: cylinder head about 300 °C, cylinder wall about 200 °C, piston crown centre about 360 °C, piston rings about 225 °C and exhaust valve about 700 °C.
+:::
+
 Because hot combustion products tend to occupy the upper region of the combustion chamber (lower density, buoyancy-driven stratification, and flow patterns), the **cylinder head** often accounts for the largest fraction of heat losses. Typical qualitative breakdowns used in engine heat-loss discussions are:
 
 - cylinder head: **about 50–60%** of wall heat losses,
@@ -122,6 +146,14 @@ Losses are also strongly concentrated in time:
 - a large share occurs during **expansion** (often quoted as **30–50%** of the wall-transfer losses, depending on engine and regime),
 - and during **exhaust**, where hot gases leave without allowing full thermal-to-work conversion.
 
+:::{figure} 3_ICRE_figs/icre_heat_loss_split.svg
+:name: fig-icre-heat-loss-split
+:width: 100%
+:align: center
+
+Representative share of the heat lost, by location (left) and by stroke (right), as ranges; the values vary with engine size, load, speed and cooling strategy.
+:::
+
 These values are not universal constants; they vary with engine size, load, speed, cooling strategy, and combustion phasing. Their purpose is to anchor the physical intuition: **head and exhaust-side regions are thermally critical**.
 
 ---
@@ -132,6 +164,14 @@ These values are not universal constants; they vary with engine size, load, spee
 In the ideal Otto cycle, heat addition is modeled as **instantaneous constant-volume** heat input. Real combustion is never instantaneous. It takes a finite crank-angle interval for the flame to propagate (SI) or for mixing-controlled burning to occur (CI). During that interval, the piston is moving, so the heat-addition process is neither purely isochoric (Otto) nor purely isobaric (Diesel); it is a mixed, finite-time transformation.
 
 In an idealized $p-v$ overlay, finite-time losses appear as a rounding and spreading of the sharp ideal heat-addition line around TDC. The result is typically a reduction in the effective pressure rise at the most favorable crank angles for work extraction.
+
+:::{figure} 3_ICRE_figs/icre_losses_time.svg
+:name: fig-icre-losses-time
+:width: 70%
+:align: center
+
+Finite-time (combustion-duration) losses (highlighted): ignition before TDC and progressive heat release round off the ideal constant-volume heat addition.
+:::
 
 #### Why losses increase with engine speed
 
@@ -189,6 +229,14 @@ where:
 - $\theta_d$ is the **combustion duration** expressed as crank-angle span,
 - $a$ and $n$ are **shape/efficiency parameters** fitted to experimental data for each engine and operating regime.
 
+:::{figure} 3_ICRE_figs/icre_wiebe.svg
+:name: fig-icre-wiebe
+:width: 60%
+:align: center
+
+Wiebe burned-mass fraction $x_b$ against the crank angle ($a = 5$, $n = 3$; $\theta_s = -20^\circ$, $\theta_d = 50^\circ$): combustion starts slowly, accelerates and then tapers off.
+:::
+
 The model reflects a key experimental observation: burning typically starts slowly, accelerates to a peak rate, and then tapers as the remaining unburned mixture decreases.
 
 :::{note}
@@ -218,6 +266,14 @@ If $\theta_s$ is **too early**, combustion may peak before TDC, increasing negat
 
 An intermediate advance tends to maximize both indicated work and efficiency by aligning the steepest part of the burn curve with the crank-angle region where pressure rise is most beneficial.
 
+:::{figure} 3_ICRE_figs/icre_advance_low.svg
+:name: fig-icre-advance-low
+:width: 100%
+:align: center
+
+Effect of the ignition advance at low engine speed ($\theta_d = 30^\circ$): $p-v$ cycles for $\theta_s$ = −25°, −20°, −10° and 0° against the ideal Otto cycle, and net work and efficiency against $\theta_s$ (best advance about −15°). Adiabatic single-zone model (heat transfer neglected to isolate the time losses): air, $\gamma = 1.35$; $r = 9$; $l/a = 3.5$; state 1 at 1 atm and 10 °C; $\lambda = 1$, LHV = 44 000 kJ/kg, $A_s = 15$; Wiebe $a = 5$, $n = 3$.
+:::
+
 ---
 
 (subsec_icre_wiebe_high_speed)=
@@ -230,6 +286,14 @@ At high rotational speed, the same physical combustion time corresponds to a lar
 In that regime, an advance that was optimal at low speed is typically insufficient: combustion would effectively occur “too late” in crank-angle terms. Therefore, a larger advance (more negative $\theta_s$ relative to TDC) is required to maintain the desired phasing.
 
 This dependence is the reason ignition/injection timing maps in engine control units must vary with rpm and load.
+
+:::{figure} 3_ICRE_figs/icre_advance_high.svg
+:name: fig-icre-advance-high
+:width: 100%
+:align: center
+
+Effect of the ignition advance at high engine speed ($\theta_d = 60^\circ$): the best advance moves to about −30°. Same model as in the low-speed case.
+:::
 
 :::{important}
 
@@ -258,6 +322,14 @@ Pumping losses arise from the fact that intake and exhaust are not frictionless,
 - losses in **manifolds**, bends, and throttles,
 - losses across aftertreatment devices (catalyst, particulate filter),
 - mufflers and exhaust plumbing backpressure.
+
+:::{figure} 3_ICRE_figs/icre_losses_pump.svg
+:name: fig-icre-losses-pump
+:width: 70%
+:align: center
+
+Pumping losses (highlighted): the gas-exchange loop, run counterclockwise between the exhaust and intake strokes, subtracts work from the cycle. Schematic: pressure axis compressed and pumping loop exaggerated.
+:::
 
 On a real $p-v$ diagram, intake and exhaust strokes no longer appear as overlapping horizontal lines at a single pressure. Instead, they form a **closed pumping loop** (often an oval-like loop). The area of that loop represents net work that must be supplied to move gases in and out of the cylinder, reducing the net indicated work available from the main cycle.
 
@@ -288,6 +360,14 @@ That restriction produces large pumping losses, especially when:
 - demanded power is low (city driving, light load).
 
 As a result, throttled SI engines can exhibit disproportionately high fuel consumption at low load.
+
+:::{figure} 3_ICRE_figs/icre_reg_si.svg
+:name: fig-icre-reg-si
+:width: 100%
+:align: center
+
+Quantitative regulation of an SI engine, computed with air-standard Otto cycles ($\gamma = 1.4$, $r = 8$, $\lambda = 1$; one cylinder with $V_d$ = 500 cm³; $T_1$ = 10 °C): throttling to $p_1$ = 1, 0.6 and 0.3 atm leaves $w_{\text{net}}$, $q_{\text{net}}$ and $\eta$ per unit mass unchanged, whereas the trapped mass, and so $W_{\text{net}}$ and $Q_{\text{net}}$, fall.
+:::
 
 #### Engineering strategies to reduce SI pumping losses
 
@@ -339,6 +419,14 @@ When comparing typical operating regimes:
 
 These trends explain why traditional throttled SI engines are relatively inefficient in low-load urban operation and why modern SI technologies target pumping-loss reduction.
 
+:::{figure} 3_ICRE_figs/icre_meas_si_pumping.svg
+:name: fig-icre-meas-si-pumping
+:width: 90%
+:align: center
+
+Measured $p-V$ (top) and $p-v$ (bottom) curves of a four-stroke SI engine at idling, mid load and rated power: full cycles (left) and gas-exchange zoom (right; solid, compression and expansion; dashed, exhaust and intake). The lower the load, the deeper the intake depression below atmospheric pressure and the larger the pumping loop.
+:::
+
 ---
 
 (subsec_icre_pumping_CI)=
@@ -354,6 +442,14 @@ In **qualitative control**, the engine admits approximately the same amount of a
 Because intake air is not throttled, Diesel pumping losses associated with intake restriction are typically smaller than in throttled SI engines.
 
 A further benefit is that at low load, high $\lambda$ tends to reduce the effective cutoff behaviour and can improve thermal efficiency trends, consistent with the qualitative discussion of Diesel-cycle efficiency.
+
+:::{figure} 3_ICRE_figs/icre_reg_ci.svg
+:name: fig-icre-reg-ci
+:width: 100%
+:align: center
+
+Qualitative regulation of a CI engine, computed with air-standard Diesel cycles ($\gamma = 1.4$, $r = 18$; one cylinder with $V_d$ = 500 cm³; state 1 at 1 atm and 10 °C): with no throttle the trapped mass does not change, and as $\lambda$ rises from 1.4 to 2 and 3, $w_{\text{net}}$ and $q_{\text{net}}$ fall while the efficiency rises.
+:::
 
 :::{important}
 
@@ -378,6 +474,14 @@ Despite the advantage of avoiding throttle restriction, Diesel engines are not f
 - mufflers and exhaust routing.
 
 Some of these elements exist in SI engines as well, but Diesel aftertreatment and high-flow requirements can make certain contributions larger in specific configurations. Moreover, pumping losses still grow with rpm and mass flow.
+
+:::{figure} 3_ICRE_figs/icre_meas_diesel.svg
+:name: fig-icre-meas-diesel
+:width: 100%
+:align: center
+
+Measured gas-exchange loops of a Diesel engine at three engine speeds $N_1 < N_2 < N_3$ (pumping work shaded): with no throttle, the loop grows with the engine speed because the flow restrictions grow with the gas velocity.
+:::
 
 ---
 

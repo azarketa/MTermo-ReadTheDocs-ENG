@@ -160,6 +160,14 @@ Macroscopic forms of energy depend on the system’s overall motion or position 
 
 The **microscopic** or **internal energy** $U$ reflects the chaotic motions and interactions of molecules — their translation, rotation, vibration, and bonding. Unlike macroscopic energy forms, the microscopic ones do not depend on (are not relative to) an external frame of reference.
 
+:::{figure} 1_fundamentals_figs/micro_energy.svg
+:name: fig-micro-energy
+:width: 100%
+:align: center
+
+Forms of microscopic energy, which together make up the internal energy: molecular translation, molecular rotation, electron translation (orbital motion), molecular vibration, electron spin and nuclear spin.
+:::
+
 As we shall see, changes in $U$ adopt relatively simple forms in systems without chemical reactions or phase change. In such systems, variations in $U$ are primarily **thermal** and correlate directly with temperature. The upshot is that the higher the temperature, the greater the internal energy content.
 
 However, not all internal energy is thermal: chemical, nuclear, and elastic energies may also contribute to the microscopic energy sources.
@@ -242,6 +250,14 @@ $$
 
 Graphically, this represents the **area under the process curve** in a $p–V$ diagram. The form of $p(V)$ determines how this integral is evaluated.
 
+:::{figure} 1_fundamentals_figs/boundary_work.svg
+:name: fig-boundary-work
+:width: 70%
+:align: center
+
+Boundary work in a quasi-static expansion 1–2: the elementary work $\delta W = p\mathrm{d}V$ is the strip of width $\mathrm{d}V$, and the total work $W_{1\to2}$ is the area under the path on the $p–V$ diagram. Below, the piston–cylinder whose piston moves from $x_1$ to $x_2$ under the force $F = pA$ ($\mathrm{d}V = A\mathrm{d}x$).
+:::
+
 ---
 
 (subsec_typical_process_cases)=
@@ -309,6 +325,14 @@ Graphically, this represents the **area under the process curve** in a $p–V$ d
   * Other values of $n$ describe intermediate or limiting cases (e.g., $n = 0$ for isobaric, $n \to \infty$ for isochoric).
   
   Thus, the **polytropic model** unifies all common thermodynamic paths under a single mathematical expression, with the isothermal and adiabatic transformations appearing as **particular hyperbolas** of this general family.
+
+  :::{figure} 1_fundamentals_figs/polytropic_family.svg
+  :name: fig-polytropic-family
+  :width: 60%
+  :align: center
+
+  Polytropic curves $pV^n = \text{constant}$ through one state on the $p–V$ diagram: $n = 0$ (isobaric, horizontal), $n = 1$ (isothermal, equilateral hyperbola), $n = \gamma$ (adiabatic, steeper hyperbola) and $n \to \infty$ (isochoric, vertical).
+  :::
 
 These cases show that the work done depends on **how** the system moves between states — that is, on the **path** — rather than on the states themselves.
 
@@ -407,6 +431,14 @@ In this convention, **positive $Q$** denotes *heating* (energy received by the s
 | **Work (on system)**   | Compression or mechanical input | From surroundings → system |      $W < 0$      |
 | **Heat (to system)**   | Heating                         | From surroundings → system |      $Q > 0$      |
 | **Heat (from system)** | Cooling                         | From system → surroundings |      $Q < 0$      |
+:::
+
+:::{figure} 1_fundamentals_figs/cm_cv_systems.svg
+:name: fig-cm-cv-systems
+:width: 85%
+:align: center
+
+Energy interactions across the boundary of a closed system (control mass: heat and work in and out, no mass) and of an open system (control volume: steady mass flow in and out, heat and work). With the convention above, $Q_{\text{in}}$ and $W_{\text{out}}$ are positive, and $Q_{\text{out}}$ and $W_{\text{in}}$ negative.
 :::
 
 :::{note}

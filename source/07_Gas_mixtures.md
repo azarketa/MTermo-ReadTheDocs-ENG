@@ -15,6 +15,14 @@ Consider a gas mixture composed of $k$ different substances (e.g., oxygen and ca
 (eq_total_moles_mass)=
 $$N_{\text{total}}{}={} \sum_{i=1}^{k} N_i \qquad\text{and}\qquad m_{\text{total}}{}={} \sum_{i=1}^{k} m_i$$
 
+:::{figure} 1_fundamentals_figs/gas_mixture.svg
+:name: fig-gas-mixture
+:width: 45%
+:align: center
+
+A gas mixture of $k = 3$ components (CO$_2$, CO and O$_2$) in a rigid tank. Each molecule belongs to one component; the totals of moles and mass are the sums over the components.
+:::
+
 Each component of the mixture is characterized by two fractions:
 
 * The **mass fraction** $x_i$, which represents the proportion of the total mass belonging to component $i$.

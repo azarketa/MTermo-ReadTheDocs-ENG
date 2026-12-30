@@ -12,6 +12,30 @@ In the same way, the $p-v$-T relation defines a surface: each point on this surf
 A **quasi-static process**—a slow, reversible evolution between equilibrium states—traces a continuous **curve** along this surface.
 The shape of this surface, and its projections on coordinate planes, provides insight into phase behavior.
 
+:::{figure} 1_fundamentals_figs/pvT_surface.svg
+:name: fig-pvt-surface
+:width: 85%
+:align: center
+
+$p-v-T$ surface of carbon dioxide, a substance that contracts on freezing. The fluid phases, the saturation lines, the critical and triple points and the melting line are computed with CoolProp; the sublimation line follows Span and Wagner (1996), and the solid is taken with a constant specific volume (its face is schematic). The axes are warped (not to scale) so that every region can be seen. Single-phase regions are curved patches of the surface, whereas two-phase regions are made of lines of constant pressure and temperature; the three of them meet along the triple line. The block is cut at a maximum pressure (flat top).
+:::
+
+:::{figure} 1_fundamentals_figs/pvT_projections.svg
+:name: fig-pvt-projections
+:width: 100%
+:align: center
+
+The $p-v-T$ surface of carbon dioxide and its three projections: the $p-T$ plane (left), on which every two-phase region collapses into a line and the triple line into a point; the $p-v$ plane (right); and the $T-v$ plane (below). S: solid, L: liquid, V: vapor, G: gas; L+V and S+V: two-phase regions (the narrow band next to S is the solid–liquid region); $T_c$: critical isotherm. Dashed: the critical point and the ends of the triple line carried onto each plane.
+:::
+
+:::{figure} 1_fundamentals_figs/pvT_surface_water.svg
+:name: fig-pvt-surface-water
+:width: 85%
+:align: center
+
+$p-v-T$ surface of water, a substance that expands on freezing, drawn as the same block as the one of carbon dioxide. The fluid phases, the saturation lines, the critical and triple points and the melting line of ice (ice Ih) are computed with CoolProp (IAPWS-95); the sublimation line follows IAPWS (2011), and the ice is taken with the specific volume of ice at the triple point, slightly compressed with pressure. The axes are warped (not to scale). Ice is less dense than liquid water, so the solid lies at larger specific volumes than the liquid, and the melting pressure falls as the temperature rises: the solid–liquid region slopes away from the viewer and is seen almost edge-on.
+:::
+
 ---
 
 (subsec_tv_projection)=
@@ -19,6 +43,14 @@ The shape of this surface, and its projections on coordinate planes, provides in
 
 Let us examine a simple and familiar system: a **piston–cylinder** filled with liquid water at atmospheric pressure ($p \approx 101 \ \text{kPa}$) and at an initial temperature of $20 \ ^{\circ}\text{C}$.
 The system is slowly heated by a thermal source such as a small burner.
+
+:::{figure} 1_fundamentals_figs/tv_heating_states.svg
+:name: fig-tv-heating-states
+:width: 100%
+:align: center
+
+Water heated at constant pressure ($p$ = 1 atm) in a piston–cylinder, from compressed liquid (state 1) to superheated vapor (state 5). The liquid is drawn as a continuous mass and the vapor as individual molecules; the piston rises as the specific volume grows. Volumes are not to scale.
+:::
 
 1. **Heating the liquid:**
 
@@ -45,6 +77,14 @@ The system is slowly heated by a thermal source such as a small burner.
    If heating continues beyond the saturated vapor state, the temperature rises above the saturation temperature.
    The vapor expands, the piston ascends further, and the gas approximately follows {ref}`the ideal-gas law <eq_ideal_gas_specific_form>`. The fluid in this region is the **superheated vapor**.
 
+   :::{figure} 1_fundamentals_figs/tv_heating_process.svg
+   :name: fig-tv-heating-process
+   :width: 80%
+   :align: center
+
+   The heating process of the figure above on the $T-v$ diagram, computed with CoolProp (logarithmic $v$ axis): the compressed liquid barely changes its volume (1–2), the phase change runs at constant $T_{\text{sat}}$ = 100 °C (2–4), and the superheated vapor expands markedly as it is heated (4–5).
+   :::
+
 :::{important}
 
 **KEY OBSERVATIONS IN THE $T-v$ DIAGRAM**
@@ -63,6 +103,14 @@ Repeating the experiment at different pressures reveals that:
 
 * At **higher pressures**, the **phase change** occurs at **higher temperatures**.
 * The difference in specific volume between the liquid and vapor phases **decreases** as pressure increases.
+
+:::{figure} 1_fundamentals_figs/tv_pressures_process.svg
+:name: fig-tv-pressures
+:width: 85%
+:align: center
+
+The heating experiment at 1 atm repeated at several pressures (water, CoolProp; logarithmic $v$ axis). The circles mark the start (saturated liquid) and end (saturated vapor) of each phase change; joining them (dashed) yields the saturated liquid and saturated vapor lines, which meet at the critical point. The critical isobar (22.06 MPa) only has an inflection there, and at 25 MPa there is no phase change at all.
+:::
 
 This leads to two major conclusions:
 
@@ -107,6 +155,14 @@ The $T-v$ diagram can then be divided into distinct regions:
 * **To the right:** the **superheated vapor** region.
 * **Above the bell:** the **supercritical region**.
 
+:::{figure} 1_fundamentals_figs/tv_simplified.svg
+:name: fig-tv-simplified
+:width: 85%
+:align: center
+
+Simplified $T-v$ projection of water (CoolProp; logarithmic $v$ axis): the saturation line, made of the saturated liquid and saturated vapor lines joined at the critical point, separates the compressed liquid, saturated liquid–vapor mixture, superheated vapor and supercritical regions. Dashed: two isobars, $p_2 > p_1$.
+:::
+
 This simplified $T-v$ diagram is a cornerstone of thermodynamic visualization — a compact map showing how matter transitions between its main phases.
 
 ---
@@ -124,6 +180,14 @@ The resulting **$p-v$ diagram** shows similar features to the $T-v$ projection:
 * Both transformations trace a **horizontal phase-change line** on the $p-v$ diagram.
 
 The bell-shaped envelope again separates the single-phase regions from the two-phase mixture.
+
+:::{figure} 1_fundamentals_figs/pv_simplified.svg
+:name: fig-pv-simplified
+:width: 85%
+:align: center
+
+Simplified $p-v$ projection of water (CoolProp; logarithmic axes, same $v$ axis as the $T-v$ charts): the saturation line and the critical point separate the compressed liquid, saturated liquid–vapor mixture and superheated vapor regions. Dashed: two isotherms, $T_2 > T_1$, each with its horizontal phase-change line at $p_{\text{sat}}(T)$.
+:::
 
 :::{note}
 
@@ -144,6 +208,14 @@ When extended to include the solid phase, the $p-v$ diagram displays additional 
 * **Substances that contract on freezing** (most materials) show a vertical solid–liquid transition line, since $v$ decreases sharply upon solidification.
 * **Substances that expand on freezing** (like water) exhibit a slanted line: the solid phase has slightly greater specific volume than the liquid.
 
+:::{figure} 1_fundamentals_figs/pv_solid.svg
+:name: fig-pv-solid
+:width: 100%
+:align: center
+
+The $p-v$ projection extended to the solid phase, from real data: (a) carbon dioxide, which contracts on freezing, and (b) water, which expands. Fluid phases, saturation, critical and triple points and melting lines from CoolProp; sublimation lines from Span and Wagner (1996) and IAPWS (2011); the solid with a nearly constant specific volume. The axes are logarithmic and warped (not to scale) so that every region can be seen. For water the projection folds: the ice lies to the right of the liquid on the melting line, within the range of volumes of the liquid, so the solid, solid–liquid and liquid regions overlap in the same band (shown by the crossed hatching). Lines I and II: isobars above and below the triple-point pressure that take the solid to the vapor by melting and evaporation (I) or by sublimation (II).
+:::
+
 At still lower pressures, other transitions appear:
 
 * The **triple point**, where solid, liquid, and vapor coexist in equilibrium.
@@ -155,6 +227,14 @@ At still lower pressures, other transitions appear:
   $$
 
 * The **sublimation process**, a direct transition from solid to vapor (or vice versa) at pressures below $p_{\text{tr}}$.
+
+:::{figure} 1_fundamentals_figs/triple_sublimation.svg
+:name: fig-triple-sublimation
+:width: 60%
+:align: center
+
+Left: solid, liquid and vapor in equilibrium on the triple line. Right: solid and vapor in equilibrium below the triple-point pressure, where heating sublimates the solid.
+:::
 
 ---
 
@@ -174,6 +254,14 @@ The slope of the **fusion line** reveals whether a substance **expands** or **co
 
 * Positive slope: volume decreases upon solidification (most substances).
 * Negative slope: volume increases (water).
+
+:::{figure} 1_fundamentals_figs/pt_diagram.svg
+:name: fig-pt-diagram
+:width: 100%
+:align: center
+
+Phase diagram ($p-T$ projection) from real data: (a) carbon dioxide, whose melting line has a positive slope, and (b) water, whose melting line has a negative slope. Saturation, melting lines and the triple and critical points from CoolProp; sublimation lines from Span and Wagner (1996) and IAPWS (2011). The axes are warped (not to scale; logarithmic pressure). Dashed: process lines I, I′ (isobaric and isothermal sublimation), II, II′ (isobaric and isothermal melting) and III, III′ (isobaric and isothermal evaporation); for water, II′ melts the ice by compressing it.
+:::
 
 :::{note}
 
@@ -199,6 +287,14 @@ The slope of the **fusion line** reveals whether a substance **expands** or **co
 Evaporation plays a central role in many engineering systems — from **boilers** and **heat exchangers** to **thermal power plants**.
 During evaporation, the liquid–vapor mixture is often modeled as **homogeneous**, which greatly simplifies analysis.
 
+:::{figure} 1_fundamentals_figs/quality_mixture.svg
+:name: fig-quality-mixture
+:width: 60%
+:align: center
+
+Left: a saturated mixture, with saturated liquid ($v_f$) below saturated vapor ($v_g$). Right: the equivalent homogeneous mixture used to model it, with the average specific volume $v_{\text{avg}}$.
+:::
+
 The degree of vaporization is quantified by the **vapor quality**, $x$, defined as:
 
 (eq_quality_definition)=
@@ -208,6 +304,14 @@ $$
 
 This intensive parameter ranges from $x=0$ (saturated liquid) to $x=1$ (saturated vapor).
 In the two-phase region, all other properties can be expressed as mass-weighted averages of their saturated-liquid and saturated-vapor values.
+
+:::{figure} 1_fundamentals_figs/quality_tv.svg
+:name: fig-quality-tv
+:width: 75%
+:align: center
+
+The quality as a ratio of lengths on the $T-v$ diagram (water at 15 MPa, CoolProp; linear $v$ axis, so that lengths are proportional to volumes): $x = AB/AC = (v_{\text{avg}} - v_f)/v_{fg}$, here for $x = 0.4$.
+:::
 
 ::::{important}
 

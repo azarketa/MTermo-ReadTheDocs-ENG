@@ -26,6 +26,14 @@ When an **egg falls and breaks** upon impact, its potential energy converts into
 All of these transformations comply with the energy balance — yet no spontaneous mechanism exists to reassemble the egg, lift it back up, and restore its initial state.
 Nature respects energy conservation but not *reversibility*.
 
+:::{figure} 1_fundamentals_figs/arrow_of_time.svg
+:name: fig-arrow-of-time
+:width: 80%
+:align: center
+
+Two everyday one-way processes: a hot cup of coffee cools down giving heat to the room, and an egg falls and breaks. Both conserve energy, yet neither runs backwards spontaneously: the thermodynamic arrow of time.
+:::
+
 :::{important}
 
 **DIRECTIONALITY OF NATURAL PROCESSES**
@@ -91,12 +99,28 @@ These are the **thermal reservoirs**, which serve as reference bodies capable of
 In real and experimental systems, the ability to treat the surroundings as having a **constant temperature** simplifies the energy analysis and isolates the essential behavior of the engine itself.
 A reservoir therefore represents an **ideal thermal source or sink**, not because it is a physical reality, but because it provides the theoretical framework for discussing heat exchanges under well-defined temperature boundaries.
 
+:::{figure} 1_fundamentals_figs/source_sink.svg
+:name: fig-source-sink
+:width: 35%
+:align: center
+
+A thermal energy source gives heat and a thermal energy sink takes it, both without any measurable change in their temperature.
+:::
+
 :::{note}
 
 **PHYSICAL INTUITION BEHIND RESERVOIRS**
 
 Thermal reservoirs can be imagined as **very large bodies** (for example, the atmosphere, the ocean, or a large river) whose temperature remains essentially constant while exchanging moderate amounts of heat.
 Their purpose in theory is to **anchor temperature levels** — to define “hot” and “cold” boundaries — without being affected by the heat exchanged.
+:::
+
+:::{figure} 1_fundamentals_figs/heat_reservoirs.svg
+:name: fig-heat-reservoirs
+:width: 45%
+:align: center
+
+Natural bodies usually treated as heat reservoirs: the atmosphere, rivers, lakes and the ocean, all much larger than the systems that exchange heat with them.
 :::
 
 ---

@@ -75,6 +75,14 @@ where $\dot{m} = \rho{}A{}c$ and $v = 1/\rho$ is the specific volume.
 
 Thus, each mass flow crossing the boundary carries an **associated rate of mechanical work** equal to $pv$.
 
+:::{figure} 1_fundamentals_figs/flow_work.svg
+:name: fig-flow-work
+:width: 85%
+:align: center
+
+Flow work: an imaginary piston of face area $A$ pushes the fluid element (volume $V$, pressure $p$, mass $m$, length $L$) into the control volume (CV) with the force $F = pA$, doing the work $FL = pAL = pV$; at the outlet, the fluid leaving pushes another imaginary piston out.
+:::
+
 :::{important}
 
 **PHYSICAL MEANING OF FLOW WORK**
