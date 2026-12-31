@@ -71,11 +71,11 @@ The **irreversibility** of the process arises from the **finite temperature diff
 Even though reversible processes are idealizations, distinguishing them from irreversible ones is essential for two main reasons:
 
 1. **Analytical simplicity:**
-   Reversible processes evolve **quasi-statically**, passing through a continuous series of equilibrium states.
+   reversible processes evolve **quasi-statically**, passing through a continuous series of equilibrium states.
    This makes them **mathematically tractable** and allows us to apply the thermodynamic relations exactly at every step.
 
 2. **Theoretical benchmarks:**
-   Reversible processes serve as **reference limits** for real systems:
+   reversible processes serve as **reference limits** for real systems:
 
    * For **heat engines**, they yield the **maximum possible efficiency**.
    * For **refrigeration cycles and heat pumps**, they require the **minimum possible work input**.

@@ -153,6 +153,7 @@ Macroscopic forms of energy depend on the system’s overall motion or position 
   $$
   E_f = p V,
   $$
+
   where $p$ is pressure and $V$ is the volume of the moving fluid element.
 
 (subsubsec_microscopic_energy)=

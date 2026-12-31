@@ -10,24 +10,24 @@ Applying the **First Law of Thermodynamics**, we analyze the energy balance for 
 The energy variations for each process can be written as follows:
 
 * **Pump ($q=0$):**
-    The pump increases the pressure of the liquid.
+    the pump increases the pressure of the liquid.
 
     $$w_{\text{pump,in}} = h_2 - h_1 \ ,$$
 
     where $w$ represents work and $h$ represents enthalpy.
 
 * **Evaporator ($w=0$):**
-    Heat is added to the fluid at constant pressure.
+    heat is added to the fluid at constant pressure.
 
     $$q_{\text{in}} = h_3 - h_2$$
 
 * **Turbine ($q=0$):**
-    The fluid expands, producing work.
+    the fluid expands, producing work.
 
     $$w_{\text{turb,out}} = h_3 - h_4$$
 
 * **Condenser ($w=0$):**
-    Heat is rejected from the fluid to the surroundings.
+    heat is rejected from the fluid to the surroundings.
 
     $$q_{\text{out}} = h_4 - h_1$$
 
@@ -45,8 +45,8 @@ The **Real Rankine Cycle** differs from the ideal model due to **irreversibiliti
 1. Fluid friction (pressure drops):
 
     Friction causes the pressure of the fluid to drop as it moves through the evaporator, the condenser, and the piping connecting these components (known as **head loss**).
-    * **The Consequence:** The steam leaves the evaporator at a pressure slightly lower than the design pressure. It then enters the turbine at an even lower pressure due to friction in the connecting pipes.
-    * **The Compensation:** While pressure drops in the condenser are usually small, the overall system losses mean the water must be pumped to a **relatively higher pressure** than required in the ideal case. This necessitates larger pumps and greater work input ($w_{\text{pump,in}}$).
+    * **The Consequence:** the steam leaves the evaporator at a pressure slightly lower than the design pressure. It then enters the turbine at an even lower pressure due to friction in the connecting pipes.
+    * **The Compensation:** while pressure drops in the condenser are usually small, the overall system losses mean the water must be pumped to a **relatively higher pressure** than required in the ideal case. This necessitates larger pumps and greater work input ($w_{\text{pump,in}}$).
 
     :::{figure} 4_steam_cycles_figs/steam_rankine_losses.svg
     :name: fig-steam-rankine-losses
@@ -60,17 +60,17 @@ The **Real Rankine Cycle** differs from the ideal model due to **irreversibiliti
 
     As the steam travels through components and piping, heat is inevitably transferred to the cooler surroundings.
 
-    * **The Consequence:** To maintain the same level of net work output, more heat must be transferred to the steam in the evaporator to compensate for these losses.
-    * **The Result:** Since $q_{\text{in}}$ increases to produce the same work, the thermal efficiency of the cycle decreases.
+    * **The Consequence:** to maintain the same level of net work output, more heat must be transferred to the steam in the evaporator to compensate for these losses.
+    * **The Result:** since $q_{\text{in}}$ increases to produce the same work, the thermal efficiency of the cycle decreases.
 
 3. Other real-world constraints:
 
     Several other factors cause the real cycle to deviate from the ideal:
 
-    * **Subcooling:** In almost all condensers, the liquid is subcooled (cooled below saturation temperature) to prevent **cavitation**—the rapid formation and collapse of vapor bubbles in the pump's low-pressure suction line, which can cause structural damage.
-    * **Mechanical Losses:** Bearings and seals are subject to friction.
-    * **Leakage:** Steam may leak out of the cycle, and air may leak into the condenser (breaking the vacuum).
-    * **Auxiliary Power:** The energy consumed by support devices, such as fans that provide air to the combustion bank, represents a loss that should be computed in the final efficiency balance.
+    * **Subcooling:** in almost all condensers, the liquid is subcooled (cooled below saturation temperature) to prevent **cavitation**—the rapid formation and collapse of vapor bubbles in the pump's low-pressure suction line, which can cause structural damage.
+    * **Mechanical Losses:** bearings and seals are subject to friction.
+    * **Leakage:** steam may leak out of the cycle, and air may leak into the condenser (breaking the vacuum).
+    * **Auxiliary Power:** the energy consumed by support devices, such as fans that provide air to the combustion bank, represents a loss that should be computed in the final efficiency balance.
 
 :::{important}
 **PUMP AND TURBINE EFFICIENCIES**
@@ -101,12 +101,12 @@ In practice, there are three main ways to achieve this:
 
     This method focuses on the "heat rejection" side of the equation.
    
-    * **The Mechanism:** Inside the condenser, steam exists as a two-phase mixture. Its temperature is locked to its pressure (saturation state). Therefore, lowering the operating pressure automatically lowers the temperature at which heat is rejected.
-    * **The Effect:** This increases the **net work** (represented by the area enclosed in the $T-s$ diagram). Although the heat input requirements increase slightly, the overall efficiency rises.
+    * **The Mechanism:** inside the condenser, steam exists as a two-phase mixture. Its temperature is locked to its pressure (saturation state). Therefore, lowering the operating pressure automatically lowers the temperature at which heat is rejected.
+    * **The Effect:** this increases the **net work** (represented by the area enclosed in the $T-s$ diagram). Although the heat input requirements increase slightly, the overall efficiency rises.
     * **Practical Constraints:**
-        * **Vacuum Limits:** Condensers usually operate below atmospheric pressure. The lower limit is dictated by the temperature of the cooling medium (river, lake, or ambient air).
-        * **Air Infiltration:** Extremely low pressures increase the risk of air leaking into the condenser.
-        * **Moisture Content:** Lowering pressure shifts the expansion line to the left. This increases the moisture (droplets) at the turbine exit (state $4'$).
+        * **Vacuum Limits:** condensers usually operate below atmospheric pressure. The lower limit is dictated by the temperature of the cooling medium (river, lake, or ambient air).
+        * **Air Infiltration:** extremely low pressures increase the risk of air leaking into the condenser.
+        * **Moisture Content:** lowering pressure shifts the expansion line to the left. This increases the moisture (droplets) at the turbine exit (state $4'$).
 
 :::{note}
 **THE EROSION PROBLEM**
@@ -118,19 +118,19 @@ The presence of significant moisture at the turbine exhaust is damaging. Water d
 
     This method focuses on the "heat addition" side.
 
-    * **The Mechanism:** We continue to heat the steam after it has vaporized, raising its temperature well above the saturation point.
-    * **The Effect:** This raises the average temperature of heat addition without changing the system pressure. Both net work and heat input increase, but the efficiency improves.
-    * **Additional Benefit:** Superheating moves the expansion line to the right, significantly **decreasing the moisture content** at the turbine exit, which protects the blades.
-    * **Practical Constraints:** We are limited by metallurgy. The maximum temperature current turbine materials can withstand is approximately **$620 \ ^\circ\text{C}$**. Exceeding this requires advanced ceramics or new alloy innovations.
+    * **The Mechanism:** we continue to heat the steam after it has vaporized, raising its temperature well above the saturation point.
+    * **The Effect:** this raises the average temperature of heat addition without changing the system pressure. Both net work and heat input increase, but the efficiency improves.
+    * **Additional Benefit:** superheating moves the expansion line to the right, significantly **decreasing the moisture content** at the turbine exit, which protects the blades.
+    * **Practical Constraints:** we are limited by metallurgy. The maximum temperature current turbine materials can withstand is approximately **$620 \ ^\circ\text{C}$**. Exceeding this requires advanced ceramics or new alloy innovations.
 
 3. Increasing the evaporator pressure:
 
     This method also targets the "heat addition" side.
 
-    * **The Mechanism:** Increasing pressure raises the boiling temperature of water.
-    * **The Effect:** This automatically raises the average temperature of heat addition, boosting thermal efficiency.
-    * **The Side Effect:** As seen in $T\!-\!s$ diagrams, higher pressure shifts the cycle to the left. This **increases the moisture content** at the turbine exit.
-    * **The Solution:** Because of this moisture issue, high-pressure cycles almost always require **reheating** the steam (extracting it, heating it again, and re-expanding it) to keep the turbine blades safe.
+    * **The Mechanism:** increasing pressure raises the boiling temperature of water.
+    * **The Effect:** this automatically raises the average temperature of heat addition, boosting thermal efficiency.
+    * **The Side Effect:** as seen in $T\!-\!s$ diagrams, higher pressure shifts the cycle to the left. This **increases the moisture content** at the turbine exit.
+    * **The Solution:** because of this moisture issue, high-pressure cycles almost always require **reheating** the steam (extracting it, heating it again, and re-expanding it) to keep the turbine blades safe.
 
 :::{figure} 4_steam_cycles_figs/steam_rankine_improve.svg
 :name: fig-steam-rankine-improve
@@ -165,10 +165,10 @@ Subcritical (10 MPa, 500 °C) vs supercritical (25 MPa, 600 °C) Rankine cycle w
 (subsec_rankine_closure)=
 ### Conceptual closure
 
-* **Ideal vs. Real:** The Ideal Rankine cycle is calculated using simple enthalpy differences assuming isentropic components. The Real cycle must account for **friction** (pressure drops) and **heat losses**, utilizing isentropic efficiencies to quantify component performance.
-* **The Goal:** All modifications aim to increase thermal efficiency to save fuel resources.
-* **The Levers:** Efficiency is improved by widening the temperature gap:
+* **Ideal vs. Real:** the Ideal Rankine cycle is calculated using simple enthalpy differences assuming isentropic components. The Real cycle must account for **friction** (pressure drops) and **heat losses**, utilizing isentropic efficiencies to quantify component performance.
+* **The Goal:** all modifications aim to increase thermal efficiency to save fuel resources.
+* **The Levers:** efficiency is improved by widening the temperature gap:
     1.  **Lowering condenser pressure** (limited by blade erosion from moisture).
     2.  **Superheating steam** (limited by material melting points, approx $620 \ ^\circ\text{C}$).
     3.  **Increasing boiler pressure** (limited by moisture, often requiring reheat).
-* **State of the Art:** Supercritical cycles operate at very high pressures ($>22 \ \text{MPa}$) to maximize the average temperature of heat addition, achieving superior efficiency.
+* **State of the Art:** supercritical cycles operate at very high pressures ($>22 \ \text{MPa}$) to maximize the average temperature of heat addition, achieving superior efficiency.

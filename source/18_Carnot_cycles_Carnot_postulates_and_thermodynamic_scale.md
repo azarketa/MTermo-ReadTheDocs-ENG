@@ -13,20 +13,20 @@ This ideal model allows the introduction of **Carnot’s postulates** and the **
 A **Carnot cycle** is the **idealized reversible cycle** of a heat engine. It consists of four reversible processes — **two isothermal** and **two adiabatic** — executed in such a way that the working substance (for example, an ideal gas) passes through a sequence of **equilibrium states**.
 
 1. **Isothermal expansion (1–2):**
-   The system is in contact with a **hot reservoir** at temperature $T_H$.
+   the system is in contact with a **hot reservoir** at temperature $T_H$.
    It expands slowly while absorbing a heat $Q_H$, keeping its temperature constant.
    Any infinitesimal cooling due to expansion is compensated by an equivalent heat inflow, ensuring reversibility.
 
 2. **Adiabatic expansion (2–3):**
-   The system is isolated from the reservoir and continues expanding **without heat exchange**.
+   the system is isolated from the reservoir and continues expanding **without heat exchange**.
    Its temperature decreases from $T_H$ to $T_L$ as it performs work on the surroundings.
 
 3. **Isothermal compression (3–4):**
-   The system is placed in contact with a **cold reservoir** at temperature $T_L$ and is slowly compressed.
+   the system is placed in contact with a **cold reservoir** at temperature $T_L$ and is slowly compressed.
    It rejects a heat $Q_L$ while remaining at constant temperature.
 
 4. **Adiabatic compression (4–1):**
-   The system is again isolated, and compression continues **adiabatically** until the temperature rises back to $T_H$, returning to the initial state.
+   the system is again isolated, and compression continues **adiabatically** until the temperature rises back to $T_H$, returning to the initial state.
 
 :::{figure} 1_fundamentals_figs/carnot_pistons.svg
 :name: fig-carnot-pistons

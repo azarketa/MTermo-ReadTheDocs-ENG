@@ -50,7 +50,7 @@ This first block builds the conceptual and mathematical tools required to analyz
 :::{admonition} Note: a summary of the Fundamentals outline
 :class: note, dropdown
 
-**Central idea:** The fundamentals establish a language — systems, states, energy forms, entropy, and exergy — that enables any real process or device to be expressed as a structured balance of *quantities* and *inefficiencies*.
+**Central idea:** the fundamentals establish a language — systems, states, energy forms, entropy, and exergy — that enables any real process or device to be expressed as a structured balance of *quantities* and *inefficiencies*.
 This foundation supports every subsequent cycle analysis.
 :::
 
@@ -92,7 +92,7 @@ It explores both *idealized* cycles (as baselines) and *realistic* configuration
 :::{admonition} Note: a summary of the gas cycles outline
 :class: note, dropdown
 
-**Central idea:** Gas cycles translate thermodynamic principles into continuous-flow processes where energy is converted mainly by compression and expansion.
+**Central idea:** gas cycles translate thermodynamic principles into continuous-flow processes where energy is converted mainly by compression and expansion.
 The *Brayton framework* provides the conceptual link between stationary and mobile (propulsive) systems.
 :::
 
@@ -174,7 +174,7 @@ It establishes the link between heat addition, expansion, condensation, and rege
 :::{admonition} Note: a summary of the steam cycles outline
 :class: note, dropdown
 
-**Central idea:** Steam and vapor cycles illustrate thermodynamics in its most practical form — turning heat into mechanical power within real technological and environmental constraints.
+**Central idea:** steam and vapor cycles illustrate thermodynamics in its most practical form — turning heat into mechanical power within real technological and environmental constraints.
 Through condensation, regeneration, and combination with gas cycles, they demonstrate how every joule of energy is progressively degraded but still *governed* by the same universal laws.
 :::
 

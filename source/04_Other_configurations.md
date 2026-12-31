@@ -15,10 +15,10 @@ However, many industries require massive inputs of heat energy, known as **proce
 * **Requirements:** steam typically between $5$ and $7\ \text{atm}$ and temperatures of $150\text{--}200 \ ^\circ\text{C}$.
 
 **The thermodynamic problem:**
-Traditionally, these industries burn fuel (coal, gas, oil) just to generate this low-temperature steam. This is highly inefficient because fuel combustion generates very high temperatures (high-quality energy), which is then immediately degraded to produce low-temperature steam (low-quality energy). Using high-quality potential to perform a low-quality task is a waste of exergy.
+traditionally, these industries burn fuel (coal, gas, oil) just to generate this low-temperature steam. This is highly inefficient because fuel combustion generates very high temperatures (high-quality energy), which is then immediately degraded to produce low-temperature steam (low-quality energy). Using high-quality potential to perform a low-quality task is a waste of exergy.
 
 **The solution:**
-Since these industries need both **electricity** and **process heat**, it makes sense to produce the electricity first and use the "waste" heat from that process to supply the factory floor.
+since these industries need both **electricity** and **process heat**, it makes sense to produce the electricity first and use the "waste" heat from that process to supply the factory floor.
 
 **Definition:**
 **Cogeneration** is the production of more than one form of useful energy (usually process heat + electricity) from a single energy source.
@@ -43,7 +43,7 @@ The relentless pursuit of higher thermal efficiency led engineers to combine dif
 * **Steam cycle (Rankine):** limited by metallurgical constraints to roughly $620\ ^\circ\text{C}$.
 
 **How it works:**
-Instead of wasting the hot exhaust from the gas turbine, it is routed into a heat exchanger that acts as the **boiler** (evaporator) for a steam cycle located "beneath" it.
+instead of wasting the hot exhaust from the gas turbine, it is routed into a heat exchanger that acts as the **boiler** (evaporator) for a steam cycle located "beneath" it.
 1.  **Top:** gas turbine produces work and hot exhaust.
 2.  **Bottom:** steam cycle uses that exhaust to boil water and produce more work.
 
@@ -56,7 +56,7 @@ Combined gas–steam cycle: the gas-turbine exhaust raises steam in a heat-recov
 :::
 
 **Result:**
-The combined cycle utilizes the high-temperature capabilities of gas turbines and the heat-recovery capabilities of steam cycles. Thermal efficiencies can exceed **$60\%$**, significantly higher than either cycle operating alone.
+the combined cycle utilizes the high-temperature capabilities of gas turbines and the heat-recovery capabilities of steam cycles. Thermal efficiencies can exceed **$60\%$**, significantly higher than either cycle operating alone.
 
 :::{figure} 4_steam_cycles_figs/steam_combined_ts.svg
 :name: fig-steam-combined-ts
@@ -122,7 +122,7 @@ Binary mercury–steam cycle: the heat exchanger is the condenser of the mercury
 :::
 
 **The mercury example:**
-Mercury has a critical temperature of $898 \ ^\circ\text{C}$ (excellent for high-temp heat absorption) and low critical pressure.
+mercury has a critical temperature of $898 \ ^\circ\text{C}$ (excellent for high-temp heat absorption) and low critical pressure.
 * *Why not use mercury alone?* At ambient temperatures ($32 \ ^\circ\text{C}$), mercury's saturation pressure is virtually zero ($0.07\ \text{Pa}$). Maintaining such a vacuum is impossible.
 * *The fix:* use mercury only for the high-temperature loop. Condense it at roughly $237 \ ^\circ\text{C}$ (where its pressure is manageable), and use that heat to boil water for the bottom loop.
 
@@ -135,7 +135,7 @@ Binary cycle on $T-s$: real water dome and steam cycle (raised at 200 °C, super
 :::
 
 **Outcome:**
-Binary cycles approximate the Carnot cycle more closely than a single water cycle, achieving efficiencies $>50\%$. However, due to the toxicity and cost of fluids like mercury, they have largely been superseded by **combined cycles** (gas-steam), which are safer and even more efficient.
+binary cycles approximate the Carnot cycle more closely than a single water cycle, achieving efficiencies $>50\%$. However, due to the toxicity and cost of fluids like mercury, they have largely been superseded by **combined cycles** (gas-steam), which are safer and even more efficient.
 
 ---
 

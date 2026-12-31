@@ -15,7 +15,7 @@ To handle the moisture problem caused by high pressure, one might initially sugg
 The practical engineering solution is the **reheat cycle**.
 
 **How it works:**
-Instead of expanding the steam in one continuous drop from boiler pressure to condenser pressure, the expansion is split into two (or more) stages:
+instead of expanding the steam in one continuous drop from boiler pressure to condenser pressure, the expansion is split into two (or more) stages:
 1.  **High-Pressure expansion:** steam expands in a high-pressure turbine until it reaches an intermediate pressure.
 2.  **Reheating:** the steam is sent back to the boiler (or a dedicated heat exchanger) where it is reheated at constant pressure, typically back to the inlet temperature of the first turbine.
 3.  **Low-pressure expansion:** the reheated steam expands in a second turbine down to the condenser pressure.
@@ -29,7 +29,7 @@ Ideal Rankine cycle with reheating: the steam expands in the high-pressure turbi
 :::
 
 **Thermodynamic impact:**
-The inclusion of states 5 and 6 (in the $T-s$ diagram) shifts the expansion process to the right, significantly reducing the moisture content at the final exit.
+the inclusion of states 5 and 6 (in the $T-s$ diagram) shifts the expansion process to the right, significantly reducing the moisture content at the final exit.
 
 :::{figure} 4_steam_cycles_figs/steam_reheat_ts.svg
 :name: fig-steam-reheat-ts
@@ -42,9 +42,11 @@ $T-s$ diagram of the reheat cycle, computed for water (15 MPa, 600 °C; reheatin
 The energy equations are adjusted to account for the two stages:
 
 * **Total Heat Input ($q_{\text{in}}$):** includes the primary boiler heat plus the reheat energy.
+
     $$q_{\text{in}} = q_{\text{primary}} + q_{\text{reheat}} = (h_{\text{primary,out}} - h_{\text{pump,out}}) + (h_{\text{reheat,out}} - h_{\text{reheat,in}})$$
 
 * **Net Turbine Work ($w_{\text{turb,out}}$):** sum of work from both turbines.
+
     $$w_{\text{turb,out}} = w_{\text{turb,I}} + w_{\text{turb,II}} = (h_{\text{inlet,I}} - h_{\text{outlet,I}}) + (h_{\text{inlet,II}} - h_{\text{outlet,II}})$$
 
 :::{note}
@@ -54,7 +56,7 @@ A single reheat stage can improve cycle efficiency by **4% to 5%** by raising th
 
 As the number of stages increases, the expansion and reheat processes approximate an **isothermal** (constant temperature) process at the maximum cycle temperature, which is ideal. However, the efficiency gain from a second stage is only half that of the first, and a third stage offers half that of the second.
 
-**Practical Limit:** Because of this rapid diminishing return and the complexity of piping/pressure drops, power plants rarely exceed **two stages** of reheat, and double-reheat is usually reserved for supercritical plants.
+**Practical Limit:** because of this rapid diminishing return and the complexity of piping/pressure drops, power plants rarely exceed **two stages** of reheat, and double-reheat is usually reserved for supercritical plants.
 :::
 
 ---
@@ -94,7 +96,7 @@ Regenerative Rankine cycle with one open feedwater heater (OFW): a fraction $y$ 
 :::
 
 **Analyzing Mass Flow:**
-In regenerative cycles, the mass flow rate is not constant throughout the entire loop. We analyze based on **1 kg** of steam flowing through the boiler.
+in regenerative cycles, the mass flow rate is not constant throughout the entire loop. We analyze based on **1 kg** of steam flowing through the boiler.
 * Let $y$ be the fraction of steam extracted for the heater.
 * Then $(1 - y)$ is the fraction that continues to the condenser.
 
@@ -110,8 +112,10 @@ $T-s$ diagram of the cycle with an open feedwater heater, per kg of steam throug
 * **Heat Input:** $q_{\text{in}} = h_{\text{turb,in}} - h_{\text{boiler,in}}$
 * **Heat Rejection:** $q_{\text{out}} = (1 - y)(h_{\text{turb,exit}} - h_{\text{cond,exit}})$
 * **Turbine Work:**
+
     $$w_{\text{turb}} = (h_{\text{in}} - h_{\text{extract}}) + (1-y)(h_{\text{extract}} - h_{\text{exit}})$$
-* **Pump Work:** We now have two pumps (one before the mixer, one after).
+
+* **Pump Work:** we now have two pumps (one before the mixer, one after).
 
 :::{tip}
 **OPTIMIZING HEATERS**
@@ -141,7 +145,7 @@ Regenerative Rankine cycle with one closed feedwater heater (CFW): the extracted
 :::
 
 **Handling the Condensate:**
-After the extracted steam condenses in the shell, it must go somewhere. It is usually routed through a **trap**—a throttling device that drops the pressure (keeping enthalpy constant) and dumps the fluid into a lower-pressure line or the condenser.
+after the extracted steam condenses in the shell, it must go somewhere. It is usually routed through a **trap**—a throttling device that drops the pressure (keeping enthalpy constant) and dumps the fluid into a lower-pressure line or the condenser.
 
 :::{figure} 4_steam_cycles_figs/steam_cfwh_ts.svg
 :name: fig-steam-cfwh-ts

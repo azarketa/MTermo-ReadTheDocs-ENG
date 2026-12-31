@@ -176,16 +176,19 @@ where $c_{\text{flight}}$ is the flight speed.
 From the previous definitions, three efficiencies are introduced:
 
 - **Thermal efficiency:**
+
   $$
   \eta_{\text{th}} = \frac{\dot{W}_{\text{flow}}}{\dot{Q}_{\text{th}}}.
   $$
 
 - **Propulsive efficiency:**
+
   $$
   \eta_{\text{prop}} = \frac{\dot{W}_{\text{prop}}}{\dot{W}_{\text{flow}}}.
   $$
 
 - **Overall (motopropulsive) efficiency:**
+
   $$
   \eta_{\text{global}} = \frac{\dot{W}_{\text{prop}}}{\dot{Q}_{\text{th}}} = \eta_{\text{th}}{\cdot}\eta_{\text{prop}}.
   $$
